@@ -1,0 +1,156 @@
+---
+id: feladatok
+title: "M1 – Hogyan tanul a gép? – Feladatok"
+sidebar_label: "🧪 Feladatok"
+sidebar_position: 2
+slug: /m1/feladatok
+---
+{/* KÉZZEL ÍRT – a convert.py nem írja felül */}
+
+# 🧪 Feladatok – Hogyan tanul a gép?
+
+Minden feladatot itt az oldalon csinálhatsz meg: a válaszaidat a mezőkbe írhatod, és a böngésző megjegyzi őket ezen a gépen. Az összeset a [Válaszaim](/valaszaim) oldalon találod meg egyben, ott ki is nyomtathatod vagy elmentheted.
+
+:::info[Hogyan haladj?]
+Fentről lefelé dolgozz. A ⭐ **ráadás** feladatok nem kötelezők, annak szólnak, aki gyorsabban halad, vagy mélyebbre menne.
+:::
+
+## M1.2 🧪 Kipróbálás – Quick, Draw!: rajzolj a gépnek {#m1-2}
+
+A Quick, Draw! a Google játéka: te rajzolsz, a gép pedig húsz másodperc alatt próbálja kitalálni, mit. A trükk az, hogy a gép több millió ember rajzaiból tanult, és közben a te rajzod is bekerül a tanítóadatba. Nézzük meg, mennyire jól ismeri fel a firkáidat!
+
+*1. hét*
+
+**🎯 Cél:** megtapasztalni, hogyan ismeri fel a gép a rajzot, és mikor nem.
+
+**🔗 Eszköz:** [Quick, Draw!](https://quickdraw.withgoogle.com/)
+
+### Lépésről lépésre
+
+1. Nyisd meg a Quick, Draw! oldalt (link fent). Nem kell bejelentkezni.
+2. Játssz egy teljes kört (6 rajz, mindegyikre 20 másodperced van).
+3. A kör végén kattints a rajzaidra: megnézheted, mire tippelt még a gép, és hogyan rajzolták ugyanezt mások.
+4. Válaszolj 3 kérdésre:
+   - a) Melyik rajzodat ismerte fel a leggyorsabban, és szerinted miért?
+   - b) Melyiket nem ismerte fel? Mire tippelt helyette?
+   - c) Honnan „tudja” a gép, hogy néz ki egy bicikli? (Tipp: nézd meg mások rajzait!)
+
+:::tip[👥 Ha órán vagy]
+Versenyezzetek a padtársaddal, ki kap több felismert rajzot.
+:::
+
+:::tip[🙋 Ha egyedül dolgozol]
+Játssz két kört, és hasonlítsd össze őket.
+:::
+
+### ✏️ Itt dolgozz
+
+<Valasz id="m1-2:v1" kerdes="Melyik rajzodat ismerte fel a leggyorsabban, és szerinted miért?" />
+
+<Valasz id="m1-2:v2" kerdes="Melyiket nem ismerte fel? Mire tippelt helyette?" />
+
+<Valasz id="m1-2:v3" kerdes="Honnan „tudja” a gép, hogy néz ki egy bicikli? (Tipp: nézd meg mások rajzait!)" />
+
+<MINyilatkozat id="m1-2" />
+
+## M1.3 🧪 Ráadás – Szabály vagy példa? Írj macskafelismerő programot papíron {#m1-3}
+
+Ebben a feladatban te leszel a „régimódi” programozó, aki mindent szabályokkal akar megoldani. Hamar kiderül, miért nem így készülnek a mai képfelismerők.
+
+*1. hét*
+
+:::info[⭐ Ráadás feladat]
+Nem kötelező: ha gyorsan végeztél, vagy mélyebbre mennél a témában, ezt is csináld meg.
+:::
+
+**🎯 Cél:** megérteni, miért nem lehet minden problémát szabályokkal megoldani.
+
+### Lépésről lépésre
+
+1. Írj legalább 5 szabályt, ami alapján egy gép eldöntheti egy képről, hogy macska van-e rajta (pl. „Ha van két hegyes füle, akkor…”).
+2. Cseréld ki a szabályaidat a padtársaddal. Keressetek olyan képet a neten, amire a másik szabályai rossz választ adnak (oroszlán? macskajelmezes ember? hátulról fotózott macska?).
+3. Most olvasd el a tananyagban a [Két út az „okos” géphez](/m1#két-út-az-okos-géphez) részt: így csinálja a gépi tanulás.
+4. Írd le 3-4 mondatban: miért jobb itt a példákból tanulás, és mikor lehet mégis jobb a szabályalapú program?
+
+:::tip[🙋 Ha egyedül dolgozol]
+A 2. lépésben te keress „csapdaképet” a saját szabályaidra, és kérd meg a Geminit, hogy adjon még 3 kivételt.
+:::
+
+### ✏️ Itt dolgozz
+
+<Valasz id="m1-3:v1" kerdes="Az 5 szabályom a macskafelismeréshez:" sorok={5} />
+
+<Valasz id="m1-3:v2" kerdes="A csapdaképek: melyik szabályt és hogyan buktatták le?" sorok={3} />
+
+<Valasz id="m1-3:v3" kerdes="Miért jobb itt a példákból tanulás, és mikor lehet mégis jobb a szabályalapú program? (3-4 mondat)" sorok={4} />
+
+<MINyilatkozat id="m1-3" />
+
+## M1.4 🛠️ Alkotás – Saját kő-papír-olló felismerő {#m1-4}
+
+Ez a modul fő feladata. A Teachable Machine-nel néhány perc alatt betanítasz egy saját képfelismerőt, aztán úgy jársz el, mint egy igazi MI-fejlesztő: teszteled, megkeresed a gyenge pontjait, és javítasz rajta. Ha elolvastad Bence történetét a tananyagban, már sejted, mire érdemes figyelni.
+
+*2. hét · 10 pont*
+
+**🎯 Cél:** betanítani egy saját képfelismerő modellt, tesztelni, és javítani rajta.
+
+**🔗 Eszköz:** [Teachable Machine](https://teachablemachine.withgoogle.com/)
+
+### Lépésről lépésre
+
+1. Nyisd meg a Teachable Machine-t (link fent) → Get Started → Image Project → Standard image model. Nem kell bejelentkezni.
+2. Hozz létre 3 osztályt: Kő, Papír, Olló. (Ha van időd, egy 4.-et is: Semmi.)
+3. Mindegyikhez készíts legalább 30 képet webkamerával („Hold to record”). Nincs webkamera? Tölts fel képeket a telefonodról.
+4. Kattints a „Train Model” gombra, majd a jobb oldalon teszteld: mutass 10-szer egy-egy kézjelet, és jegyezd fel, hányszor talált.
+5. Javíts: változtass egy dolgon (több kép, más háttér, más fény, más kéz), tanítsd újra, és tesztelj megint 10-szer.
+
+:::tip[👥 Ha órán vagy]
+A végén cseréljetek gépet, és teszteld a padtársad modelljét a saját kezeddel. Mi történik?
+:::
+
+### ✏️ Itt dolgozz
+
+Készíts képernyőképet a betanított modellről teszt közben, és mentsd el magadnak. A tesztek eredményét ide írd be:
+
+<Tablazat id="m1-4:tabla1" cim="Tesztek: hányszor találta el 10-ből?" oszlopok={["", "Kő", "Papír", "Olló"]} elotoltes={[["1. teszt"], ["2. teszt (javítás után)"], ["Padtárs keze"]]} sorok={3} />
+
+<Valasz id="m1-4:v1" kerdes="Min változtattál a javításnál?" sorok={2} />
+
+<Valasz id="m1-4:v2" kerdes="Szerinted miért lett jobb (vagy rosszabb) a modell? (2-3 mondat)" sorok={3} />
+
+<MINyilatkozat id="m1-4" />
+
+## M1.5 🏆 Ráadás – Modellverseny: hang vagy póz {#m1-5}
+
+A gépi tanulás nemcsak képekkel működik. Ugyanaz az eszköz hangokat és testtartást is meg tud tanulni. Ki tanítja be a legmegbízhatóbb modellt?
+
+*2. hét*
+
+:::info[⭐ Ráadás feladat]
+Nem kötelező: ha gyorsan végeztél, vagy mélyebbre mennél a témában, ezt is csináld meg.
+:::
+
+**🎯 Cél:** kipróbálni a gépi tanulást más adattípussal, és versenyben összemérni a modelleket.
+
+**🔗 Eszköz:** [Teachable Machine](https://teachablemachine.withgoogle.com/)
+
+### Lépésről lépésre
+
+1. Válassz: Audio Project (pl. tapsolás / csettintés / csend) vagy Pose Project (pl. kéz fel / kéz le / guggolás).
+2. Tanítsd be a modellt legalább 3 osztállyal.
+3. Verseny: a tanár (vagy egy osztálytárs) 10 próbát csinál a modelleden. Akinek a modellje a legtöbbet találja el, nyer.
+4. Írd le: mi volt nehezebb a képekhez képest, és milyen „csalással” lehetett megtéveszteni a modellt?
+
+:::tip[🙋 Ha egyedül dolgozol]
+A 10 próbát egy családtagod csinálja, és hasonlítsd össze a saját 10 próbáddal.
+:::
+
+### ✏️ Itt dolgozz
+
+<Valasz id="m1-5:v1" kerdes="Melyik projektet választottad, és mik voltak az osztályok?" sorok={2} />
+
+<Valasz id="m1-5:v2" kerdes="Az eredményed a versenyen (x/10):" sorok={1} />
+
+<Valasz id="m1-5:v3" kerdes="Mi volt nehezebb a képekhez képest, és milyen „csalással” lehetett megtéveszteni a modellt? (3-4 mondat)" sorok={4} />
+
+<MINyilatkozat id="m1-5" />

@@ -1,0 +1,250 @@
+---
+id: feladatok
+title: "M7 – MI és programozás – Feladatok"
+sidebar_label: "🧪 Feladatok"
+sidebar_position: 2
+slug: /m7/feladatok
+---
+
+# 🧪 Feladatok – MI és programozás
+
+Minden feladatot itt az oldalon csinálhatsz meg: a válaszaidat a mezőkbe írhatod, és a böngésző megjegyzi őket ezen a gépen. Az összeset a [Válaszaim](/valaszaim) oldalon találod meg egyben, ott ki is nyomtathatod vagy elmentheted.
+
+:::info[Hogyan haladj?]
+Fentről lefelé dolgozz. A ⭐ **ráadás** feladatok nem kötelezők, annak szólnak, aki gyorsabban halad, vagy mélyebbre menne.
+:::
+
+## M7.2 🧪 Kipróbálás – Magyarázd el, mit csinál ez a kód! {#m7-2}
+
+*13. hét*
+
+**🎯 Cél:** egy ismeretlen program megértése az MI segítségével, de úgy, hogy te gondolkodj először.
+
+**🔗 Eszköz:** [Online Python-szerkesztő (Programiz)](https://www.programiz.com/python-programming/online-compiler/)
+
+### Lépésről lépésre
+
+1. Olvasd el a feladatlapon a programot. Még NE futtasd! Írd le a tippedet: mit csinál?
+2. Másold be a programot az online Python-szerkesztőbe (link fent), és futtasd. Igazad volt?
+3. Kérd meg a Kódmagyarázó segédet (lent találod az indító promptját), hogy segítsen megérteni a sorokat, amiket nem értesz. Ő kérdezni fog, nem kész választ ad.
+4. Írj a program minden blokkja mellé egy magyar megjegyzést (# kezdetű sor) a saját szavaiddal.
+5. Kísérlet: mi történik, ha „kő” helyett „ko”-t írsz be? Miért? Kérdezd meg az MI-t, hogyan lehetne ezt kivédeni.
+
+**A program**
+
+```python
+import random
+
+lehetosegek = ["kő", "papír", "olló"]
+nyer = {"kő": "olló", "papír": "kő", "olló": "papír"}
+pont_en, pont_gep = 0, 0
+
+for kor in range(3):
+    en = input("Kő, papír vagy olló? ").lower()
+    gep = random.choice(lehetosegek)
+    print("A gép választása:", gep)
+    if en == gep:
+        print("Döntetlen!")
+    elif nyer[en] == gep:
+        print("Nyertél!")
+        pont_en += 1
+    else:
+        print("A gép nyert!")
+        pont_gep += 1
+
+print("Végeredmény:", pont_en, "-", pont_gep)
+```
+
+:::tip[👥 Ha órán vagy]
+Párban dolgozzatok, egyikőtök a „pilóta” (gépel), a másik a „navigátor” (kérdez).
+:::
+
+### 🤖 MI-segéd: Kódmagyarázó
+
+Nyisd meg a [Geminit](https://gemini.google.com/) az iskolai fiókoddal, kezdj új csevegést, és másold be ezt az indító promptot (a kód jobb felső sarkában lévő gombbal másolhatod). Utána már neki írhatod a kérdéseidet.
+
+```text
+Te a „Kódmagyarázó” vagy, kezdő, 15-17 éves diákoknak segítesz megérteni Python-programokat.
+Ne írd meg helyettük a megoldást, és ne javítsd ki helyettük a hibát. Először mindig kérdezd meg, ők mit gondolnak, mit csinál az adott sor.
+Magyarázz egyszerűen, hétköznapi hasonlatokkal, egyszerre legfeljebb 3-4 sort. Használd a magyar szakszavakat (változó, lista, szótár, ciklus, elágazás, függvény) és mellé zárójelben az angolt.
+Ha hibát keresnek, adj tippet arra, hol nézzék (melyik sor, milyen típusú hiba), de a javítást ők írják meg.
+Mindig magyarul, tegezve, röviden válaszolj.
+```
+
+### ✏️ Itt dolgozz
+
+*Amit elkészítesz: A megjegyzésekkel ellátott programot és a válaszaidat.*
+
+<Valasz id="m7-2:v1" kerdes="1. A tippem futtatás előtt:" />
+
+<Valasz id="m7-2:v2" kerdes="5. Mi történt a „ko” beírásakor, és hogyan lehetne kivédeni?" />
+
+<MINyilatkozat id="m7-2" />
+
+## M7.3 🐞 Ráadás – Hibakeresés MI-vel és nélküle {#m7-3}
+
+*13. hét*
+
+:::info[⭐ Ráadás feladat]
+Nem kötelező: ha gyorsan végeztél, vagy mélyebbre mennél a témában, ezt is csináld meg.
+:::
+
+**🎯 Cél:** összehasonlítani a hibakeresést MI-vel és MI nélkül.
+
+**🔗 Eszköz:** [Online Python-szerkesztő (Programiz)](https://www.programiz.com/python-programming/online-compiler/)
+
+### Lépésről lépésre
+
+A program jegyátlagot számolna, de 4 hiba van benne.
+1. 10 percig MI NÉLKÜL keresd a hibákat: futtasd, olvasd a hibaüzeneteket, próbálgass. Jegyezd fel, mit találtál.
+2. Utána kérj segítséget a Kódmagyarázó segédtől (az indító prompt az M7.2 feladatnál van). Ne a kész javítást kérd, hanem tippet!
+3. Javítsd ki mind a 4 hibát, és teszteld a programot: 3 jegy: 5, 4, 3 → az átlag 4.0 legyen.
+
+**A hibás program**
+
+```python
+jegyek = []
+db = int(input("Hány jegyed van? "))
+for i in range(db):
+    jegy = input("Add meg a jegyet: ")
+    jegyek.append(jegy)
+
+osszeg = 0
+for j in jegyek:
+    osszeg = j
+atlag = osszeg / len(jegyek) + 1
+print("Az átlagod: " + round(atlag, 2))
+```
+
+### ✏️ Itt dolgozz
+
+*Amit elkészítesz: A javított programot, és a táblázatot: melyik hibát MI-vel, melyiket nélküle találtad meg.*
+
+<Tablazat id="m7-3:tabla1" cim="Hibanapló" oszlopok={["Hiba (melyik sor, mi a gond)", "Javítás", "MI nélkül vagy MI-vel találtam?"]} sorok={4} elotoltes={[]} />
+
+<MINyilatkozat id="m7-3" />
+
+## M7.4 🛠️ Alkotás – Saját okos Scratch-projekt gépi tanulással {#m7-4}
+
+*14. hét · 10 pont*
+
+**🎯 Cél:** saját gépi tanulásos modell építése és beépítése egy Scratch-programba.
+
+**🔗 Eszköz:** [Machine Learning for Kids](https://machinelearningforkids.co.uk/)
+
+### Lépésről lépésre
+
+Választható projektek:
+A) Iskolai kérdésfelismerő: a program felismeri, hogy a kérdés a büfére, az órarendre vagy a könyvtárra vonatkozik, és válaszol.
+B) Kedves vagy bántó? A program felismeri, hogy egy üzenet kedves vagy bántó, és a bántónál figyelmeztet.
+C) Saját ötlet (a tanárral egyeztetve).
+1. Nyisd meg a Machine Learning for Kids oldalt (link fent). Lépj be a tanártól kapott adatokkal, vagy válaszd a „Try it now” lehetőséget (nem kell regisztrálni, de a projekt nem mentődik el hosszú távra).
+2. Hozz létre egy új, szöveges (Recognising text) projektet, magyar nyelvvel.
+3. Hozz létre legalább 3 címkét (A-nál: büfé, órarend, könyvtár), és mindegyikhez írj legalább 10 példamondatot.
+4. Tanítsd be a modellt (Learn & Test), és próbáld ki 5 új mondattal.
+5. Make → Scratch 3: készíts programot, ami bekéri a mondatot, és a modell válasza alapján reagál.
+6. Teszteld legalább 10 új mondattal, és jegyezd fel, hányat ismert fel.
+
+### ✏️ Itt dolgozz
+
+*Amit elkészítesz: Képernyőképek (címkék, Scratch-kód, működés közben), a tesztelés eredménye (x/10), 2-3 mondat arról, mikor tévedett és miért, és az MI-nyilatkozat.*
+
+<Tablazat id="m7-4:tabla1" cim="Teszt" oszlopok={["Új mondat", "Várt címke", "A modell válasza", "Jó?"]} sorok={8} elotoltes={[]} />
+
+<MINyilatkozat id="m7-4" />
+
+## M7.5 📈 Ráadás – Okosítsd tovább: tanítsd újra a modellt {#m7-5}
+
+*14. hét*
+
+:::info[⭐ Ráadás feladat]
+Nem kötelező: ha gyorsan végeztél, vagy mélyebbre mennél a témában, ezt is csináld meg.
+:::
+
+**🎯 Cél:** megtapasztalni, hogyan javul a modell több és jobb példával.
+
+**🔗 Eszköz:** [Machine Learning for Kids](https://machinelearningforkids.co.uk/)
+
+### Lépésről lépésre
+
+1. Nézd meg az M7.4 tesztjét: melyik mondatoknál tévedett a modell?
+2. Adj hozzá mindegyik címkéhez legalább 10 új, változatos példát (más szórend, szleng, elgépelés, rövid és hosszú mondatok).
+3. Kérd meg a Geminit, hogy javasoljon még 10 példamondatot, de ellenőrizd őket: mindegyik tényleg jó címkéhez tartozik?
+4. Tanítsd újra, és teszteld ugyanazzal a 10 mondattal, mint korábban.
+
+### ✏️ Itt dolgozz
+
+*Amit elkészítesz: Az eredményt előtte és utána (x/10 → y/10), és 2-3 mondatot: milyen példák segítettek a legtöbbet?.*
+
+<Valasz id="m7-5:munka" kerdes="Ide írd a megoldásod:" sorok={6} />
+
+<MINyilatkozat id="m7-5" />
+
+## M7.6 🧪 Kipróbálás – Teszteld az MI kódját! {#m7-6}
+
+*15. hét*
+
+**🎯 Cél:** tesztesetekkel bebizonyítani, hogy egy MI által írt függvény jól vagy rosszul működik.
+
+**🔗 Eszköz:** [Online Python-szerkesztő (Programiz)](https://www.programiz.com/python-programming/online-compiler/)
+
+### Lépésről lépésre
+
+A helyzet: valaki megkérte az MI-t, hogy írjon egy függvényt, ami eldönti egy évszámról, hogy szökőév-e. Ezt kapta.
+1. Nézz utána egy megbízható forrásban, mi a szökőév pontos szabálya. Írd le a feladatlapra.
+2. Töltsd ki a teszttáblázat „Várt eredmény” oszlopát a szabály alapján, MÉG FUTTATÁS ELŐTT.
+3. Futtasd a programot, és töltsd ki a „Kapott eredmény” oszlopot.
+4. Hol tér el? Javítsd ki a függvényt (kérhetsz tippet a Kódmagyarázó segédtől, lásd M7.2), és futtasd újra.
+5. Írj 2 saját tesztesetet is, ami szerinted „csapda” lehet.
+
+**Az MI által írt program**
+
+```python
+def szokoev(ev):
+    if ev % 4 == 0:
+        return True
+    return False
+
+for ev in [2024, 2023, 2000, 1900, 2100]:
+    print(ev, szokoev(ev))
+```
+
+### ✏️ Itt dolgozz
+
+*Amit elkészítesz: A kitöltött táblázatot, a javított függvényt és egy mondatot: miért nem elég megnézni, hogy „lefut-e” a program?.*
+
+<Tablazat id="m7-6:tabla1" cim="Teszttáblázat" oszlopok={["Évszám", "Várt eredmény", "Kapott eredmény", "Egyezik?"]} sorok={7} elotoltes={[["2024"], ["2023"], ["2000"], ["1900"], ["2100"], ["saját 1:"], ["saját 2:"]]} />
+
+<Valasz id="m7-6:v1" kerdes="A szökőév szabálya (forrással):" />
+
+<Valasz id="m7-6:v2" kerdes="Miért nem elég, hogy „lefut” a program?" />
+
+<MINyilatkozat id="m7-6" />
+
+## M7.7 🔄 Ráadás – Kódcsere: bővítsd és nézesd át {#m7-7}
+
+*15. hét*
+
+:::info[⭐ Ráadás feladat]
+Nem kötelező: ha gyorsan végeztél, vagy mélyebbre mennél a témában, ezt is csináld meg.
+:::
+
+**🎯 Cél:** egy program bővítése MI-segítséggel, és a társ kódjának átnézése.
+
+### Lépésről lépésre
+
+1. Vedd elő a kő-papír-olló programot (M7.2). Bővítsd MI-segítséggel egy új funkcióval (pl. 5 kör vagy addig, amíg valaki 3 pontot nem ér el; érvénytelen bemenet kezelése; statisztika).
+2. Minden új sorhoz írj megjegyzést a saját szavaiddal.
+3. Cseréljetek kódot a padtársaddal. Futtasd az övét, keress benne legalább egy esetet, amikor rosszul működik, vagy egy dolgot, amit érthetőbben lehetne írni.
+
+:::tip[🙋 Ha egyedül dolgozol]
+A 3. lépésben a Kódmagyarázó segédet (M7.2) kérd meg, hogy kérdezzen végig a kódodon, mintha ő lenne a társad.
+:::
+
+### ✏️ Itt dolgozz
+
+*Amit elkészítesz: A bővített kódodat és a társtól kapott (vagy a Kódmagyarázóval folytatott átnézésből származó) visszajelzést.*
+
+<Valasz id="m7-7:munka" kerdes="Ide írd a megoldásod:" sorok={6} />
+
+<MINyilatkozat id="m7-7" />

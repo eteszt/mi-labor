@@ -7,7 +7,7 @@ sidebar_label: "📊 Értékelés"
 
 # 📊 Hogyan értékelünk?
 
-Minden modul „Alkotás” feladatát a közös szempontsor alapján értékeljük, a záróprojektet a projekt-szempontsor alapján.
+Minden modulnak van egy fő, **🛠️ Alkotás** feladata: ez a modul terméke. Ezeket az alábbi közös szempontsor alapján értékeljük, a záróprojektet pedig egy külön projekt-szempontsor alapján. Érdemes már munka közben ránézni: így pontosan tudod, mire figyelj.
 
 ## MI-labor alkotás {#alkotas}
 

@@ -1,0 +1,25 @@
+.valasz { display: block; margin: 1rem 0; }
+.kerdes { display: block; font-weight: 600; margin-bottom: .35rem; }
+.valasz textarea, .tabla input { width: 100%; font: inherit; padding: .6rem .8rem; border-radius: 10px; border: 1px solid var(--ifm-color-emphasis-300); background: var(--ifm-background-color); color: var(--ifm-font-color-base); resize: vertical; }
+.valasz textarea:focus, .tabla input:focus { outline: 2px solid var(--ifm-color-primary-lighter); border-color: var(--ifm-color-primary); }
+.mentve { font-size: .8rem; color: var(--ifm-color-success-dark); }
+.tablaKeret { margin: 1rem 0; overflow-x: auto; }
+.tabla { display: table; width: 100%; }
+.tabla td { padding: .25rem; }
+.tabla input { padding: .4rem .5rem; border-radius: 6px; }
+.kartyak { display: grid; gap: .6rem; margin: 1rem 0; }
+.kartya { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; justify-content: space-between; padding: .7rem 1rem; border-radius: 12px; border: 1px solid var(--ifm-color-emphasis-300); background: var(--ifm-background-surface-color); }
+.kartyaGombok { display: flex; gap: .4rem; flex-wrap: wrap; }
+.kartyaGombok button, .gombsor button { font: inherit; font-size: .9rem; padding: .35rem .7rem; border-radius: 8px; border: 1px solid var(--ifm-color-emphasis-300); background: var(--ifm-background-color); color: var(--ifm-font-color-base); cursor: pointer; }
+.kartyaGombok button.valasztott { background: var(--ifm-color-primary); color: #fff; border-color: var(--ifm-color-primary); }
+.pipak { display: grid; gap: .4rem; margin: 1rem 0; }
+.pipak label { padding: .5rem .8rem; border-radius: 10px; border: 1px solid var(--ifm-color-emphasis-200); cursor: pointer; }
+.pipaKesz { background: #dcfce7; color: #14532d; }
+.nyilatkozat { margin: 1.5rem 0; padding: 1rem 1.2rem; border-radius: 14px; border: 1px dashed var(--ifm-color-primary-lighter); }
+.gombsor { display: flex; gap: .5rem; flex-wrap: wrap; margin: 1rem 0 1.5rem; }
+.veszely { border-color: #dc2626 !important; color: #dc2626 !important; }
+.valaszaimElem { padding: .6rem 0; border-bottom: 1px solid var(--ifm-color-emphasis-200); }
+.valaszaimElem p { white-space: pre-wrap; margin: .2rem 0 0; }
+@media print { .gombsor { display: none; } }
+.nyilatkozat summary { cursor: pointer; margin: 0; }
+.nyilatkozat[open] summary { margin-bottom: .5rem; }

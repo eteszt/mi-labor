@@ -1,18 +1,25 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
+import { useTarolt, cimkezes } from '../Kitoltes/tarolo';
 import styles from './styles.module.css';
 
 /** Önellenőrző kvíz: adat = { cim, intro, kerdesek: [{ kerdes, valaszok, helyes, visszajelzes }] } */
-export default function Kviz({ adat }) {
+export default function Kviz({ adat, id }) {
   const [valasztas, setValasztas] = useState({});
+  const [legjobb, setLegjobb] = useTarolt((id || 'kviz') + ':kviz', '');
+  useEffect(() => { if (id) cimkezes(id + ':kviz', 'Kilépőjegy legjobb eredménye'); }, [id]);
   const [kulcs, setKulcs] = useState(0);
   const n = adat.kerdesek.length;
   const kesz = Object.keys(valasztas).length;
   const jo = adat.kerdesek.filter((q, i) => valasztas[i] === q.helyes).length;
+  useEffect(() => {
+    if (id && kesz === n) { const elozo = parseInt(String(legjobb).split('/')[0] || '0', 10); if (!legjobb || jo > elozo) setLegjobb(`${jo}/${n}`); }
+  }, [kesz]); // eslint-disable-line react-hooks/exhaustive-deps
 
   return (
     <div className={styles.kviz} key={kulcs}>
       <h2 className={styles.cim}>✅ {adat.cim}</h2>
-      {adat.intro.split('\n').map((s, i) => <p key={i}>{s}</p>)}
+      {(adat.intro || '').split('\n').filter(Boolean).map((s, i) => <p key={i}>{s}</p>)}
+      {legjobb && <p><em>Eddigi legjobb eredményed: {legjobb}</em></p>}
       {adat.kerdesek.map((q, i) => {
         const v = valasztas[i];
         return (

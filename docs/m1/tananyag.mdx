@@ -1,0 +1,116 @@
+---
+id: tananyag
+title: "M1 – Hogyan tanul a gép?"
+sidebar_label: "📖 Tananyag"
+sidebar_position: 1
+slug: /m1
+description: Hogyan tanul egy gép példákból, mi a tanítóadat, a modell és a jóslás, és miért téved néha a gép.
+keywords: [gépi tanulás, tanítóadat, modell, jóslás, Teachable Machine, Quick Draw]
+---
+{/* KÉZZEL ÍRT – a convert.py nem írja felül */}
+
+# 🧠 Hogyan tanul a gép?
+
+![Modul-illusztráció: Hogyan tanul a gép?](/img/modulok/m1.svg)
+
+A telefonod egy pillantás alatt felismeri az arcodat, a fotóalkalmazás magától összegyűjti a kutyás képeidet, a streamingoldal pedig sokszor jobban tudja, milyen zenét szeretnél hallani, mint te magad. Ha megkérdeznéd, ki írta le a gépnek, hogyan néz ki egy kutya, meglepő választ kapnál: senki. Ezek a rendszerek **példákból tanultak**. Ebben a modulban megnézzük, hogyan lehetséges ez, és a végén te magad is betanítasz egy saját képfelismerőt.
+
+:::tip[Ember vagy gép?]
+Mielőtt továbbolvasol, gondold végig: el tudnád dönteni egy versről, egy rajzról vagy egy zenéről, hogy ember vagy gép készítette? Néhány éve még könnyű volt, ma sokszor ránézésre lehetetlen. Hogy miért, az ebből a modulból kiderül.
+:::
+
+## Két út az „okos” géphez
+
+Kétféleképpen lehet egy számítógépet „okossá” tenni. Az első, régebbi út a **szabályalapú program**. Itt az ember minden lépést előre leír: *ha a hőmérséklet 25 fok fölött van, kapcsold be a ventilátort*. Ez remekül működik, amíg a szabályok egyértelműek. Egy lift, egy közlekedési lámpa vagy egy számológép pontosan így működik, és nem is kell neki több.
+
+De próbáld meg szabályokkal leírni, hogyan néz ki egy macska! Hegyes füle van? A hiúznak is. Bajusza? A kutyának is. Négy lába? Az asztalnak is. És mi van, ha a macska hátulról látszik, összegömbölyödve alszik, vagy csak a farka lóg be a képbe? A szabályok sosem érnek véget, mindig akad egy újabb kivétel.
+
+A **gépi tanulás** ezért másképp működik. Nem szabályokat adunk a gépnek, hanem rengeteg példát: ezer képet macskáról, ezret kutyáról, mindegyiken egy címkével. A gép maga keresi meg azokat a mintázatokat, amelyek alapján szét tudja választani a kettőt. Hogy ezek a mintázatok pontosan mik, azt sokszor még a fejlesztők sem tudják megmondani.
+
+```mermaid
+flowchart LR
+  subgraph G["Gépi tanulás"]
+    direction LR
+    G1["Sok példa<br/>+ a jó válaszok"] --> G2(("Tanulás")) --> G3["Modell<br/>(megtalált minta)"]
+  end
+  subgraph S["Szabályalapú program"]
+    direction LR
+    S1["Ember leírja<br/>a szabályokat"] --> S2["Program"] --> S3["Válasz"]
+  end
+  classDef s fill:#f1f5f9,stroke:#64748b,color:#0f172a
+  classDef g fill:#dbeafe,stroke:#2563eb,color:#0f172a
+  class S1,S2,S3 s
+  class G1,G2,G3 g
+```
+
+:::info[🧪 Próbáld ki!]
+Írj 3 szabályt, ami alapján egy gép felismerheti a pizzát egy képen. Aztán gondold végig: találsz olyan képet, amelyen a szabályaid csődöt mondanak? (Egy szelet pizza? Egy pizza formájú torta? Egy pizzás pulóver?)
+:::
+
+<Valasz id="m1:probald1" kerdes="A 3 szabályod a pizzához, és egy kép, amelyen csődöt mondanak:" sorok={4} />
+
+## A gépi tanulás három szava
+
+Ha valaki a gépi tanulásról beszél, szinte biztosan előkerül három szó. Ha ezeket érted, a modul nagy részét már érted.
+
+A **tanítóadat** a példák összessége, amelyekből a gép tanul. Minden példához tartozik egy címke, vagyis a helyes válasz: ez a kép „macska”, az „kutya”. Minél több és minél változatosabb a tanítóadat, annál jobb esélye van a gépnek megtanulni a lényeget.
+
+A **modell** az, amit a gép a példákból megtanult. Fontos: a modell nem a képeket tárolja, hanem a bennük talált mintázatokat. Formákat, színeket, éleket, ezek bonyolult kombinációit. Olyan ez, mint amikor te sem emlékszel minden kutyára, akit valaha láttál, mégis azonnal felismersz egy újat.
+
+A **jóslás** a modell tippje egy új, sosem látott példára, egy bizonyossággal együtt. A Teachable Machine például azt írja ki: *macska – 92%*. Ez nem azt jelenti, hogy a kép 92 százaléka macska, hanem hogy a modell ennyire biztos a tippjében.
+
+```mermaid
+flowchart LR
+  A["1. Tanítóadat<br/>500 kép: macska / kutya"] --> B(("Tanítás"))
+  B --> C["2. Modell<br/>a megtalált minta"]
+  N["Új, sosem látott kép"] --> C
+  C --> D["3. Jóslás<br/>92% macska"]
+  classDef d fill:#dcfce7,stroke:#16a34a,color:#0f172a
+  classDef m fill:#dbeafe,stroke:#2563eb,color:#0f172a
+  class A,N d
+  class C,D m
+```
+
+## Bence modellje, avagy miért téved a gép?
+
+Bence a gépteremben betanított egy kő-papír-olló felismerőt. Mindhárom kézjelhez harminc képet készített a webkamerával, megnyomta a *Train Model* gombot, és a modell szinte hibátlanul működött. Büszkén hívta át a padtársát, Lillát, hogy próbálja ki. Lilla felemelte a kezét, ollót mutatott, a modell pedig magabiztosan kiírta: *kő – 81%*.
+
+Mi történt? Bence minden képet a saját kezéről készített, fehér fal előtt, délelőtti fényben. A modell tehát nem „a kő-papír-ollót” tanulta meg, hanem azt, hogyan néz ki *Bence keze* *ebben a teremben*. Lilla keze kisebb volt, más színű pulóvert viselt, és a modell ilyet még soha nem látott. Amikor Bence újratanította a modellt úgy, hogy Lilla és két másik osztálytárs keze is bekerült a példák közé, a találati arány tízből kilencre nőtt.
+
+Ebből a történetből a gépi tanulás legfontosabb szabálya olvasható ki: **a modell csak annyira jó, amilyenek a példái**. Ha csak fehér macskákat látott, egy fekete macskánál bizonytalan lesz. Ha minden kutyás képen fű volt a háttérben, könnyen lehet, hogy a fűre tanult rá, nem a kutyára. A hibák többsége három okra vezethető vissza:
+
+- **Kevés példa:** a modell nem tanul meg általánosítani, csak a látott képekre emlékszik.
+- **Egyoldalú példák:** a modell rossz dologra tanul rá, például a háttérre, a fényre vagy egy bizonyos kézre.
+- **Új helyzet:** a modell olyat lát, amilyet még soha, és tippelni kényszerül.
+
+:::warning[A gép nem „érti”, amit lát]
+A modell nem tudja, hogy a macska állat, és fogalma sincs, mi a dorombolás. Csak azt tudja, hogy ez a kép hasonlít azokra, amelyeket macskaként címkéztek. Ezért tud nagyon magabiztosan is tévedni.
+:::
+
+## Hol találkozol vele?
+
+A gépi tanulás ma már a mindennapjaid része, akkor is, ha nem veszed észre. Ez oldja fel a telefonodat az arcod alapján, ez dönti el, melyik e-mail kerüljön a spam mappába, és ez ajánlja a következő videót vagy zeneszámot. A gépi fordítás és a beszédfelismerés is így működik, ahogy a chatbotok is, például a Gemini. Ezek is gépi tanulással készültek, csak nem képekből, hanem elképesztő mennyiségű szövegből. Hogy ez milyen következményekkel jár, azt a következő modulokban látod majd.
+
+:::tip[📒 Tanulj a Gemini Notebookkal]
+Ha szeretnéd átismételni a tananyagot, nyisd meg a [Gemini Notebookot](https://notebooklm.google.com/) az iskolai fiókoddal, hozz létre egy új notebookot, és add hozzá forrásként ennek az oldalnak a címét. Utána kérdezhetsz tőle a tananyagról, vagy kérhetsz egy rövid gyakorlókvízt.
+:::
+
+## Fogalomtár
+
+| Fogalom | Jelentés |
+|---|---|
+| **Gépi tanulás** | Az MI egyik ága: a gép példákból tanul meg egy feladatot, nem előre megírt szabályokból. |
+| **Tanítóadat** | A címkézett példák, amelyekből a modell tanul. |
+| **Modell** | A tanulás eredménye: a példákban talált mintázatok, amelyekkel a gép új példákra jósol. |
+| **Jóslás és bizonyosság** | A modell tippje egy új példára, és hogy mennyire biztos benne (%). |
+| **Osztály (class)** | Egy kategória, amit a modellnek fel kell ismernie (pl. Kő, Papír, Olló). |
+
+## Ellenőrizd magad
+
+<Valasz id="m1:ell1" kerdes="Mondj egy feladatot, amit könnyű szabályokkal megoldani, és egyet, amit nehéz!" />
+
+<Valasz id="m1:ell2" kerdes="Miért nem elég 5 kép egy jó képfelismerő modellhez?" />
+
+<Valasz id="m1:ell3" kerdes="Ha egy modell 55%-os bizonyossággal mondja, hogy „olló”, megbízhatsz benne? Miért?" />
+
+**Mehetsz tovább:** [🧪 a modul feladataira →](/m1/feladatok)
