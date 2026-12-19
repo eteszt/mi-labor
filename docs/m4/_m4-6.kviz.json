@@ -1,0 +1,56 @@
+{
+ "cim": "M4 kilépőjegy – Képgenerálás és deepfake",
+ "intro": "5 kérdés, kb. 3 perc. Ha 4/5 alatt van, nézd meg újra a tananyagot, és töltsd ki még egyszer.",
+ "kerdesek": [
+  {
+   "kerdes": "Melyik prompt adja várhatóan a legpontosabb képet?",
+   "valaszok": [
+    "„Egy régi vár a hegytetőn naplementekor, akvarell stílusban, madártávlatból, titokzatos hangulatban”",
+    "„Vár”",
+    "„Szép kép egy várról”"
+   ],
+   "helyes": 0,
+   "visszajelzes": "A jó képprompt megadja a tárgyat, a stílust, a kompozíciót, a fényt és a hangulatot."
+  },
+  {
+   "kerdes": "Mit jelent a deepfake?",
+   "valaszok": [
+    "Valódi ember arcát vagy hangját utánzó, MI-vel készült hamis tartalom",
+    "Egy nagyon mély (deep) adatbázis",
+    "Bármilyen szerkesztett fotó"
+   ],
+   "helyes": 0,
+   "visszajelzes": "A deepfake valódi személyt utánoz, gyakran megtévesztési szándékkal."
+  },
+  {
+   "kerdes": "Az ismerősöd hangján hívnak, hogy sürgősen küldj pénzt. Mit teszel először?",
+   "valaszok": [
+    "Leteszem, és felhívom az ismerősömet a saját, ismert számán",
+    "Gyorsan küldök pénzt, mert sürgős",
+    "Megkérdezem a hívótól, hogy tényleg ő-e"
+   ],
+   "helyes": 0,
+   "visszajelzes": "A hang ma már utánozható. Mindig egy másik, ismert csatornán ellenőrizd."
+  },
+  {
+   "kerdes": "MI-vel generált képet használsz a plakátodon. Mi a helyes?",
+   "valaszok": [
+    "Odaírom, hogy a kép MI-vel készült",
+    "Nem kell jelölni, hiszen én írtam a promptot",
+    "Odaírom, hogy én rajzoltam"
+   ],
+   "helyes": 0,
+   "visszajelzes": "Az MI-vel készült tartalmat jelöljük. Az EU MI-rendelete a deepfake-ek jelölését kötelezővé is teszi."
+  },
+  {
+   "kerdes": "Melyik a generált arcképek gyakori árulkodó jele?",
+   "valaszok": [
+    "Értelmetlen, elmosódott háttér vagy aszimmetrikus fülbevaló",
+    "Éles, jól megvilágított arc",
+    "Mosolygó arckifejezés"
+   ],
+   "helyes": 0,
+   "visszajelzes": "A háttér, a fülek, a haj széle és a kezek gyakran elárulják. De egyre jobbak a modellek, ezért a forrás ellenőrzése a legbiztosabb."
+  }
+ ]
+}

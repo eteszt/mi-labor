@@ -1,0 +1,16 @@
+.kviz { border: 2px solid var(--ifm-color-primary-lightest); border-radius: 16px; padding: 1.5rem; margin: 1.5rem 0; background: var(--ifm-background-surface-color); }
+.cim { margin-top: 0; }
+.kerdes { margin: 1.5rem 0; }
+.kerdesSzoveg { font-weight: 600; }
+.valaszok { display: grid; gap: .5rem; }
+.valasz { text-align: left; padding: .7rem 1rem; border-radius: 10px; border: 1px solid var(--ifm-color-emphasis-300); background: var(--ifm-background-color); color: var(--ifm-font-color-base); cursor: pointer; font-size: 1rem; font-family: inherit; }
+.valasz:hover:not(:disabled) { border-color: var(--ifm-color-primary); }
+.valasz:disabled { cursor: default; }
+.helyes { background: #dcfce7; border-color: #16a34a; color: #14532d; }
+.hibas { background: #fee2e2; border-color: #dc2626; color: #7f1d1d; }
+.okJo { color: #15803d; margin-top: .5rem; }
+.okRossz { color: #b91c1c; margin-top: .5rem; }
+[data-theme='dark'] .okJo { color: #4ade80; }
+[data-theme='dark'] .okRossz { color: #f87171; }
+.eredmeny { padding: 1rem; border-radius: 12px; background: var(--ifm-color-primary-lightest); color: #0f172a; }
+.ujra { margin-top: .5rem; padding: .5rem 1rem; border-radius: 8px; border: none; background: var(--ifm-color-primary); color: #fff; cursor: pointer; font-size: 1rem; font-family: inherit; }

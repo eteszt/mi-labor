@@ -1,0 +1,58 @@
+{
+ "cim": "M1 kilépőjegy – Hogyan tanul a gép?",
+ "intro": "5 kérdés, kb. 3 perc. Azonnal látod az eredményt. Ha 4/5 alatt van, nézd meg újra a diasort, és töltsd ki még egyszer.",
+ "kerdesek": [
+  {
+   "kerdes": "Mi a tanítóadat?",
+   "valaszok": [
+    "A példák, amelyekből a gép tanul",
+    "A program kódja, amit egy ember írt",
+    "A gép tippje egy új képre",
+    "A számítógép memóriája"
+   ],
+   "helyes": 0,
+   "visszajelzes": "A tanítóadat a példák összessége, pl. a 30-30 kép, amit a Teachable Machine-nek mutattál."
+  },
+  {
+   "kerdes": "Miben különbözik a gépi tanulás a szabályalapú programtól?",
+   "valaszok": [
+    "A gépi tanulásnál a gép maga találja meg a mintát a példákban",
+    "A gépi tanulásnál az ember minden szabályt leír",
+    "Nincs különbség, csak más a nevük"
+   ],
+   "helyes": 0,
+   "visszajelzes": "Szabályalapú programnál az ember írja le a szabályokat, gépi tanulásnál a gép a példákból tanul."
+  },
+  {
+   "kerdes": "A kő-papír-olló modelled csak a te kezeddel, fehér falnál tanult. Mi történik valószínűleg, ha a padtársad próbálja ki sötét háttér előtt?",
+   "valaszok": [
+    "Gyakrabban fog tévedni, mert ilyen példát nem látott",
+    "Ugyanolyan jól fog működni",
+    "Jobban fog működni, mert több a kontraszt"
+   ],
+   "helyes": 0,
+   "visszajelzes": "A modell csak azt ismeri, amit a tanítóadatban látott. Változatos példák kellenek."
+  },
+  {
+   "kerdes": "A modell azt írja: „Olló – 62%”. Mit jelent a 62%?",
+   "valaszok": [
+    "Mennyire biztos a modell a tippjében",
+    "A kép 62%-án olló látszik",
+    "A modell 62%-ban kész a tanulással"
+   ],
+   "helyes": 0,
+   "visszajelzes": "Ez a modell bizonyossága. Egy 62%-os tipp elég bizonytalan."
+  },
+  {
+   "kerdes": "Melyik javítaná LEGINKÁBB egy rosszul működő képfelismerő modellt?",
+   "valaszok": [
+    "Több és változatosabb tanítókép (más háttér, fény, kéz)",
+    "Ugyanannak a képnek a többszöri feltöltése",
+    "Gyorsabb számítógép",
+    "Kevesebb osztály, de ugyanannyi kép"
+   ],
+   "helyes": 0,
+   "visszajelzes": "A modell minősége elsősorban a tanítóadat mennyiségén és változatosságán múlik."
+  }
+ ]
+}

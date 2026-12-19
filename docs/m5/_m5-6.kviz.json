@@ -1,0 +1,56 @@
+{
+ "cim": "M5 kilépőjegy – MI mint tanulótárs",
+ "intro": "5 kérdés, kb. 3 perc. Ha 4/5 alatt van, nézd meg újra a tananyagot, és töltsd ki még egyszer.",
+ "kerdesek": [
+  {
+   "kerdes": "Miben különbözik a Gemini Notebook (NotebookLM) egy sima chatbottól?",
+   "valaszok": [
+    "Az általam megadott forrásokból dolgozik, és megmutatja, honnan vette a választ",
+    "Sosem téved",
+    "Csak angolul működik"
+   ],
+   "helyes": 0,
+   "visszajelzes": "A forrásalapú működés miatt ritkábban hallucinál, de ellenőrizni ekkor is kell."
+  },
+  {
+   "kerdes": "Melyik tanulási mód segít LEGINKÁBB megjegyezni az anyagot?",
+   "valaszok": [
+    "Ha az MI kikérdez, és én válaszolok",
+    "Ha elolvasom az MI összefoglalóját",
+    "Ha az MI megírja helyettem a jegyzetet"
+   ],
+   "helyes": 0,
+   "visszajelzes": "Az aktív felidézés (amikor te válaszolsz) sokkal hatékonyabb, mint az olvasás."
+  },
+  {
+   "kerdes": "Melyik eset csalás?",
+   "valaszok": [
+    "Az MI-vel íratott fogalmazást saját munkaként adom be",
+    "Az MI kikérdez a dolgozat előtt",
+    "Az MI-vel ellenőriztetem a helyesírást, és ezt jelzem"
+   ],
+   "helyes": 0,
+   "visszajelzes": "A kérdés mindig: ki gondolkodott, és jelezted-e az MI-használatot?"
+  },
+  {
+   "kerdes": "Mit jelent a szókratészi kérdezés az MI-vel?",
+   "valaszok": [
+    "Az MI kérdésekkel vezet rá a válaszra, de nem mondja meg",
+    "Az MI ókori görög filozófusként beszél",
+    "Én kérdezek, az MI pedig azonnal válaszol"
+   ],
+   "helyes": 0,
+   "visszajelzes": "A kérdések miatt neked kell gondolkodnod, ezért jobban megérted és megjegyzed."
+  },
+  {
+   "kerdes": "Az MI által készített tanulókártyán hibás évszám van. Mi a teendő?",
+   "valaszok": [
+    "Összevetem a forrással, és kijavítom",
+    "Megtanulom úgy, ahogy van",
+    "Kitörlöm az egész notebookot"
+   ],
+   "helyes": 0,
+   "visszajelzes": "Az MI-vel készült tanulóanyagot is ellenőrizni kell, mielőtt tanulsz belőle."
+  }
+ ]
+}

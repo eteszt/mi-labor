@@ -1,0 +1,56 @@
+{
+ "cim": "M2 kilépőjegy – Promptműhely",
+ "intro": "5 kérdés, kb. 3 perc. Ha 4/5 alatt van, nézd meg újra a prompt-recept kártyát, és töltsd ki még egyszer.",
+ "kerdesek": [
+  {
+   "kerdes": "„Írj fogalmazást a nyárról.” Melyik receptelem hiányzik ebből a promptból a LEGINKÁBB?",
+   "valaszok": [
+    "Szinte minden: szerep, háttér, forma és megkötés is",
+    "Csak a feladat hiányzik",
+    "Semmi, ez egy tökéletes prompt"
+   ],
+   "helyes": 0,
+   "visszajelzes": "Csak a feladat van meg. Nincs szerep, nincs háttér (kinek, milyen nyár?), nincs forma (hossz) és megkötés."
+  },
+  {
+   "kerdes": "Melyik adatot NEM szabad beírni egy chatbotba?",
+   "valaszok": [
+    "A jelszavadat",
+    "Egy matekfeladatot a tankönyvből",
+    "A kedvenc zenekarod nevét"
+   ],
+   "helyes": 0,
+   "visszajelzes": "Jelszót, lakcímet, telefonszámot és mások adatait soha ne írd be."
+  },
+  {
+   "kerdes": "Mit érdemes tenni, ha az MI első válasza nem jó?",
+   "valaszok": [
+    "Pontosítani: megmondani, mit változtasson (rövidebb, viccesebb, más forma)",
+    "Feladni, mert az MI nem érti",
+    "Ugyanazt a promptot újra elküldeni változtatás nélkül"
+   ],
+   "helyes": 0,
+   "visszajelzes": "Beszélgess vele: a javítást kérő második-harmadik prompt sokszor sokkal jobb választ hoz."
+  },
+  {
+   "kerdes": "Melyik a „Milyen formában?” receptelem példája?",
+   "valaszok": [
+    "„Legfeljebb 5 pontos felsorolásban válaszolj.”",
+    "„Legyél egy biológiatanár.”",
+    "„Ne használj bonyolult szavakat.”"
+   ],
+   "helyes": 0,
+   "visszajelzes": "A forma a hossz, a szerkezet és a hangnem. A szerep a „Ki legyél?”, a tiltás a „Mire figyelj?”."
+  },
+  {
+   "kerdes": "Miért kell a beadandók végére MI-nyilatkozat?",
+   "valaszok": [
+    "Hogy látszódjon, mire és hogyan használtad az MI-t, és mit ellenőriztél",
+    "Mert az MI használata tilos, és így lebukik, aki használta",
+    "Mert a Gemini kéri"
+   ],
+   "helyes": 0,
+   "visszajelzes": "Az MI-t szabad használni, ha a feladat engedi. A nyilatkozattal átlátható, mit csináltál te, és mit az MI."
+  }
+ ]
+}
