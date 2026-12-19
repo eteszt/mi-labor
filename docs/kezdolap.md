@@ -66,6 +66,6 @@ A ⭐ jelű **ráadás feladatok** nem kötelezők: annak szólnak, aki gyorsabb
 
 1. Csak iskolai Google-fiókkal dolgozunk, magánfiókot nem használunk.
 2. Személyes adatot (teljes név, cím, telefonszám, jelszó, fotó másokról) nem írunk be MI-be.
-3. Minden beadandó végén ott az MI-nyilatkozat.
+3. Minden elkészült munka végén ott az MI-nyilatkozat.
 
 [Az értékelés szempontjai →](/ertekeles)
