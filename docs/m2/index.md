@@ -16,16 +16,16 @@ Ugyanazt kérdezte két diák a Geminitől, mégis teljesen más választ kaptak
 
 ## Így haladj
 
-Fentről lefelé haladj. A ⭐ jelű B feladatok a heti 2 órás csoportoknak szólnak.
+Fentről lefelé haladj. A ⭐ jelű ráadás feladatok nem kötelezők.
 
 | | Bejegyzés | Típus | Pont |
 |---|---|---|---|
 |  | [M2.1 🎯 Indító – Miért kap az egyik ember jó választ, a másik rosszat?](/m2/m2-1) | Anyag |  |
 |  | [M2.2 🧪 Kipróbálás – Promptpárbaj](/m2/m2-2) | Feladat |  |
-| ⭐ | [M2.3 🎭 B – Interjú egy történelmi személlyel](/m2/m2-3) | Feladat |  |
+| ⭐ | [M2.3 🎭 Ráadás – Interjú egy történelmi személlyel](/m2/m2-3) | Feladat |  |
 |  | [M2.4 🛠️ Alkotás – Saját prompt-kártya](/m2/m2-4) | Feladat | 10 |
 |  | [M2.5 🛡️ Kipróbálás – Mit ne írj be egy chatbotba?](/m2/m2-5) | Feladat |  |
-| ⭐ | [M2.6 📚 B – Közös prompt-könyvtár](/m2/m2-6) | Feladat |  |
+| ⭐ | [M2.6 📚 Ráadás – Közös prompt-könyvtár](/m2/m2-6) | Feladat |  |
 |  | [M2.7 ✅ Kilépőjegy – Promptműhely](/m2/m2-7) | Kilépőjegy | 5 |
 |  | [M2.8 📓 Napló – M2](/m2/m2-8) | Anyag |  |
 

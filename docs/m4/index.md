@@ -16,15 +16,15 @@ Ma egyetlen mondatból pár másodperc alatt fotónak látszó kép készül. Ez
 
 ## Így haladj
 
-Fentről lefelé haladj. A ⭐ jelű B feladatok a heti 2 órás csoportoknak szólnak.
+Fentről lefelé haladj. A ⭐ jelű ráadás feladatok nem kötelezők.
 
 | | Bejegyzés | Típus | Pont |
 |---|---|---|---|
 |  | [M4.1 🎯 Indító – Egy mondatból kép, egy képből hazugság?](/m4/m4-1) | Anyag |  |
 |  | [M4.2 🛠️ Alkotás – MI-könyvborító egy kötelező olvasmányhoz](/m4/m4-2) | Feladat | 10 |
-| ⭐ | [M4.3 ⚖️ B – Vita: ki a szerző?](/m4/m4-3) | Feladat |  |
+| ⭐ | [M4.3 ⚖️ Ráadás – Vita: ki a szerző?](/m4/m4-3) | Feladat |  |
 |  | [M4.4 🧪 Kipróbálás – Valódi vagy generált?](/m4/m4-4) | Feladat |  |
-| ⭐ | [M4.5 🛡️ B – „Mit tegyél, ha veled történik?” kártya](/m4/m4-5) | Feladat |  |
+| ⭐ | [M4.5 🛡️ Ráadás – „Mit tegyél, ha veled történik?” kártya](/m4/m4-5) | Feladat |  |
 |  | [M4.6 ✅ Kilépőjegy – Képgenerálás és deepfake](/m4/m4-6) | Kilépőjegy | 5 |
 |  | [M4.7 📓 Napló – M4](/m4/m4-7) | Anyag |  |
 

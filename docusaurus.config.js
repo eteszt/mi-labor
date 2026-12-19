@@ -4,7 +4,7 @@ const { themes } = require('prism-react-renderer');
 /** @type {import('@docusaurus/types').Config} */
 const config = {
   title: 'MI-labor',
-  tagline: 'Mesterséges intelligencia a digitális kultúra órán, 10–11. évfolyam',
+  tagline: 'Gyakorlati bevezető a mesterséges intelligencia használatába',
   favicon: 'img/favicon.ico',
 
   url: 'https://eteszt.github.io',
@@ -49,7 +49,7 @@ const config = {
     },
     footer: {
       style: 'dark',
-      copyright: `MI-labor · Digitális kultúra · ${new Date().getFullYear()}`,
+      copyright: `MI-labor · ${new Date().getFullYear()}`,
     },
     docs: { sidebar: { hideable: true, autoCollapseCategories: true } },
     colorMode: { defaultMode: 'light', respectPrefersColorScheme: true },

@@ -16,15 +16,15 @@ Az MI ma már segít eldönteni, ki kap állásinterjút, hitelt, vagy milyen vi
 
 ## Így haladj
 
-Fentről lefelé haladj. A ⭐ jelű B feladatok a heti 2 órás csoportoknak szólnak.
+Fentről lefelé haladj. A ⭐ jelű ráadás feladatok nem kötelezők.
 
 | | Bejegyzés | Típus | Pont |
 |---|---|---|---|
 |  | [M6.1 🎯 Indító – Igazságos-e a gép?](/m6/m6-1) | Anyag |  |
 |  | [M6.2 🛠️ Alkotás – Kísérlet: így születik a torzított modell](/m6/m6-2) | Feladat | 10 |
-| ⭐ | [M6.3 🚗 B – Kinek a döntése? Önvezető autós dilemmák](/m6/m6-3) | Feladat |  |
+| ⭐ | [M6.3 🚗 Ráadás – Kinek a döntése? Önvezető autós dilemmák](/m6/m6-3) | Feladat |  |
 |  | [M6.4 🗣️ Kipróbálás – Vitázó asztal: tiltható-e az MI az iskolában?](/m6/m6-4) | Feladat |  |
-| ⭐ | [M6.5 👣 B – Adatlábnyom: mit tud rólam egy MI-szolgáltatás?](/m6/m6-5) | Feladat |  |
+| ⭐ | [M6.5 👣 Ráadás – Adatlábnyom: mit tud rólam egy MI-szolgáltatás?](/m6/m6-5) | Feladat |  |
 |  | [M6.6 ✅ Kilépőjegy – Torzítás, etika, adatvédelem](/m6/m6-6) | Kilépőjegy | 5 |
 |  | [M6.7 📓 Napló – M6](/m6/m6-7) | Anyag |  |
 

@@ -16,17 +16,17 @@ Az MI ma már másodpercek alatt ír működő programot. A programozók nagy r�
 
 ## Így haladj
 
-Fentről lefelé haladj. A ⭐ jelű B feladatok a heti 2 órás csoportoknak szólnak.
+Fentről lefelé haladj. A ⭐ jelű ráadás feladatok nem kötelezők.
 
 | | Bejegyzés | Típus | Pont |
 |---|---|---|---|
 |  | [M7.1 🎯 Indító – Az MI kódot ír. De ki ellenőrzi?](/m7/m7-1) | Anyag |  |
 |  | [M7.2 🧪 Kipróbálás – Magyarázd el, mit csinál ez a kód!](/m7/m7-2) | Feladat |  |
-| ⭐ | [M7.3 🐞 B – Hibakeresés MI-vel és nélküle](/m7/m7-3) | Feladat |  |
+| ⭐ | [M7.3 🐞 Ráadás – Hibakeresés MI-vel és nélküle](/m7/m7-3) | Feladat |  |
 |  | [M7.4 🛠️ Alkotás – Saját okos Scratch-projekt gépi tanulással](/m7/m7-4) | Feladat | 10 |
-| ⭐ | [M7.5 📈 B – Okosítsd tovább: tanítsd újra a modellt](/m7/m7-5) | Feladat |  |
+| ⭐ | [M7.5 📈 Ráadás – Okosítsd tovább: tanítsd újra a modellt](/m7/m7-5) | Feladat |  |
 |  | [M7.6 🧪 Kipróbálás – Teszteld az MI kódját!](/m7/m7-6) | Feladat |  |
-| ⭐ | [M7.7 🔄 B – Kódcsere: bővítsd és nézesd át](/m7/m7-7) | Feladat |  |
+| ⭐ | [M7.7 🔄 Ráadás – Kódcsere: bővítsd és nézesd át](/m7/m7-7) | Feladat |  |
 |  | [M7.8 ✅ Kilépőjegy – MI és programozás](/m7/m7-8) | Kilépőjegy | 5 |
 |  | [M7.9 📓 Napló – M7](/m7/m7-9) | Anyag |  |
 

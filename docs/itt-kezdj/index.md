@@ -14,7 +14,7 @@ slug: /itt-kezdj
 
 ## Így haladj
 
-Fentről lefelé haladj. A ⭐ jelű B feladatok a heti 2 órás csoportoknak szólnak.
+Fentről lefelé haladj. A ⭐ jelű ráadás feladatok nem kötelezők.
 
 | | Bejegyzés | Típus | Pont |
 |---|---|---|---|

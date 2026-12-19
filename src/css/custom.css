@@ -27,3 +27,6 @@
 .markdown img[alt="Modul-ikon"] { width: 56px; min-width: 56px; display: block; }
 .markdown .docusaurus-mermaid-container { margin: 1rem 0 .3rem; text-align: center; }
 @media (max-width: 700px) { .markdown img[alt^="Modul-illusztráció"] { float: none; width: 160px; margin: 0 auto 1rem; display: block; } }
+
+/* bemásolható promptok: sortörés görgetés helyett */
+.markdown div.language-text pre, .markdown div.language-text code { white-space: pre-wrap; word-break: break-word; }

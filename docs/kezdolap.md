@@ -8,7 +8,7 @@ sidebar_position: 0
 
 # 🤖 MI-labor
 
-**Digitális kultúra, 10–11. évfolyam, 2. félév.** Ebben a félévben nem az MI-ről fogsz hallgatni, hanem az MI-vel fogsz dolgozni: betanítasz egy saját gépi modellt, versenyzel promptokkal, lebuktatod a hazudó chatbotot, képet generálsz, és a végén a csapatoddal megoldasz egy valódi iskolai problémát.
+**Gyakorlati bevezető a mesterséges intelligencia használatába, középiskolásoknak.** Itt nem az MI-ről fogsz hallgatni, hanem az MI-vel fogsz dolgozni: betanítasz egy saját gépi modellt, versenyzel promptokkal, lebuktatod a hazudó chatbotot, képet generálsz, és a végén a csapatoddal megoldasz egy valódi iskolai problémát.
 
 :::tip[Hol kezdjem?]
 Ha most jársz itt először, kezdd a [0. modullal: Itt kezdj!](/itt-kezdj)
@@ -53,12 +53,14 @@ flowchart LR
 - ✅ **Kilépőjegy**: 5 kérdéses gyors kvíz, azonnali visszajelzéssel
 - 📓 **Napló**: 2-3 mondat a saját MI-naplódba
 
-A ⭐ jelű **B feladatok** a heti 2 órás csoportoknak szólnak, heti 1 óra mellett szorgalmi feladatok.
+A ⭐ jelű **ráadás feladatok** nem kötelezők: annak szólnak, aki gyorsabban halad, vagy mélyebbre menne.
 
-## Mi hol van?
+## Mit találsz itt?
 
-- **Ezen az oldalon:** a feladatok leírása, a tananyag, a diasorok és a letölthető feladatlapok.
-- **A Classroomban:** a beadás, a saját példányaid (feladatlap, MI-napló, haladási térkép), a pontozott kilépőjegyek, az MI-segédek (Gemek) és a forrásfüzetek, és a „Kérdezz itt!” fórum.
+- minden feladat leírását, a modulok tananyagát és diasorát,
+- letölthető feladatlapokat, sablonokat (MI-napló, haladási térkép) és nyomtatható kilépőjegyeket,
+- interaktív kilépőjegy-kvízeket azonnali visszajelzéssel,
+- a feladatokhoz tartozó MI-segédek bemásolható indító promptjait.
 
 ## Három alapszabály
 
