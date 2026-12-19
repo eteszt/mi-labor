@@ -4,38 +4,54 @@ title: "M7 – MI és programozás"
 sidebar_label: "📖 Tananyag"
 sidebar_position: 1
 slug: /m7
+description: Hogyan segít az MI a programozásban, hogyan írj jó kódpromptot, miért kell tesztelni, és hogyan építs gépi tanulást egy Scratch-projektbe.
+keywords: [programozás, Python, kódprompt, tesztelés, szélső eset, Scratch, Machine Learning for Kids]
 ---
+{/* KÉZZEL ÍRT – a convert.py nem írja felül */}
 
-# MI és programozás
+# 💻 MI és programozás
 
-![Modul-illusztráció: M7 – MI és programozás](/img/modulok/m7.svg)
+![Modul-illusztráció: MI és programozás](/img/modulok/m7.svg)
 
-Az MI ma már másodpercek alatt ír működő programot. A programozók nagy része használja is. De a generált kód is lehet hibás, és ha nem érted, mit csinál, nem veszed észre.
-Ebben a modulban az MI-vel megérted, kijavítod és teszteled a programokat, és építesz egy saját gépi tanulásos Scratch-projektet.
+Bálint egy kis programot szeretett volna, ami kiszámolja a jegyei átlagát, és megmondja, mennyi kell még a négyeshez. Sosem programozott, ezért megkérte a Geminit, hogy írja meg Pythonban. Tíz másodperc múlva ott volt a kód. Bálint bemásolta egy online szerkesztőbe, beírta a jegyeit, és a program kiírta: 4. Nagyjából ennyire számított, úgyhogy elégedett volt. Két héttel később kapott egy egyest, beírta azt is, és a program szerint az átlaga hirtelen 1 lett. Kiderült, hogy a program csak az utolsó beírt jegyet nézte, a többit elfelejtette. Az első próbánál az utolsó jegye véletlenül pont egy négyes volt.
 
-A mesterséges intelligencia ma már nemcsak programokból áll, hanem programokat is ír. A programozók egyre nagyobb része használ MI-asszisztenst. Ettől azonban a programozás nem lett felesleges: aki érti a kódot, az tudja ellenőrizni az MI munkáját.
+Az MI ma már másodpercek alatt ír működő programot, és a programozók nagy része használja is munka közben. Ettől azonban a programozás nem lett felesleges, sőt: **aki érti a kódot, az tudja ellenőrizni az MI munkáját**. Aki nem érti, az úgy jár, mint Bálint. Ebben a modulban megtanulod, hogyan használd az MI-t programozótársként úgy, hogy közben te is értsd, mi történik.
 
 ## Mire jó az MI a programozásban?
 
-- Magyarázat: elmagyarázza, mit csinál egy ismeretlen kód.
-- Hibakeresés: értelmezi a hibaüzenetet, és megmutatja, hol lehet a hiba.
-- Kódírás: egy leírás alapján megírja a program vázát.
-- Tanulás: példákat, gyakorlófeladatokat ad.
+Az MI nemcsak programokból áll, hanem programokat is ír. A nagy nyelvi modellek rengeteg nyilvános kódot láttak a tanulás során, ezért a programozási nyelveket is „beszélik”. Négy dologban különösen hasznosak:
+
+**Magyarázat.** Bemásolsz egy ismeretlen kódot, és megkéred, hogy magyarázza el soronként, egyszerű szavakkal. Ez az egyik legjobb módja annak, hogy programozni tanulj.
+
+**Hibakeresés.** A hibaüzenetek elsőre ijesztőek és angolok. Az MI lefordítja őket emberi nyelvre, és megmutatja, hol lehet a gond.
+
+**Kódírás.** Egy leírás alapján megírja egy program vázát. Ez gyors, de csak akkor biztonságos, ha utána érted és teszteled.
+
+**Gyakorlás.** Ad példákat és gyakorlófeladatokat a te szintedhez, és meg is nézi a megoldásodat.
 
 ## A jó kódprompt
 
-- Mit csináljon a program? Mi a bemenet, mi a kimenet?
-- Milyen nyelven, milyen környezetben? (Python, online szerkesztő)
-- Kinek magyarázza? („Kezdő vagyok, magyarázd el soronként.”)
-- Mit NE csináljon? („Ne javítsd ki, csak adj tippet.”)
+A kódpromptnál is a prompt-recept működik, de néhány dolog különösen fontos. A gép itt sem lát a fejedbe: nem tudja, mit szeretnél pontosan, milyen nyelven, és mennyire értesz hozzá.
 
-:::info[🧪 Próbáld ki!]
-Kérd meg a Geminit: „Kezdő vagyok. Írj egy 5 soros Python-programot, ami bekér egy számot, és kiírja, páros-e. Utána magyarázd el soronként.”
+- **Mit csináljon a program?** Mi a bemenet (mit ír be a felhasználó), és mi a kimenet (mit írjon ki)?
+- **Milyen nyelven, milyen környezetben?** Python, egy online szerkesztőben, kezdő szinten.
+- **Kinek magyarázza?** „Kezdő vagyok, magyarázd el soronként.” Ha ezt kihagyod, olyan kódot kaphatsz, amit nem értesz.
+- **Mit ne csináljon?** „Ne javítsd ki, csak adj tippet, hol a hiba.” Így te tanulsz, nem csak a gép dolgozik.
+
+:::tip[Egy jó kódprompt]
+> 🎯 **PROMPT:**
+> „Kezdő vagyok Pythonban, és egy online szerkesztőt használok. Írj egy rövid programot, ami bekér egy egész számot, és kiírja, hogy páros vagy páratlan. Legyen benne magyar nyelvű megjegyzés minden sor mellett. A végén magyarázd el, mit csinál a % jel, és adj egy hasonló gyakorlófeladatot, amit én oldok meg.”
 :::
 
-<Valasz id="m7:probald1" kerdes="Mit tapasztaltál?" />
+:::info[🧪 Próbáld ki!]
+Másold be a fenti promptot a Geminibe. A kapott programot futtasd a [Programiz online Python-szerkesztőben](https://www.programiz.com/python-programming/online-compiler/). Utána oldd meg a gyakorlófeladatot is, és kérd meg a Geminit, hogy nézze át.
+:::
+
+<Valasz id="m7:probald1" kerdes="Mit tapasztaltál? Értetted a kódot? Sikerült a gyakorlófeladat?" sorok={4} />
 
 ## Miért kell tesztelni?
+
+Az MI által írt kód gyakran lefut, és a legtöbb esetben jó eredményt is ad. A hibák általában a ritka, **szélső esetekben** bújnak meg: nulla, negatív szám, üres bemenet, elgépelés, különleges évszám. Bálint programja is jónak tűnt, amíg csak egyszer próbálta ki.
 
 ```mermaid
 flowchart LR
@@ -51,40 +67,53 @@ flowchart LR
   class B z
 ```
 
-Az MI által írt kód gyakran lefut, és a legtöbb esetben jó eredményt ad. A hibák a ritka, „szélső” eseteknél bújnak meg: nulla, negatív szám, üres bemenet, elgépelés, különleges évszám.
+A tesztelés lényege egyszerű, de sokan kihagyják: **a futtatás előtt leírod, mit vársz**, aztán összehasonlítod a kapott eredménnyel. Ez a sorrend fontos. Ha előbb futtatod, és csak utána gondolkodsz, könnyen elhiszed, hogy amit látsz, az jó, hiszen „a gép számolta”.
 
-A tesztelés lényege, hogy a program futtatása ELŐTT leírod, mit vársz, aztán összehasonlítod a kapott eredménnyel. Ha előbb futtatod, könnyen elhiszed, hogy amit látsz, az jó.
-
+Egy **teszteset** két részből áll: egy bemenetből és a hozzá várt eredményből. Nézd meg ezt a példát egy szökőév-függvényhez:
 
 ```python
 # Teszteset: bemenet → várt eredmény
 # szokoev(2024) → True
+# szokoev(2023) → False
 # szokoev(1900) → False   (100-zal osztható, 400-zal nem)
 # szokoev(2000) → True    (400-zal osztható)
 ```
 
+Az első kettő a „normál” eset, ezeket szinte minden program jól kezeli. Az utolsó kettő a szélső eset: itt derül ki, hogy a program tényleg a teljes szabályt ismeri-e. A feladatoknál látni fogod, hogy az MI sokszor pont ezt felejti el.
+
+:::warning[Ne add be, amit nem értesz]
+Ha egy MI által írt programot adsz be, legyél képes elmagyarázni minden sorát. Ha nem megy, kérj magyarázatot az MI-től addig, amíg érted. Ez az M5-ben tanult szabály a programozásban: ki gondolkodott?
+:::
+
 ## Gépi tanulás Scratch-ben
 
-A Machine Learning for Kids oldalon saját modellt tanítasz példákkal (mint az M1-ben a Teachable Machine-nel), aztán a modellt Scratch-blokként beépíted a programodba. Így a programod „okos” lesz: nem szabályokkal, hanem példák alapján dönt.
+A modul végén egy olyan programot készítesz, amely nem szabályokkal, hanem **példák alapján** dönt, pont úgy, ahogy az M1-ben láttad. A **Machine Learning for Kids** oldalon saját modellt tanítasz: például megadsz sok mondatot, amelyek a büféről, az órarendről vagy a könyvtárról szólnak. A modell ezekből megtanulja felismerni a kérdés témáját, még olyan mondatoknál is, amelyeket sosem látott.
 
+Ezután a modell egy új **Scratch-blokként** jelenik meg, és beépítheted a programodba. Így készíthetsz például egy iskolai segédet, amely felismeri, mire vonatkozik a kérdés, és válaszol rá, vagy egy figyelmeztetőt, amely jelzi, ha egy üzenet bántó.
+
+A legfontosabb tanulság ugyanaz lesz, mint az M1-ben és az M6-ban: **a modell annyira jó, amennyire a példái**. Ha kevés vagy egyoldalú példát adsz, a programod is hibázni fog.
 
 ## Fogalomtár
 
 | Fogalom | Jelentés |
 |---|---|
-| **Változó** | Névvel ellátott tároló egy értéknek (pl. pont_en = 0). |
+| **Változó** | Névvel ellátott tároló egy értéknek (pl. `pont_en = 0`). |
 | **Elágazás (if/else)** | A program egy feltételtől függően mást csinál. |
 | **Ciklus (for)** | Utasítások ismétlése. |
-| **Függvény** | Névvel ellátott, újrahasználható programrész (pl. szokoev(ev)). |
+| **Függvény** | Névvel ellátott, újrahasználható programrész (pl. `szokoev(ev)`). |
 | **Teszteset** | Bemenet és a hozzá várt eredmény, amivel a program helyességét ellenőrizzük. |
 | **Szélső eset** | Szokatlan vagy határon lévő bemenet, ahol a hibák gyakran rejtőznek. |
 
 ## Ellenőrizd magad
+
+Válaszolj a saját szavaiddal. Ha elakadsz, görgess vissza a megfelelő részhez.
 
 <Valasz id="m7:ell1" kerdes="Miért kell a várt eredményt a futtatás ELŐTT leírni?" />
 
 <Valasz id="m7:ell2" kerdes="Mondj 3 szélső esetet egy olyan programhoz, ami jegyátlagot számol!" />
 
 <Valasz id="m7:ell3" kerdes="Hogyan kérnél segítséget az MI-től úgy, hogy közben tanulj is?" />
+
+<Valasz id="m7:ell4" kerdes="Mi volt Bálint hibája, és hogyan vehette volna észre időben?" />
 
 **Mehetsz tovább:** [🧪 a modul feladataira →](/m7/feladatok)

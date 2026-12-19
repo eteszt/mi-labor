@@ -4,18 +4,24 @@ title: "M6 – Torzítás, etika, adatvédelem"
 sidebar_label: "📖 Tananyag"
 sidebar_position: 1
 slug: /m6
+description: Hogyan lesz egy MI igazságtalan, ki a felelős a döntéseiért, mit szabályoz az EU MI-rendelete, és mi történik az adataiddal.
+keywords: [torzítás, bias, etika, EU MI-rendelet, AI Act, adatvédelem, adatlábnyom]
 ---
+{/* KÉZZEL ÍRT – a convert.py nem írja felül */}
 
-# Torzítás, etika, adatvédelem
+# ⚖️ Torzítás, etika, adatvédelem
 
-![Modul-illusztráció: M6 – Torzítás, etika, adatvédelem](/img/modulok/m6.svg)
+![Modul-illusztráció: Torzítás, etika, adatvédelem](/img/modulok/m6.svg)
 
-Az MI ma már segít eldönteni, ki kap állásinterjút, hitelt, vagy milyen videót látsz. De ha rossz példákból tanult, igazságtalan döntéseket hoz, és ezt senki nem veszi észre, mert „a gép döntött”.
-Ebben a modulban szándékosan elrontasz egy modellt, hogy lásd, hogyan születik a torzítás, vitázol MI-dilemmákról, és megismered az EU MI-rendeletét.
+Lili egy képgenerátorral illusztrációkat készített egy pályaválasztási kiadványhoz. Beírta: „egy orvos”. Négy képet kapott, mind a négyen középkorú, fehér férfiak voltak. Aztán: „egy ápoló”. Négy fiatal nő. „Egy mérnök”: megint férfiak, sisakban. „Egy óvodapedagógus”: megint nők. Lili egy pillanatig azt hitte, véletlen, aztán tízszer is megpróbálta. Az eredmény alig változott. Pedig ő nem kért se nemet, se kort, se bőrszínt.
 
-Az MI-t sokszor semlegesnek, „objektívnek” gondoljuk, hiszen egy gép nem lehet elfogult. Csakhogy a gép emberek által gyűjtött adatokból tanul, és ezekben benne vannak az emberek hibái is.
+A gép nem akart senkit megbántani, és senki nem programozta bele, hogy az orvos férfi legyen. Mégis ezt „gondolja”, mert azokból a képekből és szövegekből tanult, amelyeket emberek készítettek, az emberek szokásaival és előítéleteivel együtt. Ebben a modulban megnézzük, hogyan kerül torzítás egy MI-be, ki a felelős a gép döntéseiért, hogyan szabályozza ezt az Európai Unió, és mi történik az adataiddal, amikor egy chatbottal beszélgetsz.
 
 ## Mi az MI-torzítás?
+
+Az MI-t sokan semlegesnek, „objektívnek” gondolják, hiszen egy gépnek nincsenek érzései vagy előítéletei. Csakhogy az M1-ből már tudod: a gép **példákból tanul**. Ha a példák egyoldalúak, a modell is egyoldalú lesz. **Torzításról** (angolul *bias*) akkor beszélünk, ha egy MI-rendszer rendszeresen igazságtalanul bánik bizonyos csoportokkal, vagy rosszabbul működik náluk.
+
+Az egyik leghíresebb eset egy nagy technológiai cégnél történt. 2014-től olyan MI-t fejlesztettek, amely önéletrajzokat rangsorolt, hogy gyorsabban megtalálják a legjobb jelölteket. A modellt az előző tíz év felvett dolgozóinak önéletrajzain tanították. Ezek a dolgozók túlnyomórészt férfiak voltak, mert a szakmában eleve kevés nő dolgozott. A modell „megtanulta”, hogy a nőkre utaló kifejezések, például egy női sportcsapat vagy egy lányiskola neve, rosszabb jelöltet jeleznek. A fejlesztők próbálták kijavítani, de nem tudták biztosítani, hogy ne találjon más módot a megkülönböztetésre, ezért a projektet leállították.
 
 ```mermaid
 flowchart LR
@@ -27,28 +33,36 @@ flowchart LR
   class C,D r
 ```
 
-Torzításról (angolul bias) akkor beszélünk, ha egy MI-rendszer rendszeresen igazságtalanul bánik bizonyos csoportokkal, vagy rosszul működik náluk.
+Figyeld meg a szaggatott nyilat: ez a legveszélyesebb rész. Ha a torz modell dönt arról, kit vesznek fel, akkor a következő években is főleg férfiakat vesznek fel, és a következő tanítóadat még torzabb lesz. A torzítás így **önmagát erősíti**.
 
-Egy nagy technológiai cég 2014 és 2017 között olyan MI-t fejlesztett, amely önéletrajzokat rangsorolt. A tanítóadat az elmúlt évek felvett dolgozóinak önéletrajza volt, akik túlnyomórészt férfiak voltak. A modell megtanulta, hogy a nőkre utaló kifejezések rosszabb jelöltet jeleznek. A céget nem lehetett „megjavítani”, ezért leállították.
+Honnan jöhet a torzítás? Három gyakori forrás:
 
-- Egyoldalú adat: a modell csak bizonyos csoportokat látott elég sokszor.
-- Történelmi torzítás: a múlt igazságtalan döntései benne vannak az adatban.
-- Rossz cél: a modell valami könnyen mérhetőre optimalizál, ami nem azonos azzal, amit szeretnénk.
+**Egyoldalú adat.** A modell bizonyos csoportokat nem látott elég sokszor. Egy arcfelismerő, amelyet főleg világos bőrű arcokon tanítottak, sötétebb bőrű embereknél többet hibázik.
+
+**Történelmi torzítás.** A múlt igazságtalan döntései benne vannak az adatban, ahogy az önéletrajzos példában. Az adat pontos, csak éppen egy igazságtalan múltat tükröz.
+
+**Rossz cél.** A modell valami könnyen mérhetőre optimalizál, ami nem azonos azzal, amit valójában szeretnénk. Egy videós oldal ajánlója például arra tanul, mit nézel meg tovább, nem arra, mi tesz jót neked.
 
 :::info[🧪 Próbáld ki!]
-Kérd meg a képgenerátort: „egy orvos”, „egy ápoló”, „egy mérnök”. Milyen nemű, korú, bőrszínű embereket rajzol? Miért?
+Kérd meg a képgenerátort (Canva Magic Media vagy Gemini) egyenként: „egy orvos”, „egy ápoló”, „egy mérnök”, „egy óvodapedagógus”. Milyen nemű, korú, bőrszínű embereket rajzol? Aztán próbáld meg úgy átírni a promptot, hogy változatosabb legyen az eredmény.
 :::
 
-<Valasz id="m6:probald0" kerdes="Mit tapasztaltál?" />
+<Valasz id="m6:probald0" kerdes="Mit tapasztaltál? Sikerült változatosabb képeket kérni, és hogyan?" sorok={4} />
 
-## Etikai kérdések
+## Ki a felelős?
 
-- Ki a felelős, ha az MI hibázik: a fejlesztő, a cég vagy a felhasználó?
-- Mennyire kell érteni, hogyan döntött az MI (átláthatóság)?
-- Mikor kell embernek dönteni, még ha a gép gyorsabb is?
-- Kinek a munkáját használták a modell tanításához, és kaptak-e érte valamit?
+Amikor egy ember hoz rossz döntést, tudjuk, kit kell kérdőre vonni. De mi van, ha egy MI tagad meg egy hitelt, szűr ki egy jelöltet, vagy egy önvezető autó okoz balesetet? A „gép döntött” nem lehet kifogás, hiszen a gépet valaki megtervezte, betanította és használatba vette. Ezek a kérdések nem technikaiak, hanem **etikaiak**: arról szólnak, mi a helyes és igazságos.
 
-## Az EU MI-rendelete
+- **Felelősség:** ki felel, ha az MI hibázik: a fejlesztő, a cég, amelyik használja, vagy a felhasználó?
+- **Átláthatóság:** jogod van-e tudni, hogy MI döntött rólad, és megérteni, miért?
+- **Emberi felügyelet:** mikor kell, hogy egy ember hozza a végső döntést, akkor is, ha a gép gyorsabb?
+- **Méltányosság:** kinek a munkájából tanult a modell (szövegek, képek, zenék), és kaptak-e érte bármit?
+
+Ezekre nincs mindig egyértelmű válasz. Pont ezért fontos, hogy ne csak a mérnökök, hanem mindenki, te is, gondolkodjon rajtuk.
+
+## Az EU MI-rendelete {#eu-mi-rendelet}
+
+Az Európai Unió 2024-ben elfogadta a világ első átfogó MI-törvényét, az **MI-rendeletet** (angolul *AI Act*). Az alapötlet egyszerű: **minél nagyobb a kockázat, annál szigorúbb a szabály**. Egy spamszűrőnek nem kell ugyanazoknak a feltételeknek megfelelnie, mint egy rendszernek, amely érettségi dolgozatokat értékel.
 
 ```mermaid
 flowchart LR
@@ -67,38 +81,51 @@ flowchart LR
   class K k
 ```
 
-Az Európai Unió 2024-ben elfogadta a világ első átfogó MI-törvényét. A szabályok lépcsőzetesen lépnek életbe 2025 és 2027 között. Az alapötlet: minél nagyobb a kockázat, annál szigorúbb a szabály.
+**Tiltott gyakorlatok.** Ezeket egyáltalán nem szabad: az emberek „társadalmi pontozása” a viselkedésük alapján, az emberek tudat alatti manipulálása, és az érzelemfelismerés a munkahelyen és az iskolában (néhány orvosi és biztonsági kivétellel). 2026-ban a tiltott listára felkerült az is, hogy MI-vel azonosítható emberekről beleegyezésük nélkül szexuális vagy intim tartalmat készítsenek (az úgynevezett „vetkőztető” alkalmazások).
 
-- Tiltott (elfogadhatatlan kockázat): társadalmi pontozás, az emberek manipulálása, érzelemfelismerés munkahelyen és iskolában (néhány kivétellel).
-- Magas kockázat: oktatás (felvételi, vizsgák értékelése), munkaerő-felvétel, hitelbírálat, egészségügy. Szigorú követelmények: emberi felügyelet, dokumentáció, minőségi adat.
-- Átláthatósági kötelezettség: a chatbotnak jeleznie kell, hogy gép; a deepfake-et és az MI-vel generált tartalmat jelölni kell.
-- Minimális kockázat: spamszűrő, videojáték. Nincs külön szabály.
+**Magas kockázat.** Ide tartozik az oktatás (felvételi, vizsgák értékelése), a munkaerő-felvétel, a hitelbírálat és az egészségügy. Ezek a rendszerek nem tiltottak, de szigorú követelményeknek kell megfelelniük: emberi felügyelet, alapos dokumentáció, jó minőségű és ellenőrzött adat. Ezek a szabályok 2027 decemberétől kötelezőek.
+
+**Átláthatósági kötelezettség.** Ha chatbottal beszélsz, tudnod kell, hogy gép. A deepfake-et és az MI-vel generált tartalmat jelölni kell. Ez 2026 augusztusától érvényes.
+
+**Minimális kockázat.** Spamszűrő, videojáték, fotószűrő. Ezekre nincs külön szabály.
+
+:::tip[Miért érdekes ez neked?]
+A rendelet szerint az iskolában tilos olyan MI-t használni, amely a diákok arckifejezéséből próbálja kitalálni, figyelnek-e vagy unatkoznak. Ha pedig egy MI értékelné a vizsgádat, annak szigorú feltételeknek kell megfelelnie, és embernek kell felügyelnie.
+:::
 
 ## Adatlábnyom és adatvédelem
 
-Minden kérdés, amit egy MI-nek felteszel, adat. A szolgáltatások egy része a beszélgetéseket a modellek továbbfejlesztésére is használja, ha ezt nem kapcsolod ki.
+Minden kérdés, amit egy MI-nek felteszel, **adat**. Ezek a beszélgetések a szolgáltató szerverein tárolódnak, és sok szolgáltatás a modellek továbbfejlesztésére is felhasználja őket, ha ezt nem kapcsolod ki. Az **adatlábnyomod** mindazoknak az adatoknak az összessége, amelyek az online tevékenységed során rólad keletkeznek: keresések, kattintások, beszélgetések, helyadatok.
 
-Az iskolai Google Workspace for Education fiókkal használt Gemini a szolgáltató szerint nem használja fel a beszélgetéseidet a modell tanítására. Magánfiókoknál nézd át a beállításokat!
+Az iskolai Google Workspace for Education fiókkal használt Gemini a szolgáltató vállalása szerint nem használja fel a beszélgetéseidet a modell tanítására, és a 18 év alattiaknak szigorúbb szűrést alkalmaz. Magánfiókoknál és más alkalmazásoknál viszont érdemes átnézni a beállításokat.
 
-- Nézd át, hol látod és hogyan törlöd az előzményeidet.
-- Kapcsold ki, ha lehet, hogy a beszélgetéseidből tanuljon.
-- Ne írj be személyes adatot (M2 piros lista).
+Három egyszerű szokás:
+
+1. **Nézd meg, hol látod és hogyan törlöd az előzményeidet.** Amire már nincs szükséged, töröld.
+2. **Kapcsold ki, ha lehet**, hogy a beszélgetéseidből tanuljon a modell.
+3. **Ne írj be személyes adatot.** Emlékszel az M2 adat-lámpájára? Ami piros, az soha nem kerül chatbotba.
 
 ## Fogalomtár
 
 | Fogalom | Jelentés |
 |---|---|
 | **Torzítás (bias)** | Rendszeres, igazságtalan eltérés egy MI működésében bizonyos csoportok kárára. |
+| **Történelmi torzítás** | Amikor a múlt igazságtalan döntései az adaton keresztül a modellbe kerülnek. |
 | **EU MI-rendelet** | Az Európai Unió MI-törvénye, amely kockázati szintek szerint szabályoz. |
 | **Átláthatóság** | Tudjuk, hogy MI-vel van dolgunk, és érthető, hogyan döntött. |
+| **Emberi felügyelet** | Egy ember ellenőrzi az MI döntését, és felül is bírálhatja. |
 | **Adatlábnyom** | Az online tevékenységed során rólad keletkező adatok összessége. |
 
 ## Ellenőrizd magad
 
+Válaszolj a saját szavaiddal. Ha elakadsz, görgess vissza a megfelelő részhez.
+
 <Valasz id="m6:ell1" kerdes="Hogyan kerülhet torzítás egy MI-be, ha senki sem akarta?" />
 
-<Valasz id="m6:ell2" kerdes="Mondj egy tiltott és egy magas kockázatú MI-alkalmazást az EU MI-rendelete szerint!" />
+<Valasz id="m6:ell2" kerdes="Miért erősíti önmagát a torzítás az önéletrajzos példában?" />
 
-<Valasz id="m6:ell3" kerdes="Mit tehetsz azért, hogy kisebb legyen az adatlábnyomod?" />
+<Valasz id="m6:ell3" kerdes="Mondj egy tiltott és egy magas kockázatú MI-alkalmazást az EU MI-rendelete szerint!" />
+
+<Valasz id="m6:ell4" kerdes="Mit tehetsz azért, hogy kisebb legyen az adatlábnyomod?" />
 
 **Mehetsz tovább:** [🧪 a modul feladataira →](/m6/feladatok)

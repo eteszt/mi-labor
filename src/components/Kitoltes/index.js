@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
-import { useTarolt, cimkezes, ELOTAG } from './tarolo';
+import { useTarolt, cimkezes, szerkezet, ELOTAG } from './tarolo';
+import { gyujt, modulNev, pdfAblak, szovegge } from './export';
 import styles from './styles.module.css';
 
 /** Szöveges válaszmező. Az oldal megjegyzi, amit beírsz. */
@@ -19,7 +20,7 @@ export function Valasz({ id, kerdes, sorok = 3, minta = '' }) {
 export function Tablazat({ id, cim, oszlopok, sorok = 4, elotoltes = [] }) {
   const n = Math.max(sorok, elotoltes.length);
   const [adat, setAdat] = useTarolt(id, {});
-  useEffect(() => cimkezes(id, cim || 'Táblázat'), [id, cim]);
+  useEffect(() => { cimkezes(id, cim || 'Táblázat'); szerkezet(id, { tipus: 'tabla', oszlopok, elotoltes, n }); }, [id, cim]);
   const allit = (r, c, val) => setAdat({ ...adat, [`${r}-${c}`]: val });
   return (
     <div className={styles.tablaKeret}>
@@ -45,7 +46,7 @@ export function Tablazat({ id, cim, oszlopok, sorok = 4, elotoltes = [] }) {
 /** Kártyarendező: minden kártyát egy oszlopba sorolsz. */
 export function Kartyak({ id, kartyak, oszlopok }) {
   const [v, setV] = useTarolt(id, {});
-  useEffect(() => cimkezes(id, 'Kártyarendezés'), [id]);
+  useEffect(() => { cimkezes(id, 'Kártyarendezés'); szerkezet(id, { tipus: 'kartya', kartyak, oszlopok }); }, [id]);
   return (
     <div className={styles.kartyak}>
       {kartyak.map((k, i) => (
@@ -65,7 +66,7 @@ export function Kartyak({ id, kartyak, oszlopok }) {
 /** Pipálható lista (pl. haladási térkép). */
 export function Pipak({ id, elemek }) {
   const [v, setV] = useTarolt(id, {});
-  useEffect(() => cimkezes(id, 'Haladás'), [id]);
+  useEffect(() => { cimkezes(id, 'Pipálós lista'); szerkezet(id, { tipus: 'pipa', elemek }); }, [id]);
   const kesz = elemek.filter((_, i) => v[i]).length;
   return (
     <div className={styles.pipak}>
@@ -92,33 +93,54 @@ export function MINyilatkozat({ id }) {
   );
 }
 
-/** Az összes eddigi válasz egy helyen: nyomtatás, másolás, letöltés, törlés. */
+/** Modulonkénti beküldés: PDF a modul összes válaszából. */
+export function Bekuldes({ modul }) {
+  const [nev, setNev] = useTarolt('_nev', '');
+  const [lista, setLista] = useState(null);
+  const [masolva, setMasolva] = useState(false);
+  const frissit = () => setLista(gyujt(modul));
+  useEffect(() => { frissit(); const t = setInterval(frissit, 3000); return () => clearInterval(t); }, [modul]);
+  const nyomtat = () => { const l = gyujt(modul); setLista(l); pdfAblak(`${modulNev(modul)} – válaszaim`, nev, l); };
+  const masol = () => { const l = gyujt(modul); setLista(l); navigator.clipboard.writeText(szovegge(`${modulNev(modul)} – válaszaim`, nev, l)); setMasolva(true); };
+  return (
+    <div className={styles.bekuldes}>
+      <p className={styles.bekuldesCim}>📤 Beküldés: mentsd PDF-be a modul válaszait</p>
+      <p>Ha végeztél a modullal, egy gombnyomással PDF-et készíthetsz <strong>az ebben a modulban kitöltött összes válaszodból</strong> (tananyag, feladatok, kilépőjegy, napló). Ezt a PDF-et küldd el a tanárodnak úgy, ahogy megbeszéltétek.</p>
+      <label className={styles.valasz}>
+        <span className={styles.kerdes}>A neved (rákerül a PDF-re):</span>
+        <input className={styles.nevMezo} value={nev} onChange={(e) => setNev(e.target.value)} placeholder="Vezetéknév Keresztnév, osztály" />
+      </label>
+      <p className={styles.mentve}>{lista ? `${lista.length} kitöltött válasz ebben a modulban` : ''}</p>
+      <div className={styles.gombsor}>
+        <button type="button" onClick={nyomtat} className={styles.fogomb}>📄 PDF készítése</button>
+        <button type="button" onClick={masol}>{masolva ? '✓ Kimásolva' : '📋 Másolás szövegként'}</button>
+      </div>
+      <details>
+        <summary onClick={frissit}>Mi kerül a PDF-be? (előnézet)</summary>
+        {lista && lista.length === 0 && <p>Ebben a modulban még nincs kitöltött válaszod ezen a gépen.</p>}
+        {lista && lista.map((s) => (
+          <div key={s.kulcs} className={styles.valaszaimElem}>
+            <strong>{s.feladat} · {s.cim}</strong>
+            <p>{s.szoveg}</p>
+          </div>
+        ))}
+      </details>
+      <p className={styles.apro}>A PDF-hez a megnyíló ablakban válaszd a „Mentés PDF-ként” célt. Ha nem nyílik meg, engedélyezd a felugró ablakokat ennél az oldalnál.</p>
+    </div>
+  );
+}
+
+const MODULOK = ['0', 'm1', 'm2', 'm3', 'm4', 'm5', 'm6', 'm7', 'm8'];
+
+/** Az összes eddigi válasz egy helyen: modulonkénti PDF, másolás, letöltés, törlés. */
 export function Valaszaim() {
   const [lista, setLista] = useState(null);
-  const betolt = () => {
-    const cimkek = JSON.parse(localStorage.getItem(ELOTAG + '_cimkek') || '{}');
-    const sor = [];
-    for (let i = 0; i < localStorage.length; i++) {
-      const k = localStorage.key(i);
-      if (!k.startsWith(ELOTAG) || k === ELOTAG + '_cimkek') continue;
-      const kulcs = k.slice(ELOTAG.length);
-      let v = JSON.parse(localStorage.getItem(k));
-      if (v === '' || v === null) continue;
-      if (typeof v === 'object') {
-        const ertekek = Object.values(v);
-        if (kulcs.includes(':tabla')) v = Object.entries(v).filter(([, x]) => x).map(([p, x]) => { const [r, c] = p.split('-'); return `${+r + 1}. sor, ${+c + 1}. oszlop: ${x}`; }).join('\n');
-        else if (ertekek.every((x) => typeof x === 'boolean')) v = `${ertekek.filter(Boolean).length} elem kipipálva`;
-        else v = `${ertekek.length} kártya besorolva`;
-      }
-      if (!v || v === '{}') continue;
-      sor.push({ kulcs, cim: cimkek[kulcs] || kulcs, v: String(v) });
-    }
-    sor.sort((a, b) => a.kulcs.localeCompare(b.kulcs, 'hu', { numeric: true }));
-    setLista(sor);
-  };
+  const [nev, setNev] = useTarolt('_nev', '');
+  const betolt = () => setLista(MODULOK.map((m) => ({ m, elemek: gyujt(m) })));
   useEffect(betolt, []);
   if (!lista) return null;
-  const szoveg = lista.map((s) => `${s.kulcs.split(':')[0].toUpperCase()} – ${s.cim}\n${s.v}\n`).join('\n');
+  const mind = lista.flatMap((x) => x.elemek);
+  const szoveg = szovegge('MI-labor – minden válaszom', nev, mind);
   const letolt = () => {
     const a = document.createElement('a');
     a.href = URL.createObjectURL(new Blob([szoveg], { type: 'text/plain;charset=utf-8' }));
@@ -131,18 +153,30 @@ export function Valaszaim() {
   };
   return (
     <div>
+      <label className={styles.valasz}>
+        <span className={styles.kerdes}>A neved (rákerül a PDF-re):</span>
+        <input className={styles.nevMezo} value={nev} onChange={(e) => setNev(e.target.value)} placeholder="Vezetéknév Keresztnév, osztály" />
+      </label>
       <div className={styles.gombsor}>
-        <button type="button" onClick={() => window.print()}>🖨️ Nyomtatás / PDF</button>
+        <button type="button" onClick={() => pdfAblak('MI-labor – minden válaszom', nev, mind)}>📄 PDF az összes válaszból</button>
         <button type="button" onClick={() => navigator.clipboard.writeText(szoveg)}>📋 Másolás</button>
         <button type="button" onClick={letolt}>💾 Letöltés szövegként</button>
         <button type="button" onClick={torol} className={styles.veszely}>🗑️ Minden törlése</button>
       </div>
-      {lista.length === 0 && <p>Még nincs kitöltött válaszod ezen a gépen.</p>}
-      {lista.map((s) => (
-        <div key={s.kulcs} className={styles.valaszaimElem}>
-          <strong>{s.kulcs.split(':')[0].toUpperCase()} · {s.cim}</strong>
-          <p>{s.v}</p>
-        </div>
+      {mind.length === 0 && <p>Még nincs kitöltött válaszod ezen a gépen.</p>}
+      {lista.filter((x) => x.elemek.length).map((x) => (
+        <section key={x.m}>
+          <h2>{modulNev(x.m)} <small>({x.elemek.length} válasz)</small></h2>
+          <div className={styles.gombsor}>
+            <button type="button" className={styles.fogomb} onClick={() => pdfAblak(`${modulNev(x.m)} – válaszaim`, nev, x.elemek)}>📄 PDF ebből a modulból</button>
+          </div>
+          {x.elemek.map((s) => (
+            <div key={s.kulcs} className={styles.valaszaimElem}>
+              <strong>{s.feladat} · {s.cim}</strong>
+              <p>{s.szoveg}</p>
+            </div>
+          ))}
+        </section>
       ))}
     </div>
   );

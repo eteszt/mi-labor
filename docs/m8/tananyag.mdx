@@ -4,28 +4,32 @@ title: "M8 – Záróprojekt"
 sidebar_label: "📖 Tananyag"
 sidebar_position: 1
 slug: /m8
+description: Csapatban egy valódi probléma megoldása MI-eszközökkel – témaválasztás, szerepek, okos MI-használat és a jó bemutató.
+keywords: [záróprojekt, csapatmunka, projektterv, MI-napló, bemutató]
 ---
+{/* KÉZZEL ÍRT – a convert.py nem írja felül */}
 
-# Záróprojekt
+# 🚀 Záróprojekt
 
-![Modul-illusztráció: M8 – Záróprojekt](/img/modulok/m8.svg)
+![Modul-illusztráció: Záróprojekt](/img/modulok/m8.svg)
 
-Itt a félév nagy dobása: csapatban (3-4 fő, de párban is lehet) választotok egy valódi problémát az iskolából vagy a környezetetekből, és MI-eszközökkel megoldjátok.
-Mindent használhattok, amit a félévben tanultatok: promptírás, képgenerálás, Gemini Notebook, gépi tanulás, programozás. A lényeg: dokumentáljátok, mire és hogyan használtátok az MI-t, és mit ellenőriztetek.
+Tavaly egy négyfős csapat azzal kezdte a záróprojektet, hogy panaszkodott: az alsóbb évesek mindig ugyanazokat kérdezik a büfé nyitvatartásáról, a könyvtárról és az órarendváltozásokról. Aztán rájöttek, hogy ez maga a projekt. Összegyűjtötték a leggyakoribb kérdéseket, a Machine Learning for Kids segítségével betanítottak egy modellt, amely felismeri, miről szól egy kérdés, és Scratch-ben építettek köré egy kis segédet. A Gemini segített a válaszszövegek megírásában, de mindegyiket ellenőrizték a titkárságon, mert kétszer is rossz nyitvatartást írt. A bemutatón az osztálytársaik élőben próbálták ki, és a program tízből nyolc kérdést jól ismert fel. A kettő, amit elrontott, lett a bemutató legviccesebb része, és a legtanulságosabb is.
 
-A záróprojektben mindent használhattok, amit a félévben tanultatok. A cél nem az, hogy az MI megcsinálja helyettetek, hanem hogy okosan, ellenőrizve és átláthatóan dolgozzatok vele, mint egy valódi munkahelyi csapat.
+Ez a félév nagy dobása. Csapatban (3-4 fő, de párban is lehet) választotok egy valódi problémát az iskolából vagy a környezetetekből, és MI-eszközökkel megoldjátok. Mindent használhattok, amit tanultatok: promptírást, képgenerálást, Gemini Notebookot, gépi tanulást, programozást. **A cél nem az, hogy az MI megcsinálja helyettetek**, hanem hogy okosan, ellenőrizve és átláthatóan dolgozzatok vele, ahogy egy valódi munkahelyi csapat is tenné.
 
-## 1. Válasszatok jó problémát
+## A projekt útja
+
+A projekt három szakaszból áll. Az elsőben megalakul a csapat, kiválasztjátok a problémát, és megírjátok a tervet. A másodikban dolgoztok, közben ellenőriztek és vezetitek a csapat MI-naplóját. A harmadikban beadjátok a kész munkát, és három percben bemutatjátok.
 
 ```mermaid
 flowchart LR
-  subgraph H16["16. hét"]
+  subgraph H16["1. szakasz"]
     A["Csapat"] --> B["Valódi probléma"] --> C["Projektterv"]
   end
-  subgraph H17["17. hét"]
+  subgraph H17["2. szakasz"]
     D["Munka MI-vel"] --> E["Ellenőrzés,<br/>csapat MI-napló"]
   end
-  subgraph H18["18. hét"]
+  subgraph H18["3. szakasz"]
     F["Beadás"] --> G["3 perces bemutató"]
   end
   C --> D
@@ -34,58 +38,81 @@ flowchart LR
   class A,B,C,D,E,F,G w
 ```
 
-- Valódi: tényleg van, akinek ez gond (diákok, tanárok, szülők, a környék).
-- Megoldható 3 hét alatt, néhány órában és egy kis otthoni munkával.
-- Kézzelfogható termék lesz a végén: plakát, kampány, kvízcsomag, program, útmutató, videóforgatókönyv.
+## Válasszatok jó problémát
 
-:::info[🧪 Próbáld ki!]
-Kérd meg a Geminit: „Egy gimnázium 10. osztályos diákjai vagyunk. Adj 10 ötletet olyan iskolai problémára, amit 3 hét alatt MI-eszközökkel megoldhatunk. Mindegyikhez írd oda, mi lenne a termék.” Aztán válogassatok, és alakítsátok a saját képetekre!
+A legtöbb projekt a témaválasztáson múlik. Egy jó probléma három dolognak felel meg:
+
+**Valódi.** Tényleg van, akinek ez gond: diákok, tanárok, szülők, a környéken élők. A „valami MI-s” nem probléma. Az viszont igen, hogy „az alsósok nem tudják, mit tegyenek, ha átverős üzenetet kapnak”.
+
+**Megoldható.** Belefér néhány órába és egy kis otthoni munkába. Inkább legyen kicsi és kész, mint nagy és félbehagyott.
+
+**Kézzelfogható termék lesz a végén.** Plakát, kampány, kvízcsomag, program, útmutató, videóforgatókönyv: valami, amit meg lehet mutatni és ki lehet próbálni.
+
+:::tip[Ötletgyűjtő prompt]
+> 🎯 **PROMPT:**
+> „Egy gimnázium 10. osztályos diákjai vagyunk, 4 fős csapat. Adj 10 ötletet olyan iskolai problémára, amit néhány hét alatt ingyenes MI-eszközökkel megoldhatunk. Mindegyikhez írd oda, kinek segítene, mi lenne a kész termék, és melyik eszközt használnánk. Ne legyen köztük olyan, amihez személyes adatot kellene gyűjteni.”
 :::
 
-<Valasz id="m8:probald0" kerdes="Mit tapasztaltál?" />
+:::info[🧪 Próbáld ki!]
+Futtassátok le a fenti promptot. A kapott ötletek kiindulópontok: válogassatok, keverjétek őket, és alakítsátok a saját képetekre. A legjobb ötlet gyakran az, amit a gép nem talált ki, de egy listájának olvasása közben jutott eszetekbe.
+:::
 
-## 2. Projektötletek
+<Valasz id="m8:probald0" kerdes="Melyik 3 ötlet tetszett a legjobban, és miért?" sorok={4} />
 
-- Kampány egy iskolai eseményhez (szalagavató, sportnap, jótékonysági gyűjtés): plakátok, posztok, meghívó.
-- Tanulócsomag az alsóbb évfolyamnak egy nehéz témából: tanulókártyák, kvíz, rövid magyarázó szöveg, ellenőrizve.
-- Iskolai GYIK-felismerő Scratch-program (ML for Kids), ami a gyakori kérdésekre válaszol.
-- „MI-biztonsági útmutató” szülőknek vagy alsósoknak: deepfake, adatvédelem, csalások.
-- Iskolaújság-különszám MI-vel: cikkek, illusztrációk, minden MI-jelöléssel és tényellenőrzéssel.
-- Menü- vagy edzésterv-tervező promptgyűjtemény és tesztelési jegyzőkönyv.
+## Projektötletek
 
-## 3. Szerepek a csapatban
+Ha nehezen indul az ötletelés, válasszatok ezek közül, vagy induljatok ki belőlük:
 
-- Projektvezető: figyeli a határidőket, ő tartja a kapcsolatot a tanárral.
-- MI-felelős: vezeti a csapat MI-naplót, figyeli, hogy minden MI-használat le legyen írva.
-- Ellenőr: minden MI-tartalmat ellenőriz (tények, források, működés).
-- Dizájner / bemutató felelős: a megjelenés és a bemutató.
-- Kis csapatban egy ember több szerepet is vihet.
+| Ötlet | Termék | Amit felhasználtok |
+|---|---|---|
+| Kampány egy iskolai eseményhez (szalagavató, sportnap, jótékonysági gyűjtés) | Plakátok, posztok, meghívó | Prompt-recept, képgenerálás, jelölés |
+| Tanulócsomag az alsóbb évfolyamnak egy nehéz témából | Tanulókártyák, kvíz, magyarázó szöveg | Gemini Notebook, ellenőrzés |
+| Iskolai GYIK-felismerő | Scratch-program | Machine Learning for Kids, tesztelés |
+| „MI-biztonsági útmutató” szülőknek vagy alsósoknak | Szórólap, rövid videóforgatókönyv | Deepfake, adatvédelem, csalások |
+| Iskolaújság-különszám | Cikkek, illusztrációk | Tényellenőrzés, MI-jelölés |
+| Menü- vagy edzésterv-tervező | Promptgyűjtemény, tesztjegyzőkönyv | Prompt-recept, tesztelés |
 
-## 4. Okos MI-használat a projektben
+## Szerepek a csapatban
 
-- Prompt-recept (M2): szerep, feladat, háttér, forma, megkötés.
-- Ellenőrzés 3 lépése (M3): Ki mondja? Hol van még? Mi hiányzik?
-- Jelölés (M4): minden MI-vel készült kép és szöveg legyen jelölve.
-- Forrásalapú munka (M5): a Gemini Notebookba töltsétek fel a saját forrásaitokat.
-- Tesztelés (M7): a program működését szélső esetekkel is próbáljátok ki.
-- Adatvédelem (M2, M6): valódi emberek személyes adatai nem kerülnek MI-be.
+Egy csapat akkor működik jól, ha mindenki tudja, miért felel. Kis csapatban egy ember több szerepet is vihet.
 
-## 5. A jó bemutató (3 perc)
+- **Projektvezető:** figyeli a határidőket, összefogja a munkát, ő tartja a kapcsolatot a tanárral.
+- **MI-felelős:** vezeti a csapat MI-naplót, és figyel arra, hogy minden MI-használat le legyen írva.
+- **Ellenőr:** minden MI-vel készült tartalmat ellenőriz: tények, források, működés.
+- **Dizájner és bemutató felelős:** a termék megjelenése és a bemutató.
 
-- 1 perc: a probléma (kinek, miért fontos?)
-- 1 perc: a megoldás, élőben vagy képeken
-- 30 mp: hogyan használtuk az MI-t, és mit ellenőriztünk
-- 30 mp: mit tanultunk, mit csinálnánk másképp
-- Legfeljebb 5 dia, kevés szöveg, nagy képek.
+## Okos MI-használat a projektben
+
+A záróprojekt az egész félév összefoglalása. Minden modulból hoztok magatokkal egy eszközt:
+
+| Modul | Amit itt használtok |
+|---|---|
+| **M2** Promptműhely | Prompt-recept: szerep, feladat, háttér, forma, megkötés |
+| **M3** Hazugságvadászat | Az ellenőrzés 3 lépése: Ki mondja? Hol van még? Mi hiányzik? |
+| **M4** Képgenerálás | Jó képprompt, és minden MI-vel készült kép jelölése |
+| **M5** Tanulótárs | Forrásalapú munka a Gemini Notebookban, a saját forrásaitokkal |
+| **M6** Etika | Adatvédelem: valódi emberek személyes adatai nem kerülnek MI-be |
+| **M7** Programozás | Tesztelés szélső esetekkel, és csak olyan kód, amit értetek |
+
+:::warning[Amit ne bízzatok az MI-re]
+A döntést arról, mi a probléma és mi a jó megoldás. A tények végső ellenőrzését. És mindent, amiben valódi emberekről van szó. Ezeket írjátok bele a projekttervbe is: „Mit nem bízunk az MI-re, és miért?”
+:::
+
+## A jó bemutató
+
+Három perc nagyon rövid, ezért minden másodpercnek célja van. Egy bevált szerkezet:
+
+1. **1 perc: a probléma.** Kinek gond, és miért fontos? Egy személyes történet vagy egy meglepő adat sokat segít.
+2. **1 perc: a megoldás.** Élőben, ha lehet. Ha nem, nagy képeken.
+3. **30 másodperc: az MI.** Mire használtátok, és mit ellenőriztetek? Itt jöhet egy hiba, amit az MI elkövetett, és ti elkaptátok.
+4. **30 másodperc: a tanulság.** Mit tanultatok, és mit csinálnátok másképp?
+
+Legfeljebb 5 dia, kevés szöveg, nagy képek. Egyszer próbáljátok el stopperrel.
 
 ## Ellenőrizd magad
 
-<Valasz id="m8:ell1" kerdes="Megvan a problémánk, és tudjuk, kinek segítünk?" />
+Mielőtt nekiálltok, menjetek végig ezen a listán a csapattal:
 
-<Valasz id="m8:ell2" kerdes="Mindenkinek van szerepe?" />
+<Pipak id="m8:ell" elemek={["Megvan a problémánk, és tudjuk, kinek segítünk", "Tudjuk, mi lesz a kész termék", "Mindenkinek van szerepe", "Eldöntöttük, ki vezeti a csapat MI-naplót", "Leírtuk, mit nem bízunk az MI-re", "Tudjuk, hogyan ellenőrizzük az MI munkáját"]} />
 
-<Valasz id="m8:ell3" kerdes="Vezetjük a csapat MI-naplót?" />
-
-<Valasz id="m8:ell4" kerdes="Minden MI-tartalmat ellenőriztünk és jelöltünk?" />
-
-**Mehetsz tovább:** [🧪 a modul feladataira →](/m8/feladatok)
+**Mehetsz tovább:** [🧪 a projekt lépéseire →](/m8/feladatok)

@@ -26,3 +26,12 @@ export function cimkezes(kulcs, felirat) {
     if (c[kulcs] !== felirat) { c[kulcs] = felirat; window.localStorage.setItem(ELOTAG + '_cimkek', JSON.stringify(c)); }
   } catch (e) { /* nem baj */ }
 }
+
+/** Szerkezet (oszlopok, kártyák, elemek) a PDF-hez és a Válaszaim oldalhoz. */
+export function szerkezet(kulcs, meta) {
+  try {
+    const c = JSON.parse(window.localStorage.getItem(ELOTAG + '_szerk') || '{}');
+    const uj = JSON.stringify(meta);
+    if (JSON.stringify(c[kulcs]) !== uj) { c[kulcs] = meta; window.localStorage.setItem(ELOTAG + '_szerk', JSON.stringify(c)); }
+  } catch (e) { /* nem baj */ }
+}

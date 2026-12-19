@@ -23,3 +23,8 @@
 @media print { .gombsor { display: none; } }
 .nyilatkozat summary { cursor: pointer; margin: 0; }
 .nyilatkozat[open] summary { margin-bottom: .5rem; }
+.bekuldes { border: 2px solid var(--ifm-color-primary); border-radius: 12px; padding: 1rem 1.2rem; margin: 2rem 0 1rem; background: var(--ifm-color-emphasis-100); }
+.bekuldesCim { font-size: 1.2rem; font-weight: 700; margin-bottom: .4rem; }
+.nevMezo { width: 100%; max-width: 420px; padding: .45rem .6rem; border: 1px solid var(--ifm-color-emphasis-400); border-radius: 8px; font: inherit; background: var(--ifm-background-color); color: inherit; }
+.fogomb { background: var(--ifm-color-primary) !important; color: #fff !important; border-color: var(--ifm-color-primary) !important; font-weight: 600; }
+.apro { font-size: .85rem; color: var(--ifm-color-emphasis-700); margin-top: .6rem; margin-bottom: 0; }

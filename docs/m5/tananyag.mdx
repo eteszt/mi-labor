@@ -4,18 +4,22 @@ title: "M5 – MI mint tanulótárs"
 sidebar_label: "📖 Tananyag"
 sidebar_position: 1
 slug: /m5
+description: Hogyan tanulj az MI-vel úgy, hogy te okosodj – aktív felidézés, Gemini Notebook, szókratészi kérdezés, és hol a határ a segítség és a csalás között.
+keywords: [tanulás, Gemini Notebook, NotebookLM, aktív felidézés, csalás, akadémiai becsületesség]
 ---
+{/* KÉZZEL ÍRT – a convert.py nem írja felül */}
 
-# MI mint tanulótárs
+# 📚 MI mint tanulótárs
 
-![Modul-illusztráció: M5 – MI mint tanulótárs](/img/modulok/m5.svg)
+![Modul-illusztráció: MI mint tanulótárs](/img/modulok/m5.svg)
 
-Az MI megírhatja helyetted a házit. Ettől viszont te semmit nem tanulsz. De az MI lehet egy türelmes korrepetáló is: kikérdez, elmagyaráz, gyakorlófeladatot ad.
-Ebben a modulban a saját jegyzetedből készítesz tanulócsomagot a Gemini Notebookkal, és közösen eldöntjük, hol a határ a segítség és a csalás között.
+Réka és Ádám ugyanarra a biológiadolgozatra készült, a sejtosztódásból. Mindketten a Geminit hívták segítségül. Réka megkérte, hogy írjon egy rövid, áttekinthető összefoglalót. Kapott egy szép, pontokba szedett oldalt, kétszer elolvasta, és úgy érezte, minden világos. Ádám mást kért: „Kérdezz ki a sejtosztódásból, egyszerre csak egy kérdéssel, és csak a válaszom után mondd meg, jó-e.” Az első öt kérdésből kettőt elrontott, bosszankodott, visszalapozott a jegyzetébe, aztán újra próbálta. Fárasztóbb volt, mint Rékáé.
 
-Az MI-vel kétféleképpen lehet tanulni: úgy, hogy ő dolgozik helyetted (és te semmit nem tanulsz), vagy úgy, hogy veled dolgozik (és sokkal gyorsabban fejlődsz). Ez a tananyag a második utat mutatja meg.
+A dolgozaton Ádám négyessel többet ért el. Réka összefoglalója hibátlan volt, csak éppen a dolgozat közben semmi nem jutott eszébe belőle. Ugyanaz az eszköz, ugyanannyi idő, és mégis más eredmény. Ebben a modulban megtudod, miért, és megtanulod, hogyan legyen az MI olyan tanulótárs, akitől tényleg okosabb leszel, nem csak kényelmesebb.
 
 ## Hogyan tanul az agy?
+
+Az agyad úgy működik, mint egy izom: attól erősödik, hogy dolgoztatod. Amikor elolvasol egy kész összefoglalót, az ismerősnek tűnik, és azt hiszed, tudod. Ezt az érzést a tanuláskutatók a **tudás illúziójának** hívják. Amikor viszont fejből kell felidézned valamit, megküzdesz vele, esetleg hibázol és javítasz, az agyad sokkal erősebb nyomot hagy.
 
 ```mermaid
 flowchart TB
@@ -33,28 +37,60 @@ flowchart TB
   class A1,A2,A3 a
 ```
 
-A tanulás attól működik, hogy az agyad dolgozik: felidéz, összekapcsol, elmagyaráz. Egy kész összefoglaló elolvasása kellemes, de kevés marad meg belőle. Ha viszont téged kérdeznek ki, vagy neked kell elmagyarázni valamit, az emlék sokkal erősebb lesz.
+Három módszer, amelyet a kutatások újra és újra hatékonynak találnak, és amelyekhez az MI kiváló segítség:
 
-- Aktív felidézés: válaszolj kérdésekre fejből, mielőtt megnéznéd a megoldást.
-- Ismétlés időközönként: ma, holnap, egy hét múlva.
-- Magyarázd el: ha el tudod magyarázni egy 10 évesnek, akkor érted.
+**Aktív felidézés.** Válaszolj kérdésekre fejből, mielőtt megnéznéd a megoldást. Ádám ezt csinálta. Az MI fáradhatatlanul tud kérdezni, és nem unja meg, ha ötödször is ugyanazt rontod el.
 
-## Gemini Notebook (NotebookLM)
+**Ismétlés időközönként.** Ne egy este alatt tanulj meg mindent. Ismételd át ma, holnap, és egy hét múlva. Kérd az MI-t, hogy minden alkalommal kicsit más kérdéseket tegyen fel.
 
-A Gemini Notebook egy forrásalapú MI-eszköz: azokból a forrásokból dolgozik, amelyeket te adsz meg (jegyzet, tankönyvfejezet, cikk, videó). A válaszaiban megmutatja, melyik forrás melyik részéből dolgozott.
+**Magyarázd el.** Ha el tudod magyarázni valakinek, például egy 10 évesnek, akkor tényleg érted. Az MI-t megkérheted, hogy játssza el a kisdiákot, és kérdezzen vissza, ha valami nem világos.
 
-- Kvíz és tanulókártyák a forrásaidból
-- Gondolattérkép a téma szerkezetéről
-- Hangos áttekintés (podcast) és összefoglaló
-- Kérdések a forrásaidhoz: „Mi a különbség X és Y között a jegyzetem szerint?”
-
-:::info[🧪 Próbáld ki!]
-Tölts fel egy oldalnyi jegyzetet, és kérd: „Kérdezz ki belőle 5 kérdéssel, egyesével, és csak a válaszom után mondd meg, jó-e.”
+:::tip[Kikérdező prompt]
+> 🎯 **PROMPT:**
+> „A sejtosztódásból írok dolgozatot, 10. osztályos biológia. Kérdezz ki belőle 8 kérdéssel. Egyszerre csak egy kérdést tegyél fel, és várd meg a válaszomat. Csak utána mondd meg, jó-e, és ha nem, magyarázd el röviden. A végén mondd meg, melyik részt kell még átnéznem.”
 :::
 
-<Valasz id="m5:probald1" kerdes="Mit tapasztaltál?" />
+## Gemini Notebook: a te forrásaidból dolgozik
+
+Az M3-ban láttad, hogy a chatbot néha kitalál dolgokat. Tanulásnál ez különösen kellemetlen: nem szeretnél hibás tényeket bemagolni. Erre jó megoldás a **Gemini Notebook** (korábbi nevén NotebookLM). Ez egy **forrásalapú** MI-eszköz: nem a „világ összes tudásából” válaszol, hanem azokból a forrásokból, amelyeket te adsz meg neki: a saját jegyzetedből, egy tankönyvfejezetből, egy cikkből vagy egy videóból. A válaszaiban kis számokkal megmutatja, melyik forrás melyik részéből dolgozott, így könnyen ellenőrizheted.
+
+Mit tud készíteni a forrásaidból?
+
+- **Kvízt és tanulókártyákat**, amelyekkel aktívan felidézhetsz.
+- **Gondolattérképet**, amelyen látod a téma szerkezetét: mi mihez kapcsolódik.
+- **Hangos áttekintést**: két „műsorvezető” podcastszerűen beszélget a jegyzetedről. Buszon, sétálás közben is hallgathatod.
+- **Válaszokat a kérdéseidre**, például: „Mi a különbség a mitózis és a meiózis között a jegyzetem szerint?”
+
+:::warning[Ez is hibázhat]
+A forrásalapú MI sokkal ritkábban téved, de nem tévedhetetlen. Félreérthet egy rosszul olvasható fotót, összemoshat két hasonló fogalmat, vagy kihagyhat valami fontosat. Amit generált, azt vesd össze a forrással, főleg mielőtt bemagolnád.
+:::
+
+:::info[🧪 Próbáld ki!]
+Nyisd meg a [Gemini Notebookot](https://notebooklm.google.com/) az iskolai fiókoddal. Tölts fel egy oldalnyi jegyzetet (fotót vagy Google Docsot) bármelyik tárgyból, és kérd: „Kérdezz ki belőle 5 kérdéssel, egyesével, és csak a válaszom után mondd meg, jó-e.”
+:::
+
+<Valasz id="m5:probald1" kerdes="Mit tapasztaltál? Jók voltak a kérdések? Talált hibát a válaszaidban?" sorok={4} />
+
+## Szókratészi tanulás
+
+Szókratész, az ókori athéni filozófus nem tartott előadásokat, és nem adott kész válaszokat. Ehelyett kérdezett. Kérdéseivel lépésről lépésre vezette rá a beszélgetőtársát arra, amit az addig maga sem tudott, hogy tud. Ezt hívjuk **szókratészi kérdezésnek**.
+
+Az MI alapból a gyors, kész választ szereti, de egyetlen mondattal átállíthatod. Ilyenkor nem mondja meg a megoldást, hanem kérdez, és a te gondolkodásodra épít. Lassabb, de amire így jössz rá, az a tiéd marad.
+
+:::tip[Szókratészi prompt]
+> 🎯 **PROMPT:**
+> „Nem értem, miért van évszakváltakozás. Ne mondd meg a választ! Kérdezz, egyszerre csak egyet, és vezess rá a megoldásra. Ha tévedek, ne javíts ki, hanem kérdezz rá, mi következne abból, amit mondtam.”
+:::
+
+:::info[🧪 Próbáld ki!]
+Másold be a fenti promptot a Geminibe, és beszélgess vele legalább öt kérdésig. Rájöttél a válaszra?
+:::
+
+<Valasz id="m5:probald3" kerdes="Mire jöttél rá, és milyen volt így tanulni?" sorok={4} />
 
 ## Segítség vagy csalás?
+
+Az MI-vel kétféleképpen lehet tanulni: úgy, hogy **helyetted dolgozik**, és úgy, hogy **veled dolgozik**. Az első kényelmes, de nem tanulsz belőle semmit. Ráadásul, ha a munkát a sajátodként adod be, az csalás.
 
 ```mermaid
 flowchart LR
@@ -70,38 +106,36 @@ flowchart LR
   class Q q
 ```
 
-Az MI használata nem csalás. Az a csalás, ha valaki más gondolkodását (az MI-ét) a sajátjaként adod be, vagy ha olyankor használod, amikor a tanár kifejezetten nélküle kérte.
+Fontos tisztázni: **az MI használata önmagában nem csalás**. Az a csalás, ha valaki más gondolkodását (az MI-ét) a sajátodként adod be, vagy ha olyankor használod, amikor a tanár kifejezetten nélküle kérte a munkát. A jó kérdés mindig ez: **ki gondolkodott?**
 
-- Rendben van: kikérdeztetés, magyarázat kérése, gyakorlófeladat, helyesírás-ellenőrzés (jelezve).
-- Attól függ: fordítás, vázlat, ötletelés. Itt a feladat célja és a jelzés dönt.
-- Csalás: kész házi vagy fogalmazás beadása sajátként, MI dolgozat közben.
+| | Példák |
+|---|---|
+| ✅ **Rendben van** | Kikérdeztetés, magyarázat kérése, gyakorlófeladat, helyesírás-ellenőrzés (jelezve) |
+| ⚠️ **Attól függ** | Fordítás, vázlat, ötletelés. Itt a feladat célja és az MI-nyilatkozat dönt |
+| ⛔ **Csalás** | Kész házi vagy fogalmazás beadása sajátként, chatbot dolgozat közben |
 
-## Szókratészi tanulás
-
-Szókratész, az ókori görög filozófus nem adott kész válaszokat a tanítványainak, hanem kérdéseivel vezette rá őket. Az MI-vel ezt könnyű megcsinálni: csak meg kell kérni rá.
-
-
-:::info[🧪 Próbáld ki!]
-Írd be a Geminibe: „Nem értem, miért van évszakváltakozás. Ne mondd meg a választ, hanem kérdezz, egyszerre csak egyet, amíg rá nem jövök!”
-:::
-
-<Valasz id="m5:probald3" kerdes="Mit tapasztaltál?" />
+Ezért van az MI-nyilatkozat a feladatok végén. Nem büntetés, hanem tisztesség: leírod, mire használtad az MI-t, és a tanárod így tudja értékelni, mi a te munkád.
 
 ## Fogalomtár
 
 | Fogalom | Jelentés |
 |---|---|
-| **Forrásalapú MI** | Olyan MI, amely a megadott forrásokból dolgozik, és hivatkozik rájuk. |
 | **Aktív felidézés** | Tanulási módszer: fejből válaszolsz, mielőtt megnéznéd a megoldást. |
+| **Tudás illúziója** | Az az érzés, hogy tudod, mert ismerősnek tűnik, pedig felidézni nem tudnád. |
+| **Forrásalapú MI** | Olyan MI, amely a megadott forrásokból dolgozik, és hivatkozik rájuk (pl. Gemini Notebook). |
 | **Szókratészi kérdezés** | Kész válasz helyett kérdésekkel rávezetni valakit a megoldásra. |
 | **Akadémiai becsületesség** | A saját és mások (és az MI) munkájának tisztességes jelölése. |
 
 ## Ellenőrizd magad
 
-<Valasz id="m5:ell1" kerdes="Miért jobb, ha az MI kikérdez, mint ha összefoglalót ír?" />
+Válaszolj a saját szavaiddal. Ha elakadsz, görgess vissza a megfelelő részhez.
 
-<Valasz id="m5:ell2" kerdes="Mondj egy példát segítségre és egy példát csalásra!" />
+<Valasz id="m5:ell1" kerdes="Miért ért el Ádám jobb eredményt, mint Réka?" />
 
-<Valasz id="m5:ell3" kerdes="Hogyan kérnéd meg az MI-t, hogy szókratészi módon segítsen?" />
+<Valasz id="m5:ell2" kerdes="Miben más a Gemini Notebook, mint egy sima chatbot?" />
+
+<Valasz id="m5:ell3" kerdes="Mondj egy példát segítségre és egy példát csalásra!" />
+
+<Valasz id="m5:ell4" kerdes="Hogyan kérnéd meg az MI-t, hogy szókratészi módon segítsen?" />
 
 **Mehetsz tovább:** [🧪 a modul feladataira →](/m5/feladatok)

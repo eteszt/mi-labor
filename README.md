@@ -1,28 +1,41 @@
 # MI-labor weboldal
 
-18 hetes, gyakorlati MI-bevezető kurzus középiskolásoknak.
+Gyakorlati MI-bevezető kurzus középiskolásoknak, önálló haladásra is.
 Élő oldal: https://eteszt.github.io/mi-labor/
 
-Docusaurus 3, GitHub Pages-re a `.github/workflows/deploy.yml` teszi ki minden `main`-re küldött változás után.
+Docusaurus 3. A `.github/workflows/deploy.yml` minden `main`-re küldött változás után kiteszi GitHub Pages-re.
 
-## Honnan jön a tartalom?
+## Felépítés
 
-A `docs/`, a `sidebars.js` és a `static/letoltes/` **generált**: ne kézzel szerkeszd őket.
-A tartalom forrása és a tanári anyag a privát `eteszt/mi-labor-tanari` repóban van (`forras/*.yaml`); a frissítés lépései annak README-jében.
+Modulonként három oldal:
 
-Frissítés:
+| Oldal | Link | Tartalom |
+|---|---|---|
+| Tananyag | `/m1` … `/m8` | olvasmányos szöveg, ábrák (Mermaid), kipróbálható promptok, „Próbáld ki”, fogalomtár, „Ellenőrizd magad” |
+| Feladatok | `/m1/feladatok` | lépésről lépésre, MI-segéd promptok, kitölthető mezők és táblázatok, MI-nyilatkozat; egy feladat: `/m1/feladatok#m1-4` |
+| Kilépőjegy és napló | `/m1/kilepojegy` | önellenőrző kvíz, napló, **Beküldés** (PDF a modul összes válaszából) |
+
+Ezen kívül: `/` (kezdőlap), `/itt-kezdj`, `/valaszaim` (minden válasz, modulonkénti PDF), `/ertekeles`.
+
+## Szerkesztés
+
+A `docs/**/*.mdx` fájlok kézzel szerkesztett tartalmak, ezek az igazság forrásai a diákoldalra (`KÉZZEL ÍRT` jelölés). A régi yaml-ből generáló lépések (`build_web.py`) az oldalhoz már nem használatosak.
+
+Kitölthető elemek (globálisan használhatók az MDX-ben, `src/components/Kitoltes`):
+
+- `<Valasz id="m3-2:v1" kerdes="…" sorok={3} />`
+- `<Tablazat id="…" cim="…" oszlopok={[…]} sorok={4} elotoltes={[[…]]} />`
+- `<Kartyak id="…" kartyak={[…]} oszlopok={[…]} />`
+- `<Pipak id="…" elemek={[…]} />`
+- `<MINyilatkozat id="m3-2" />`
+- `<Bekuldes modul="m3" />` és `<Valaszaim />`
+- `<Kviz id="m3" adat={…} />` (`src/components/Kviz`)
+
+Az azonosító eleje (`m3`, `m3-2`, `0`) dönti el, melyik modul PDF-jébe kerül a válasz. A válaszok csak a diák böngészőjében tárolódnak (localStorage, `mi-labor:` előtag); szerverre semmi nem kerül.
+
+A tanári útmutatók és a megoldókulcsok a privát `eteszt/mi-labor-tanari` repóban vannak, és szándékosan nem kerülnek az oldalra.
 
 ```bash
-python3 forras/_generator/abrak.py <csomag> <mmdc>     # ábrák PNG-be
-python3 forras/_generator/build.py <csomag>            # .docx/.pptx/.xlsx fájlok
-python3 forras/_generator/build_web.py <csomag> .      # weboldal-oldalak
+npm ci
 npm run build   # helyi ellenőrzés
 ```
-
-A tanári útmutatók és a megoldókulcsok szándékosan nem kerülnek az oldalra.
-
-## Linkek
-
-- Modul: `https://eteszt.github.io/mi-labor/m1` (… `m8`, a 0. modul: `/itt-kezdj`)
-- Egy bejegyzés: `https://eteszt.github.io/mi-labor/m1/m1-4` (az azonosítóból: M1.4 → `m1-4`)
-- Tananyag: `https://eteszt.github.io/mi-labor/m1/tananyag`

@@ -5,16 +5,23 @@ sidebar_label: "🧪 Feladatok"
 sidebar_position: 2
 slug: /m5/feladatok
 ---
+{/* KÉZZEL ÍRT – a convert.py nem írja felül */}
 
 # 🧪 Feladatok – MI mint tanulótárs
 
-Minden feladatot itt az oldalon csinálhatsz meg: a válaszaidat a mezőkbe írhatod, és a böngésző megjegyzi őket ezen a gépen. Az összeset a [Válaszaim](/valaszaim) oldalon találod meg egyben, ott ki is nyomtathatod vagy elmentheted.
+Minden feladatot itt az oldalon csinálhatsz meg: a válaszaidat a mezőkbe írhatod, és a böngésző megjegyzi őket ezen a gépen.
+
+:::tip[📤 Így küldöd be a munkádat]
+Ha végeztél a modullal, a [Kilépőjegy és napló](/m5/kilepojegy#bekuldes-resz) oldal alján egy gombnyomással **PDF-et készíthetsz a modul összes válaszából**, és azt küldöd el a tanárodnak. Fontos: a válaszaid csak ezen a gépen és ebben a böngészőben vannak meg, ezért a modult ugyanitt fejezd be, vagy időnként mentsd el a PDF-et.
+:::
 
 :::info[Hogyan haladj?]
 Fentről lefelé dolgozz. A ⭐ **ráadás** feladatok nem kötelezők, annak szólnak, aki gyorsabban halad, vagy mélyebbre menne.
 :::
 
 ## M5.2 🛠️ Alkotás – Saját tanulócsomag a Gemini Notebookkal {#m5-2}
+
+Ez a modul fő feladata, és talán a leghasznosabb is: a saját jegyzetedből készítesz olyan tanulócsomagot, amivel a következő dolgozatra tényleg felkészülsz. Közben ellenőrzöl is, mert a forrásalapú MI is hibázhat.
 
 *9. hét · 10 pont*
 
@@ -32,13 +39,21 @@ Fentről lefelé dolgozz. A ⭐ **ráadás** feladatok nem kötelezők, annak sz
 
 ### ✏️ Itt dolgozz
 
-*Amit elkészítesz: a téma, a forrásaid, képernyőkép a gondolattérképről, a talált hibák, a kvízeredményed, MI-nyilatkozat. Ha szeretnéd, oszd meg a notebookot a tanárral (csak megtekintés).*
+<Valasz id="m5-2:tema" kerdes="📚 A téma és a tárgy:" sorok={1} />
+
+<Valasz id="m5-2:forrasok" kerdes="📄 Milyen forrásokat adtál a notebookhoz?" sorok={2} />
+
+<Valasz id="m5-2:terkep" kerdes="🗺️ A gondolattérkép fő ágai (másold át vagy írd le):" sorok={4} />
 
 <Tablazat id="m5-2:tabla1" cim="Ellenőrzés" oszlopok={["Mit generált az MI?", "Mi a hiba / pontatlanság?", "Mi áll a forrásban?"]} sorok={3} elotoltes={[]} />
+
+<Valasz id="m5-2:eredmeny" kerdes="🎯 A kvízeredményed, és melyik kérdés volt a legnehezebb:" sorok={2} />
 
 <MINyilatkozat id="m5-2" />
 
 ## M5.3 🎧 Ráadás – Podcast a jegyzetedből: mit rontott el az MI? {#m5-3}
+
+A Gemini Notebook két „műsorvezető” beszélgetéseként fel tudja olvasni a jegyzetedet. Ez nagyon élvezetes, és pont ezért könnyű elhinni mindent, ami elhangzik. Most kritikus füllel hallgatod.
 
 *9. hét*
 
@@ -60,13 +75,15 @@ Fülhallgatóval dolgozz, majd párban mondjátok el egymásnak, mit találtatok
 
 ### ✏️ Itt dolgozz
 
-*Amit elkészítesz: A kitöltött táblázatot és egy mondatot: használnád-e tanuláshoz, és mire?.*
-
 <Tablazat id="m5-3:tabla1" cim="Podcast-jegyzet" oszlopok={["Időpont (perc:mp)", "Mit mondott?", "Jó / hibás / túlzó / hiányos?"]} sorok={6} elotoltes={[]} />
+
+<Valasz id="m5-3:hasznalnad" kerdes="Használnád-e tanuláshoz, és mire?" sorok={2} />
 
 <MINyilatkozat id="m5-3" />
 
 ## M5.4 ⚖️ Kipróbálás – Segítség vagy csalás? {#m5-4}
+
+Hol ér véget a segítség, és hol kezdődik a csalás? Nyolc rövid esetet találsz lent. Van, amelyik egyértelmű, és van, amelyiken sokat lehet vitatkozni.
 
 *10. hét*
 
@@ -74,7 +91,7 @@ Fülhallgatóval dolgozz, majd párban mondjátok el egymásnak, mit találtatok
 
 ### Lépésről lépésre
 
-1. Olvasd el a 8 esetet a feladatlapon.
+1. Olvasd el lent a táblázatban a 8 esetet.
 2. Mindegyiknél döntsd el: ✅ rendben van · ⚠️ attól függ · ⛔ csalás. Írj mellé egy indoklást.
 3. Írd meg a saját „határvonal-szabályodat” egy mondatban.
 
@@ -88,8 +105,6 @@ Kérdezd meg két ismerősödet 2-2 esetről, és írd le, miben értettetek egy
 
 ### ✏️ Itt dolgozz
 
-*Amit elkészítesz: A kitöltött táblázatot és a szabályodat.*
-
 <Tablazat id="m5-4:tabla1" cim="Esetkártyák" oszlopok={["Eset", "✅ / ⚠️ / ⛔", "Miért?"]} sorok={8} elotoltes={[["1. Anna megkéri az MI-t, hogy kérdezze ki a töriből a dolgozat előtt."], ["2. Bence az MI-vel íratja meg a magyarfogalmazását, és beadja."], ["3. Csilla megírja a fogalmazását, és az MI-vel kijavíttatja a helyesírást."], ["4. Dani a matekházi feladatainak megoldását az MI-vel számoltatja ki, és lemásolja."], ["5. Emma nem érti a fizikafeladatot, ezért megkéri az MI-t, hogy lépésenként vezesse rá a megoldásra."], ["6. Feri a kiselőadása diáit MI-vel generálja, de a szöveget ő írja, és jelzi az MI-használatot."], ["7. Gréta a dolgozat közben a telefonján kérdezi a chatbotot."], ["8. Hanna MI-vel fordíttatja le az angol házi szövegét, majd átírja a saját szavaival."]]} />
 
 <Valasz id="m5-4:v1" kerdes="Az én határvonal-szabályom:" />
@@ -97,6 +112,8 @@ Kérdezd meg két ismerősödet 2-2 esetről, és írd le, miben értettetek egy
 <MINyilatkozat id="m5-4" />
 
 ## M5.5 🤔 Ráadás – Tanulj kérdésekből: a Szókratészi tanulótárs {#m5-5}
+
+Ebben a feladatban egy olyan MI-vel beszélgetsz, amely soha nem mondja meg a választ. Elsőre idegesítő, aztán rájössz, hogy így sokkal jobban megérted a dolgokat.
 
 *10. hét*
 
@@ -128,10 +145,8 @@ Mindig magyarul, tegezve, röviden válaszolj.
 
 ### ✏️ Itt dolgozz
 
-*Amit elkészítesz: A saját magyarázatodat, és 2-3 mondatot: jobb volt így tanulni, mint kész választ kapni? Miért?.*
-
 <Valasz id="m5-5:v1" kerdes="A saját magyarázatom:" />
 
-<Valasz id="m5-5:v2" kerdes="Így tanulni… (2-3 mondat)" />
+<Valasz id="m5-5:v2" kerdes="Jobb volt így tanulni, mint kész választ kapni? Miért? (2-3 mondat)" />
 
 <MINyilatkozat id="m5-5" />
