@@ -81,16 +81,32 @@ export function Pipak({ id, elemek }) {
   );
 }
 
-/** MI-nyilatkozat: a négy kérdés kitölthetően. */
+const NEM_HASZNALT = 'A feladat megoldásához nem használtam generatív mesterséges intelligenciát.';
+
+function NemHasznaltam({ id }) {
+  const [v, setV] = useTarolt(id, '');
+  useEffect(() => cimkezes(id, 'Generatív MI használata'), [id]);
+  return (
+    <label className={styles.nemHasznalt}>
+      <input type="checkbox" checked={!!v} onChange={(e) => setV(e.target.checked ? NEM_HASZNALT : '')} /> {NEM_HASZNALT}
+    </label>
+  );
+}
+
+/** MI-nyilatkozat: vagy a „nem használtam” pipa, vagy a négy kérdés kitölthetően. */
 export function MINyilatkozat({ id }) {
   return (
-    <details className={styles.nyilatkozat}>
-      <summary className={styles.kerdes}>✍️ MI-nyilatkozat – töltsd ki, ha ennél a feladatnál MI-t használtál</summary>
-      <Valasz id={`${id}:nyil1`} kerdes="1. Melyik MI-eszközt használtam?" sorok={1} />
-      <Valasz id={`${id}:nyil2`} kerdes="2. Mire használtam? (ötlet, szöveg, kép, javítás, ellenőrzés…)" sorok={2} />
-      <Valasz id={`${id}:nyil3`} kerdes="3. Mi volt a legfontosabb promptom?" sorok={2} />
-      <Valasz id={`${id}:nyil4`} kerdes="4. Mit ellenőriztem vagy javítottam az MI munkáján?" sorok={2} />
-    </details>
+    <div className={styles.nyilatkozat}>
+      <p className={styles.kerdes}>✍️ MI-nyilatkozat</p>
+      <NemHasznaltam id={`${id}:nyil0`} />
+      <details>
+        <summary>Ha ennél a feladatnál MI-t használtál, nyisd le, és válaszolj a négy kérdésre</summary>
+        <Valasz id={`${id}:nyil1`} kerdes="1. Melyik MI-eszközt használtam?" sorok={1} />
+        <Valasz id={`${id}:nyil2`} kerdes="2. Mire használtam? (ötlet, szöveg, kép, javítás, ellenőrzés…)" sorok={2} />
+        <Valasz id={`${id}:nyil3`} kerdes="3. Mi volt a legfontosabb promptom?" sorok={2} />
+        <Valasz id={`${id}:nyil4`} kerdes="4. Mit ellenőriztem vagy javítottam az MI munkáján?" sorok={2} />
+      </details>
+    </div>
   );
 }
 
@@ -127,7 +143,7 @@ export function Bekuldes({ modul }) {
           </div>
         ))}
       </details>
-      <p className={styles.apro}>A PDF-hez a megnyíló ablakban válaszd a „Mentés PDF-ként” célt. Ha nem nyílik meg, engedélyezd a felugró ablakokat ennél az oldalnál. <strong>Közös iskolai gépen</strong> a PDF elmentése után töröld innen a modul válaszait, hogy a következő diák ne lássa őket. Ha másik gépen folytatnád, a <Link to="/valaszaim">Válaszaim</Link> oldalon fájlba is mentheted a munkádat.</p>
+      <p className={styles.apro}>A PDF-hez a megnyíló ablakban válaszd a „Mentés PDF-ként” célt. Ha nem nyílik meg, engedélyezd a felugró ablakokat ennél az oldalnál. Minden óra végén készíts biztonsági mentést: a <Link to="/valaszaim">Válaszaim</Link> oldalon mentsd fájlba a munkádat, és tedd fel a Google Drive-odra. Törölni csak akkor kell, ha másokkal közös felhasználói fiókot használsz.</p>
     </div>
   );
 }
@@ -185,7 +201,7 @@ export function Valaszaim() {
           <button type="button" onClick={torol} className={styles.veszely}>🗑️ Minden válaszom törlése ezen a gépen</button>
         </div>
         {uzenet && <p className={styles.mentve}>{uzenet}</p>}
-        <p className={styles.apro}>Közös iskolai gépen az óra végén mentsd el a munkádat (fájlba vagy PDF-be), aztán töröld innen a válaszaidat, hogy a következő diák ne lássa őket.</p>
+        <p className={styles.apro}>Minden óra végén mentsd fájlba a munkádat, és töltsd fel a Google Drive-odra. Másik gépen innen töltheted vissza. A törlés csak akkor kell, ha másokkal közös felhasználói fiókot használsz.</p>
       </div>
       {mind.length === 0 && <p>Még nincs kitöltött válaszod ezen a gépen.</p>}
       {lista.filter((x) => x.elemek.length).map((x) => (

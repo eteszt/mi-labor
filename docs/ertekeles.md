@@ -41,13 +41,15 @@ Minden modulnak van egy fő, **🛠️ Alkotás** feladata: ez a modul terméke.
 | 0 | Még nem | A minta szinte változatlanul. |
 
 ### Látszik a gondolkodás?
-*MI-nyilatkozat kitöltve, a diák ellenőrizte az MI munkáját.*
+*MI-nyilatkozat kitöltve: a diák ellenőrizte az MI munkáját, vagy jelölte, hogy nem használt generatív MI-t.*
 
 | Pont | Szint | Leírás |
 |---|---|---|
-| 3 | Kiváló | Teljes MI-nyilatkozat, és leírja, mit ellenőrzött vagy javított. |
-| 1 | Részben | Van MI-nyilatkozat, de ellenőrzés nincs. |
-| 0 | Még nem | Nincs MI-nyilatkozat. |
+| 3 | Kiváló | Teljes MI-nyilatkozat, és leírja, mit ellenőrzött vagy javított. **Vagy:** bejelölte, hogy nem használt generatív MI-t, és a munkájában látszanak és indokoltak a saját döntései. |
+| 1 | Részben | Van MI-nyilatkozat, de ellenőrzés nincs. **Vagy:** bejelölte, hogy nem használt MI-t, de a döntései nincsenek megindokolva. |
+| 0 | Még nem | Se MI-nyilatkozat, se jelölés. |
+
+Ha egy feladatnál az MI használata választható, az önállóan dolgozó diák nem kerül hátrányba: a „nem használtam generatív MI-t” jelöléssel ugyanúgy megkaphatja a teljes pontot. Ha a feladat kifejezetten MI-eszköz kipróbálását kéri, ott a négy kérdéses nyilatkozatot kell kitölteni.
 
 **Összesen: 8 pont feladatonként**
 

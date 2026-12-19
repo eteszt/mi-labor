@@ -30,3 +30,5 @@
 .apro { font-size: .85rem; color: var(--ifm-color-emphasis-700); margin-top: .6rem; margin-bottom: 0; }
 .fajlGomb { font-size: .9rem; padding: .35rem .7rem; border-radius: 8px; border: 1px solid var(--ifm-color-emphasis-300); background: var(--ifm-background-color); cursor: pointer; }
 .fajlGomb input { display: none; }
+.nemHasznalt { display: block; margin: .2rem 0 .8rem; cursor: pointer; }
+.nemHasznalt input { margin-right: .4rem; }
