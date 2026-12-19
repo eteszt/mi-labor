@@ -11,7 +11,7 @@ Modulonként három oldal:
 
 | Oldal | Link | Tartalom |
 |---|---|---|
-| Tananyag | `/m1` … `/m8` | olvasmányos szöveg, ábrák (Mermaid), kipróbálható promptok, „Próbáld ki”, fogalomtár, „Ellenőrizd magad” |
+| Tananyag | `/m1` … `/m10` | olvasmányos szöveg, ábrák (Mermaid), kipróbálható promptok, „Próbáld ki”, fogalomtár, „Ellenőrizd magad” |
 | Feladatok | `/m1/feladatok` | lépésről lépésre, MI-segéd promptok, kitölthető mezők és táblázatok, MI-nyilatkozat; egy feladat: `/m1/feladatok#m1-4` |
 | Kilépőjegy és napló | `/m1/kilepojegy` | önellenőrző kvíz, napló, **Beküldés** (PDF a modul összes válaszából) |
 

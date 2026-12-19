@@ -9,7 +9,9 @@ const CIMEK = {
   m5: 'M5 – MI mint tanulótárs',
   m6: 'M6 – Torzítás, etika, adatvédelem',
   m7: 'M7 – MI és programozás',
-  m8: 'M8 – Záróprojekt',
+  m8: 'M8 – MI-ügynökök és az MI megtévesztése',
+  m9: 'M9 – Hang, kép, videó és a környezet',
+  m10: 'M10 – Záróprojekt',
 };
 
 export const modulNev = (m) => CIMEK[m] || m.toUpperCase();
@@ -22,8 +24,9 @@ const olvas = (k, alap) => {
 function hely(kulcs) {
   const [elso, mezo] = kulcs.split(':');
   if (elso === '0') return mezo.startsWith('bev') ? { feladat: 'Bevezető', rend: 5 } : { feladat: 'Itt kezdj!', rend: 0 };
-  const f = elso.match(/^m(\d)-(\d+)$/);
+  const f = elso.match(/^m(\d+)-(\d+)$/);
   if (f) return { feladat: `M${f[1]}.${f[2]} feladat`, rend: 100 + Number(f[2]) };
+  if (mezo.startsWith('onert')) return { feladat: 'Kurzuszáró önértékelés', rend: 900 };
   if (mezo === 'kviz') return { feladat: 'Kilépőjegy', rend: 900 };
   if (/^(naplo|kesz)/.test(mezo)) return { feladat: 'Napló', rend: 950 };
   return { feladat: 'Tananyag', rend: 10 };

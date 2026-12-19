@@ -143,7 +143,7 @@ module.exports = {
     },
     {
       "type": "category",
-      "label": "🏁 M8 – Záróprojekt",
+      "label": "🤖 M8 – MI-ügynökök és az MI megtévesztése",
       "collapsed": true,
       "link": {
         "type": "doc",
@@ -155,7 +155,44 @@ module.exports = {
           "id": "m8/tananyag",
           "label": "📖 Tananyag"
         },
-        "m8/feladatok"
+        "m8/feladatok",
+        "m8/kilepojegy"
+      ]
+    },
+    {
+      "type": "category",
+      "label": "🎙️ M9 – Hang, kép, videó és a környezet",
+      "collapsed": true,
+      "link": {
+        "type": "doc",
+        "id": "m9/tananyag"
+      },
+      "items": [
+        {
+          "type": "doc",
+          "id": "m9/tananyag",
+          "label": "📖 Tananyag"
+        },
+        "m9/feladatok",
+        "m9/kilepojegy"
+      ]
+    },
+    {
+      "type": "category",
+      "label": "🏁 M10 – Záróprojekt",
+      "collapsed": true,
+      "link": {
+        "type": "doc",
+        "id": "m10/tananyag"
+      },
+      "items": [
+        {
+          "type": "doc",
+          "id": "m10/tananyag",
+          "label": "📖 Tananyag"
+        },
+        "m10/feladatok",
+        "m10/kilepojegy"
       ]
     },
     {

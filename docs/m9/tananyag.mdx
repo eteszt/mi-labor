@@ -1,0 +1,140 @@
+---
+id: tananyag
+title: "M9 – Hang, kép, videó és a környezet"
+sidebar_label: "📖 Tananyag"
+sidebar_position: 1
+slug: /m9
+description: Multimodális MI – amikor a gép lát, hall és beszél –, a hangklónozás veszélyei, és mennyi energiát és vizet használ az MI.
+keywords: [multimodális MI, beszédfelismerés, képértelmezés, hangklónozás, adatközpont, energia, vízfelhasználás]
+---
+{/* KÉZZEL ÍRT */}
+
+# 🎙️ Hang, kép, videó és a környezet
+
+![Modul-illusztráció: Hang, kép, videó és a környezet](/img/modulok/m9.svg)
+
+Eszter a kémiaházin akadt el. Lefotózta a feladatot a telefonjával, feltöltötte a Geminibe, és megkérdezte: „Nem értem, hogyan kell ezt rendezni. Ne oldd meg, csak segíts elindulni.” A Gemini elolvasta a fényképről a reakcióegyenletet, és kérdésekkel vezette végig. Este angolt gyakorolt: hangosan beszélgetett az MI-vel, amely kijavította a kiejtését. Lefekvés előtt még egy rövid videóról kérte, hogy foglalja össze, mit mond benne a tudós a fekete lyukakról.
+
+Vacsoránál elmesélte a nagyapjának, aki csak ennyit kérdezett: „És ez mind mennyi áramot fogyaszt?” Eszter nem tudta a választ. Ebben a modulban megnézzük, hogyan lát, hall és beszél ma az MI, mire figyelj, ha hangot, képet vagy videót adsz neki, és megpróbálunk válaszolni Eszter nagyapjának is.
+
+## Amikor a gép lát, hall és beszél
+
+A korai chatbotok csak szöveget értettek és szöveget írtak. A mai modellek **multimodálisak**: többféle „érzékszervük” van. Képet, hangot és videót is tudnak fogadni, és sokszor elő is tudnak állítani. Ugyanaz a modell elolvassa a lefotózott füzetlapot, meghallgatja a kérdésedet, és hangosan válaszol.
+
+```mermaid
+flowchart LR
+  subgraph BE["Amit kap"]
+    direction TB
+    B1["✍️ szöveg"]
+    B2["🖼️ kép, fotó"]
+    B3["🎤 hang, beszéd"]
+    B4["🎬 videó"]
+  end
+  M(("Multimodális<br/>modell"))
+  subgraph KI["Amit készít"]
+    direction TB
+    K1["✍️ szöveg"]
+    K2["🖼️ kép"]
+    K3["🔊 beszéd"]
+    K4["🎬 videó"]
+  end
+  BE --> M --> KI
+  classDef m fill:#dbeafe,stroke:#2563eb,color:#0f172a
+  class M m
+```
+
+Néhány példa arra, mit jelent ez a gyakorlatban:
+
+**Képértelmezés.** Lefotózol egy feladatot, egy táblát, egy növényt vagy egy grafikont, és megkérdezed, mi látható rajta. A modell nemcsak „felismeri” a képet, hanem beszélni is tud róla: mi van a grafikonon, mit jelent a felirat, mi a hiba a rajzon.
+
+**Beszédfelismerés.** Hangosan mondod, ő leírja. Így működik a diktálás (például a Google Dokumentumokban az Eszközök › Hangalapú gépelés), a videók automatikus felirata, vagy amikor hangüzenetet ír át szöveggé a telefonod.
+
+**Beszédelőállítás.** Leírt szövegből természetes hangú beszéd lesz. Ez segít például a látássérülteknek, vagy ha útközben hallgatnád meg a jegyzetedet. Az M5-ben megismert hangos áttekintés a Gemini Notebookban is így készül.
+
+**Hangalapú beszélgetés.** Ha az iskolai fiókodon elérhető, a Geminivel hangosan is beszélgethetsz, mintha telefonálnál, és a kamerádat is megmutathatod neki. Nyelvtanulásra, gyors kérdésekre ez különösen hasznos.
+
+**Videó értelmezése.** Egy hosszú videóról kérhetsz összefoglalót, vagy megkérdezheted, melyik percben esik szó egy adott témáról.
+
+:::info[🧪 Próbáld ki!]
+Fotózz le egy tárgyat a környezetedben (egy növényt, egy épületet, a tolltartód tartalmát), töltsd fel a Geminibe az iskolai fiókoddal, és kérdezd meg: „Mit látsz ezen a képen? Írj róla három érdekességet.” Aztán kérdezz rá egy apró részletre a képen.
+:::
+
+<Valasz id="m9:probald1" kerdes="Mit ismert fel jól, és mit rontott el vagy talált ki?" sorok={3} />
+
+## Mire figyelj?
+
+A multimodális MI ugyanazokkal a gyengeségekkel küzd, mint a szöveges, csak ezek kevésbé feltűnőek.
+
+**A képről is hallucinálhat.** Egy elmosódott felirat, egy kézzel írt szám vagy egy szokatlan szögből fotózott tárgy könnyen félreolvasható. A modell ilyenkor sem szól, hogy bizonytalan, hanem magabiztosan „lát” valamit. Ha fontos, ellenőrizd.
+
+**A beszédet is félreértheti.** Zajos teremben, gyors beszédnél, tájszavaknál vagy neveknél gyakoriak a hibák. Egy automatikus feliratot vagy átiratot mindig nézz át, mielőtt felhasználod.
+
+**A kép és a hang is személyes adat.** Az M2 szabályai itt is érvényesek, csak könnyebb megfeledkezni róluk. Egy fotón ott lehet mások arca, egy lakcím a háttérben, egy személyi igazolvány az asztalon. Ne fotózz le másokat az engedélyük nélkül, és ne tölts fel személyes iratokat.
+
+## Hangklónozás: a hangod is lemásolható
+
+Az M4-ben már láttad Gergő nagymamájának történetét: néhány másodpercnyi felvételből ma utánozható valaki hangja. A beszédelőállító MI-k egyre természetesebbek, és ugyanaz a technológia, amely egy hangoskönyvet felolvas, egy csaló kezében veszélyes eszköz.
+
+- **Gondold meg, mit teszel közzé.** Minden nyilvános videó, amelyben beszélsz, hangmintaként felhasználható.
+- **Más hangjával csak beleegyezéssel.** Valaki más hangjának lemásolása az engedélye nélkül etikátlan, és sok esetben jogsértő is.
+- **A hang már nem bizonyíték.** Ha egy hívásban ismerős hang kér valami szokatlant, ellenőrizd egy másik, ismert csatornán (M4).
+- **A jelölés kötelező.** Az EU MI-rendelete szerint aki deepfake hangot vagy videót tesz közzé, annak jeleznie kell, hogy mesterségesen készült (M6).
+
+## Mennyi energiát eszik az MI?
+
+Eszter nagyapja jó kérdést tett fel. Minden MI-válasz egy **adatközpontban** születik: hatalmas épületekben, ahol több ezer számítógép dolgozik éjjel-nappal. Ezek áramot fogyasztanak, a hűtésükhöz sokszor vizet használnak, és felépítésükhöz is sok anyag és energia kell.
+
+Két szakaszt érdemes megkülönböztetni:
+
+**A tanítás.** Egy nagy modell betanítása hónapokig tart, rengeteg számítógépen. Ez egyszeri, de óriási energiaigényű munka.
+
+**A használat.** Minden egyes kérdés, kép vagy videó előállítása is energiát kér. Egyetlen kérdésnél ez kevés, de naponta több milliárd kérdésnél már nagyon sok.
+
+Mennyi egy kérdés? A Google 2025-ben közzétett mérése szerint egy átlagos (medián) szöveges kérdés a Gemini alkalmazásban körülbelül **0,24 wattóra** energiát és **0,26 milliliter vizet** (nagyjából öt cseppet) használ. Ez körülbelül annyi energia, mint kilenc másodpercnyi tévénézés. Ez kevésnek tűnik, de érdemes tudni a korlátait: ezt a cég saját maga mérte, egy átlagos szöveges kérdésre vonatkozik, és nem tartalmazza a modell betanítását. Egy kép vagy egy videó előállítása ennél jóval több energiát igényel.
+
+Nagyban nézve a szám már nem kicsi. A Nemzetközi Energiaügynökség (IEA) szerint a világ adatközpontjai 2024-ben körülbelül **415 terawattóra** áramot fogyasztottak, ami a világ teljes áramfogyasztásának nagyjából **1,5 százaléka**. 2030-ra ez várhatóan a duplájára, körülbelül 945 terawattórára nő, ami kicsit több, mint Japán mai teljes áramfogyasztása. A növekedés legfőbb oka az MI.
+
+```mermaid
+flowchart LR
+  K["Egy kérdés<br/>≈ 0,24 Wh"] --> N["Naponta milliárdnyi kérdés,<br/>kép, videó"]
+  N --> A["Adatközpontok<br/>áram + hűtővíz"]
+  A --> V["2024: a világ áramának<br/>kb. 1,5%-a<br/>2030-ra kb. a duplája"]
+  classDef k fill:#dcfce7,stroke:#16a34a,color:#0f172a
+  classDef v fill:#fee2e2,stroke:#dc2626,color:#0f172a
+  class K k
+  class V v
+```
+
+Az MI ugyanakkor segíthet is a környezetnek: pontosabb időjárás-előrejelzés, energiahálózatok okosabb irányítása, kevesebb pazarlás a gyártásban. A kérdés tehát nem az, hogy használjuk-e, hanem az, hogy **okosan** használjuk-e.
+
+:::tip[Tudatos MI-használat]
+- **Ne használd MI-t arra, amire egy egyszerűbb eszköz is jó.** Egy szó helyesírásához, egy szorzáshoz vagy egy ismert weboldal megtalálásához nem kell nyelvi modell.
+- **Írj jó promptot elsőre.** Az M2 receptje nemcsak jobb választ ad, hanem kevesebb újrapróbálkozást is jelent.
+- **Ne generáltass feleslegesen képet és videót.** Ezek sokkal energiaigényesebbek, mint a szöveg. Gondold végig, mit szeretnél, mielőtt tízszer újragenerálod.
+- **Használd újra, ami már elkészült.** Egy jó prompt vagy egy kész összefoglaló elmenthető.
+:::
+
+## Fogalomtár
+
+| Fogalom | Jelentés |
+|---|---|
+| **Multimodális MI** | Olyan MI, amely többféle adatot (szöveg, kép, hang, videó) tud fogadni és előállítani. |
+| **Beszédfelismerés** | A kimondott szöveg gépi átírása írott szöveggé. |
+| **Beszédelőállítás** | Írott szövegből gépi, emberi hangzású beszéd készítése. |
+| **Hangklónozás** | Egy valódi ember hangjának utánzása MI-vel, néhány felvétel alapján. |
+| **Adatközpont** | Számítógépek ezreit működtető épület, ahol az MI-szolgáltatások futnak. |
+| **Wattóra (Wh)** | Energiamennyiség. Egy okostelefon teljes feltöltése nagyjából 15–20 Wh. |
+
+## Ellenőrizd magad
+
+Válaszolj a saját szavaiddal. Ha elakadsz, görgess vissza a megfelelő részhez.
+
+<Valasz id="m9:ell1" kerdes="Mit jelent, hogy egy MI multimodális? Mondj két példát!" />
+
+<Valasz id="m9:ell2" kerdes="Mire figyelsz, mielőtt lefotózol és feltöltesz valamit egy MI-nek?" />
+
+<Valasz id="m9:ell3" kerdes="Miért kell óvatosan kezelni a Google 0,24 wattórás adatát? Mondj két okot!" />
+
+<Valasz id="m9:ell4" kerdes="Mit válaszolnál most Eszter nagyapjának?" />
+
+**Mehetsz tovább:** [🧪 a modul feladataira →](/m9/feladatok)
