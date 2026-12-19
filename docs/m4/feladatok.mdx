@@ -5,6 +5,7 @@ sidebar_label: "🧪 Feladatok"
 sidebar_position: 2
 slug: /m4/feladatok
 ---
+{/* KÉZZEL ÍRT – a convert.py nem írja felül */}
 
 # 🧪 Feladatok – Képgenerálás és deepfake
 
@@ -15,6 +16,8 @@ Fentről lefelé dolgozz. A ⭐ **ráadás** feladatok nem kötelezők, annak sz
 :::
 
 ## M4.2 🛠️ Alkotás – MI-könyvborító egy kötelező olvasmányhoz {#m4-2}
+
+Ez a modul fő feladata. Új borítót tervezel egy kötelező olvasmányhoz, és közben megtapasztalod, hogy a képgenerálás is párbeszéd: az első kép ritkán jó, de minden körrel közelebb kerülsz ahhoz, ami a fejedben van.
 
 *7. hét · 10 pont*
 
@@ -32,13 +35,21 @@ Fentről lefelé dolgozz. A ⭐ **ráadás** feladatok nem kötelezők, annak sz
 
 ### ✏️ Itt dolgozz
 
-*Amit elkészítesz: a 3 prompt és a 3 kép, a kész borító, és az MI-nyilatkozat. Szabály: valódi, élő emberről (híresség, osztálytárs) nem generálunk képet.*
+:::warning[Szabály]
+Valódi, élő emberről (híresség, osztálytárs, tanár) nem generálunk képet.
+:::
+
+<Valasz id="m4-2:konyv" kerdes="📚 A választott könyv, és milyen jelenetet, hangulatot mutasson a borító:" sorok={2} />
 
 <Tablazat id="m4-2:tabla1" cim="A három kör" oszlopok={["Kör", "Prompt", "Mi lett jobb / rosszabb?"]} sorok={3} elotoltes={[["1."], ["2."], ["3."]]} />
+
+<Valasz id="m4-2:link" kerdes="🔗 A kész borító linkje (Canva vagy Google Diák megosztási link):" sorok={1} />
 
 <MINyilatkozat id="m4-2" />
 
 ## M4.3 ⚖️ Ráadás – Vita: ki a szerző? {#m4-3}
+
+Ha egy kép egyetlen prompttal készül, kié az érdem? Erre a kérdésre ma még a bíróságok sem adtak végleges választ. Most te is végiggondolod.
 
 *7. hét*
 
@@ -51,9 +62,9 @@ Nem kötelező: ha gyorsan végeztél, vagy mélyebbre mennél a témában, ezt 
 ### Lépésről lépésre
 
 A helyzet: Egy diák MI-vel készített képpel megnyert egy rajzpályázatot. A második helyezett, aki kézzel festett, óvást nyújtott be.
-1. A tanár szerepeket oszt: a nyertes diák, a második helyezett, a zsűri, a képgeneráló cég, a modell tanításához használt képek festője.
-2. Szerepenként gyűjtsetek 3 érvet a feladatlapra.
-3. Vita (15 perc), majd a zsűri dönt.
+1. Válassz (vagy órán kapsz) egy szerepet ezek közül: a nyertes diák, a második helyezett, a zsűri, a képgeneráló cég, a modell tanításához használt képek festője.
+2. Gyűjts 3 érvet a szereped nevében.
+3. Ha órán vagytok: vita (15 perc), majd a zsűri dönt.
 4. Végül mindenki a saját véleményét írja le: mi legyen a pályázati szabály?
 
 :::tip[🙋 Ha egyedül dolgozol]
@@ -62,8 +73,6 @@ A helyzet: Egy diák MI-vel készített képpel megnyert egy rajzpályázatot. A
 
 ### ✏️ Itt dolgozz
 
-*Amit elkészítesz: A kitöltött feladatlapot.*
-
 <Valasz id="m4-3:v1" kerdes="A szerepem és a 3 érvem:" />
 
 <Valasz id="m4-3:v2" kerdes="A vita után: szerintem ez legyen a pályázati szabály, mert…" />
@@ -71,6 +80,8 @@ A helyzet: Egy diák MI-vel készített képpel megnyert egy rajzpályázatot. A
 <MINyilatkozat id="m4-3" />
 
 ## M4.4 🧪 Kipróbálás – Valódi vagy generált? {#m4-4}
+
+Gondolod, hogy ránézésre megmondod, melyik arc valódi? Most kiderül. Figyelem: a generált képek évről évre jobbak, ezért lehet, hogy rosszabbul fogsz teljesíteni, mint hiszed. Ez is egy fontos tanulság.
 
 *8. hét*
 
@@ -82,7 +93,7 @@ A helyzet: Egy diák MI-vel készített képpel megnyert egy rajzpályázatot. A
 
 1. Nyisd meg a Which Face Is Real oldalt (link fent). Két arc közül az egyik valódi, a másik generált. Játssz 10 kört, és jegyezd fel az eredményedet.
 2. Minden tévedésnél nézd meg alaposan a generált képet: mi árulhatta volna el?
-3. Töltsd ki a feladatlapon az „árulkodó jelek” listát a saját megfigyeléseiddel.
+3. Töltsd ki lent az „árulkodó jelek” táblázatot a saját megfigyeléseiddel.
 4. Gondold végig: ha egy kép nem árul el semmit, honnan tudhatod mégis, hogy hamis? (Tipp: ellenőrzés 3 lépése az M3-ból.)
 
 :::tip[👥 Ha órán vagy]
@@ -91,13 +102,17 @@ Hasonlítsátok össze az eredményeket. Kinek sikerült a legjobban, és mire f
 
 ### ✏️ Itt dolgozz
 
-*Amit elkészítesz: Az eredményedet (x/10) és a kitöltött listát.*
+<Valasz id="m4-4:eredmeny" kerdes="Az eredményem (hány kört találtam el 10-ből?):" sorok={1} />
 
 <Tablazat id="m4-4:tabla1" cim="Árulkodó jelek – mit vettem észre?" oszlopok={["Hol nézd?", "Mit láttam a generált képen?"]} sorok={6} elotoltes={[["Háttér (elmosódott, értelmetlen tárgyak)"], ["Fülek, fülbevaló, szemüveg"], ["Haj széle, fogak"], ["Kéz, ujjak"], ["Felirat, szöveg a képen"], ["Fény és árnyék"]]} />
+
+<Valasz id="m4-4:honnan" kerdes="Ha egy kép semmit nem árul el, honnan tudhatod mégis, hogy hamis?" sorok={3} />
 
 <MINyilatkozat id="m4-4" />
 
 ## M4.5 🛡️ Ráadás – „Mit tegyél, ha veled történik?” kártya {#m4-5}
+
+Egy deepfake-csalásnál percek alatt kell jól dönteni, ijedten, sürgetve. Ezért jó, ha a lépések már előre megvannak. Készíts egy kártyát, amit akár a telefonod háttérképének is beállíthatsz, vagy elküldhetsz a nagyszüleidnek.
 
 *8. hét*
 
@@ -110,7 +125,7 @@ Nem kötelező: ha gyorsan végeztél, vagy mélyebbre mennél a témában, ezt 
 ### Lépésről lépésre
 
 A helyzet: Az ismerősöd hangján hívnak, hogy azonnal küldj pénzt, vagy egy videó terjed rólad, amit sosem csináltál.
-1. Olvasd el a tananyag „Deepfake-csalások” részét.
+1. Olvasd el a [tananyag](/m4#deepfake) deepfake-ről szóló részét.
 2. Készíts egy telefonképernyő méretű kártyát (Canva vagy Google Diák, álló), amin 5 lépésben leírod, mit tegyen az, akit deepfake-kel próbálnak átverni vagy lejáratni.
 3. Legyen rajta legalább egy hely, ahova segítségért lehet fordulni (pl. a szüleid, osztályfőnök, iskolapszichológus, rendőrség, Kék Vonal: 116-111).
 
@@ -120,8 +135,10 @@ A kártyákat egymásnak mutatjátok be, és a legérthetőbbet elküldjük a t�
 
 ### ✏️ Itt dolgozz
 
-*Amit elkészítesz: A kártyát.*
+<Tablazat id="m4-5:lepesek" cim="A kártya 5 lépése" oszlopok={["Lépés", "Mit tegyél?"]} elotoltes={[["1."], ["2."], ["3."], ["4."], ["5."]]} sorok={5} />
 
-<Valasz id="m4-5:munka" kerdes="Ide írd a megoldásod:" sorok={6} />
+<Valasz id="m4-5:segitseg" kerdes="Hova lehet segítségért fordulni? (legalább egy hely)" sorok={2} />
+
+<Valasz id="m4-5:link" kerdes="🔗 A kész kártya linkje (ha elkészítetted Canvában vagy Google Diákban):" sorok={1} />
 
 <MINyilatkozat id="m4-5" />

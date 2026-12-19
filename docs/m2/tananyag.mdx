@@ -4,23 +4,28 @@ title: "M2 – Promptműhely"
 sidebar_label: "📖 Tananyag"
 sidebar_position: 1
 slug: /m2
+description: Hogyan kérdezz jól egy chatbotot – az 5 kérdéses prompt-recept, a javítási kör, és mit ne írj be soha.
+keywords: [prompt, promptírás, chatbot, Gemini, prompt-recept, adatvédelem]
 ---
+{/* KÉZZEL ÍRT – a convert.py nem írja felül */}
 
-# Promptműhely
+# ✍️ Promptműhely
 
-![Modul-illusztráció: M2 – Promptműhely](/img/modulok/m2.svg)
+![Modul-illusztráció: Promptműhely](/img/modulok/m2.svg)
 
-Ugyanazt kérdezte két diák a Geminitől, mégis teljesen más választ kaptak. Ebben a modulban kiderül, miért, és megtanulsz egy 5 kérdéses „prompt-receptet”, amivel sokkal jobb válaszokat kapsz.
-A modul végén elkészíted a saját prompt-kártyádat, ami bekerül az osztály prompt-könyvtárába.
+Dóri és Máté ugyanazt a feladatot kapta: írjanak meghívót az osztálykirándulásra. Mindketten a Geminit kérték meg. Dóri ennyit írt: *„Írj meghívót a kirándulásra.”* Egy udvarias, de teljesen semmitmondó szöveget kapott, amely bármelyik kirándulásra jó lett volna, és egyikre sem igazán. Máté hosszabb utasítást írt: megadta, hogy egy vicces osztályfőnök hangján szóljon, hogy a 10.B megy a Pilisbe május 12-én, hogy a szöveg legyen rövid, és legyen benne, mit hozzanak magukkal. Máté meghívóját azonnal ki lehetett tenni a faliújságra.
 
-A chatbot nem lát a fejedbe. Csak azt tudja, amit leírsz neki. Ezért ugyanarra a kérdésre két ember egészen más minőségű választ kaphat. A különbség a promptban van.
+Ugyanaz a chatbot, ugyanaz a feladat, mégis két egészen más eredmény. A különbség a **promptban** volt. Ebben a modulban megtanulod, hogyan írj olyan promptot, amilyet Máté, és azt is, hogy mit ne írj be soha egy chatbotba.
 
 ## Mi az a prompt?
 
-A prompt az az utasítás vagy kérdés, amit egy MI-nek adsz. Lehet egyetlen szó, de lehet egy hosszabb, részletes leírás is. A nyelvi modellek a prompt alapján „folytatják” a szöveget: minél pontosabb a kiindulás, annál inkább azt kapod, amit szeretnél.
+A **prompt** az az utasítás vagy kérdés, amit egy MI-nek adsz. Lehet egyetlen szó, de lehet egy hosszabb, részletes leírás is. A nyelvi modellek a prompt alapján „folytatják” a szöveget: a beírt szavakból próbálják kitalálni, milyen válasz illik hozzájuk a legjobban. Minél pontosabb a kiindulás, annál inkább azt kapod, amit szeretnél.
 
+A legfontosabb, amit érdemes megjegyezni: **a chatbot nem lát a fejedbe**. Nem tudja, hány éves vagy, melyik iskolába jársz, kinek szól a szöveg, és mit fogsz vele kezdeni. Csak azt tudja, amit leírsz neki. Ha valamit nem mondasz el, azt kitalálja, és a kitalált részek ritkán pont olyanok, amilyennek te szeretnéd.
 
 ## Az 5 kérdéses prompt-recept
+
+A jó promptot nem kell minden alkalommal a semmiből kitalálni. Ha végigmész öt egyszerű kérdésen, szinte mindig jobb választ kapsz. Ez a **prompt-recept**:
 
 ```mermaid
 mindmap
@@ -37,19 +42,32 @@ mindmap
       tiltások, példa
 ```
 
-- Ki legyél? Adj szerepet: „Legyél egy türelmes matektanár”, „Legyél egy vicces műsorvezető”.
-- Mit csinálj? A feladat egy világos mondatban.
-- Mit kell tudnod? Háttér: kinek szól, mi a helyzet, milyen adatok kellenek hozzá.
-- Milyen formában? Hossz, szerkezet (felsorolás, táblázat), hangnem.
-- Mire figyelj? Megkötések: mit ne csináljon, mi a legfontosabb.
+**1. Ki legyél?** Adj szerepet az MI-nek. Egészen másképp magyaráz egy „türelmes matektanár”, mint egy „vicces műsorvezető” vagy egy „szigorú vizsgáztató”. A szerep meghatározza a hangnemet és a nézőpontot is.
 
-:::info[🧪 Próbáld ki!]
-Kérd meg a Geminit: „Magyarázd el a fotoszintézist.” Utána írd meg ugyanezt a recepttel, egy 8. osztályosnak, 5 mondatban, egy hétköznapi hasonlattal. Melyik a jobb?
+**2. Mit csinálj?** Írd le a feladatot egyetlen világos mondatban. „Írj meghívót”, „magyarázd el”, „adj 5 ötletet”, „javítsd ki a helyesírási hibákat”. Ha nem tudod egy mondatban megfogalmazni, mit szeretnél, az MI sem fogja tudni.
+
+**3. Mit kell tudnod?** Ez a háttér: kinek szól a szöveg, mi a helyzet, milyen adatok kellenek hozzá. Máté meghívójában ez volt az osztály, a helyszín és a dátum. A legtöbb rossz válasz abból születik, hogy ez a rész kimarad.
+
+**4. Milyen formában?** Hossz, szerkezet és hangnem. Öt mondat vagy egy oldal? Felsorolás, táblázat vagy folyó szöveg? Hivatalos vagy laza? Ha nem mondod meg, az MI általában túl hosszú és túl hivatalos lesz.
+
+**5. Mire figyelj?** Megkötések: mit ne csináljon, mi a legfontosabb. Például: „ne használj idegen szavakat”, „ne írd meg helyettem, csak adj tippeket”, vagy egy minta, amilyen stílusban írnia kell.
+
+:::tip[Egy recepttel írt prompt]
+> 🎯 **PROMPT:**
+> „Legyél egy vicces, de kedves osztályfőnök. Írj meghívót a 10.B osztálykirándulására. A Pilisbe megyünk május 12-én, 8 órakor indulunk az iskola elől, és délután 5-re érünk vissza. A szöveg legyen legfeljebb 6 mondat, tegeződő, és a végén legyen egy rövid lista arról, mit hozzanak magukkal. Ne legyen benne egyetlen szóvicc sem a hegyekről.”
+
+Keresd meg benne mind az öt kérdést!
 :::
 
-<Valasz id="m2:probald1" kerdes="Mit tapasztaltál?" />
+:::info[🧪 Próbáld ki!]
+Kérd meg a Geminit: *„Magyarázd el a fotoszintézist.”* Utána írd meg ugyanezt a recepttel: egy 8. osztályosnak, 5 mondatban, egy hétköznapi hasonlattal. Melyik válasz a jobb, és miért?
+:::
+
+<Valasz id="m2:probald1" kerdes="A recepttel írt promptom, és hogy miben lett jobb a válasz:" sorok={4} />
 
 ## Beszélgess vele!
+
+Az első válasz ritkán tökéletes, és ez így van rendjén. A chatbot emlékszik a beszélgetés korábbi részeire, ezért nem kell mindent újrakezdened: elég megmondani, min változtasson. *„Rövidebben.” „Viccesebben.” „Adj három változatot.” „Írd át úgy, hogy egy 12 éves is értse.”* Ezt a többkörös finomítást **iterációnak** hívják, és a jó promptírók legfontosabb szokása.
 
 ```mermaid
 flowchart LR
@@ -62,12 +80,11 @@ flowchart LR
   class E q
 ```
 
-Az első válasz ritkán tökéletes. A chatbot emlékszik a beszélgetés korábbi részeire, ezért kérhetsz javítást: „rövidebben”, „viccesebben”, „adj 3 változatot”, „kérdezz vissza, ha valami nem világos”.
-
-Hasznos trükk: kérd meg, hogy előbb kérdezzen tőled. Például: „Mielőtt megírod, tegyél fel 3 kérdést, hogy jobban értsd, mire van szükségem.”
-
+Van egy egyszerű, de nagyon hatásos trükk is: **kérd meg, hogy előbb ő kérdezzen**. Ha nem vagy biztos benne, mit kell megadnod, írd a prompt végére: *„Mielőtt megírod, tegyél fel 3 kérdést, hogy jobban értsd, mire van szükségem.”* Az MI így maga gyűjti össze a hiányzó háttérinformációt.
 
 ## Mit NE írj be?
+
+Amit beírsz egy chatbotba, az a szolgáltató szerverén tárolódhat. Az iskolai Gemini-fiók nem használja fel a beszélgetéseidet a modell tanítására, ez fontos védelem. Ettől még érdemes úgy kezelni a chatbotot, mint egy nyilvános helyet. A legegyszerűbb próba: **ne írj be olyat, amit nem tennél ki az iskola faliújságjára.**
 
 ```mermaid
 flowchart TB
@@ -83,18 +100,19 @@ flowchart TB
   class R r
 ```
 
-Amit beírsz, az a szolgáltatónál tárolódhat. Az iskolai Gemini-fiók nem használja az adataidat a modell tanítására, de ettől még ne írj be olyat, amit nem tennél ki az iskola faliújságjára.
+Soha ne írd be a jelszavadat, PIN-kódodat vagy bankkártyaadatot, a teljes nevedet a lakcímeddel vagy telefonszámoddal, egészségügyi adatot, és **más emberek** adatait, fotóit vagy üzeneteit sem. Ez utóbbi különösen fontos: a saját adataidról te dönthetsz, a barátodéról nem.
 
-- Jelszó, PIN-kód, bankkártyaadat
-- Teljes név lakcímmel, telefonszám
-- Egészségügyi adat
-- Más emberek adatai, fotói, üzenetei
+:::warning[Ha mégis segítség kell egy személyes ügyben]
+Ha egy személyes helyzetről kérnél tanácsot, írd le általánosan, nevek és azonosítható részletek nélkül. „Egy barátom megbántott” helyett nem kell leírnod, ki, hol és mikor.
+:::
 
 ## Mikor NE használd?
 
-- Ha a feladat célja éppen az, hogy te gyakorolj (pl. fogalmazás, dolgozat).
-- Ha nem tudod ellenőrizni a választ, és fontos, hogy igaz legyen.
-- Ha a tanár kifejezetten MI nélkül kéri a feladatot.
+A prompt-recept nagyon erős eszköz, de nem mindig ez a jó választás. Ne használd az MI-t, ha a feladat célja éppen az, hogy **te gyakorolj**, például egy fogalmazásnál vagy dolgozatnál. Ne használd, ha **nem tudod ellenőrizni** a választ, pedig fontos, hogy igaz legyen. És természetesen akkor sem, ha a tanár kifejezetten MI nélkül kéri a feladatot. Hogy miért téved az MI olyan magabiztosan, azt a következő modulban, a [Hazugságvadászatban](/m3) nézzük meg.
+
+:::tip[📒 Tanulj a Gemini Notebookkal]
+Nyisd meg a [Gemini Notebookot](https://notebooklm.google.com/) az iskolai fiókoddal, hozz létre egy új notebookot, és add hozzá forrásként ennek az oldalnak a címét. Utána kérdezhetsz tőle a promptírásról, vagy kérhetsz egy rövid gyakorlókvízt.
+:::
 
 ## Fogalomtár
 

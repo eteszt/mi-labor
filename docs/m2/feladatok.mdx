@@ -5,6 +5,7 @@ sidebar_label: "🧪 Feladatok"
 sidebar_position: 2
 slug: /m2/feladatok
 ---
+{/* KÉZZEL ÍRT – a convert.py nem írja felül */}
 
 # 🧪 Feladatok – Promptműhely
 
@@ -15,6 +16,8 @@ Fentről lefelé dolgozz. A ⭐ **ráadás** feladatok nem kötelezők, annak sz
 :::
 
 ## M2.2 🧪 Kipróbálás – Promptpárbaj {#m2-2}
+
+Ugyanazt kérjük kétszer: egyszer úgy, ahogy elsőre eszünkbe jut, egyszer pedig a prompt-recepttel. Aztán egy „edző” pontoz. Meglátod, mekkora a különbség két jó és rossz kérés között, pedig a gép ugyanaz.
 
 *3. hét*
 
@@ -51,13 +54,17 @@ Mindig magyarul, tegezve, röviden válaszolj.
 
 ### ✏️ Itt dolgozz
 
-*Amit elkészítesz: A két promptot, a két pontszámot és egy mondatot arról, mi változott a válaszon.*
+<Valasz id="m2-2:p1" kerdes="Az első, gyors promptod és a pontszáma:" sorok={3} />
 
-<Valasz id="m2-2:munka" kerdes="Ide írd a megoldásod:" sorok={6} />
+<Valasz id="m2-2:p2" kerdes="A recepttel írt promptod és a pontszáma:" sorok={6} minta="Ki legyél? … Mit csinálj? … Mit kell tudnod? … Milyen formában? … Mire figyelj? …" />
+
+<Valasz id="m2-2:valtozas" kerdes="Egy-két mondatban: mi változott a válaszon?" sorok={3} />
 
 <MINyilatkozat id="m2-2" />
 
 ## M2.3 🎭 Ráadás – Interjú egy történelmi személlyel {#m2-3}
+
+A szerep az egyik legerősebb eszköz a promptban: ha a gép „Széchenyi Istvánként” beszél, élőbb lesz a válasz. Csakhogy egy szerepjátékos MI magabiztosan ki is talál dolgokat. Most mindkettőt kipróbálod: interjút készítesz, és utána tényt ellenőrzöl.
 
 *3. hét*
 
@@ -76,13 +83,17 @@ Nem kötelező: ha gyorsan végeztél, vagy mélyebbre mennél a témában, ezt 
 
 ### ✏️ Itt dolgozz
 
-*Amit elkészítesz: A promptod, az interjú, a 3 ellenőrzött állítás (igaz / hamis / pontatlan + forrás), MI-nyilatkozat.*
+<Valasz id="m2-3:prompt" kerdes="A szerepadó promptod:" sorok={4} />
 
-<Valasz id="m2-3:munka" kerdes="Ide írd a megoldásod:" sorok={6} />
+<Valasz id="m2-3:interju" kerdes="Az interjú legérdekesebb kérdése és válasza (másold be):" sorok={6} />
+
+<Tablazat id="m2-3:tenyek" cim="A 3 ellenőrzött állítás" oszlopok={["Állítás", "Igaz / hamis / pontatlan", "Hol ellenőrizted?"]} sorok={3} />
 
 <MINyilatkozat id="m2-3" />
 
 ## M2.4 🛠️ Alkotás – Saját prompt-kártya {#m2-4}
+
+Ez a modul fő feladata. Egy olyan promptot készítesz, amit tényleg használni fogsz: a saját tanulásodhoz, hobbidhoz vagy szervezéshez. A végén egy „kártya” lesz belőle, amit bárki más is fel tud használni.
 
 *3. hét · 10 pont*
 
@@ -92,19 +103,28 @@ Nem kötelező: ha gyorsan végeztél, vagy mélyebbre mennél a témában, ezt 
 
 1. Válassz egy helyzetet a saját életedből: tanulás, hobbi, szervezés, sport, zene… (pl. „edzésterv a kosárhoz”, „szótanulós játék németből”).
 2. Írj hozzá promptot az 5 kérdéses recepttel, és próbáld ki a Geminiben. Javíts rajta legalább egyszer.
-3. Készíts egy diát (Google Diák) ezzel a négy résszel: a helyzet · a végső prompt · a kapott válasz legjobb része · egy tipp, mire figyelj ilyenkor.
-4. A végére írd oda az MI-nyilatkozatot.
-A legjobb kártyák bekerülnek az osztály közös prompt-könyvtárába.
+3. Töltsd ki lent a prompt-kártyát a négy részével: a helyzet, a végső prompt, a kapott válasz legjobb része, és egy tipp, mire figyelj ilyenkor.
+4. Ha MI-t használtál a kártya megírásához is, töltsd ki az MI-nyilatkozatot.
+
+A legjobb kártyákból lesz az osztály közös prompt-könyvtára (lásd a ráadás feladatot).
 
 ### ✏️ Itt dolgozz
 
-*Amit elkészítesz: A diádat.*
+<Valasz id="m2-4:helyzet" kerdes="🗂️ A helyzet: mire kell a prompt?" sorok={2} />
 
-<Valasz id="m2-4:munka" kerdes="Ide írd a megoldásod:" sorok={6} />
+<Valasz id="m2-4:prompt" kerdes="✍️ A végső prompt (mind az 5 recept-elemmel):" sorok={7} />
+
+<Valasz id="m2-4:valasz" kerdes="⭐ A kapott válasz legjobb része:" sorok={5} />
+
+<Valasz id="m2-4:tipp" kerdes="💡 Tipp: mire figyeljen, aki ezt a promptot használja?" sorok={2} />
+
+<Valasz id="m2-4:javitas" kerdes="🔁 Mit javítottál az első változathoz képest?" sorok={2} />
 
 <MINyilatkozat id="m2-4" />
 
 ## M2.5 🛡️ Kipróbálás – Mit ne írj be egy chatbotba? {#m2-5}
+
+Amit beírsz egy chatbotba, az elhagyja a gépedet. Ezért érdemes beírás előtt egy pillanatra megállni. Ebben a feladatban kártyákat sorolsz be, aztán megnézed, hol tudod kezelni a saját beszélgetéseidet.
 
 *4. hét*
 
@@ -112,28 +132,29 @@ A legjobb kártyák bekerülnek az osztály közös prompt-könyvtárába.
 
 ### Lépésről lépésre
 
-1. Töltsd le az „Adatkártyák” diasort , és nyisd meg PowerPointban vagy Google Diákban.
-2. Húzd a 12 kártyát a helyére: „Nyugodtan beírhatod” / „Csak óvatosan” / „Soha”.
-3. Nyisd meg a Geminit, és keresd meg, hol látod a korábbi beszélgetéseidet (előzmények), és hogyan tudsz egyet törölni.
-4. Írd az utolsó diára: melyik kártyánál gondolkodtál a legtöbbet, és miért?
+1. Lent mind a 12 kártyánál kattints arra a gombra, ahová szerinted tartozik: „Beírhatod” / „Csak óvatosan” / „Soha”.
+2. Nyisd meg a Geminit, és keresd meg, hol látod a korábbi beszélgetéseidet (előzmények), és hogyan tudsz egyet törölni.
+3. Írd le lent, melyik kártyánál gondolkodtál a legtöbbet, és miért.
 
 :::tip[👥 Ha órán vagy]
 Hasonlítsátok össze a padtársaddal, hol döntöttetek másképp.
 :::
 
-### Húzd a kártyákat a helyükre!
+### Sorold be a kártyákat!
 
 <Kartyak id="m2-5:kartyak" kartyak={["A kedvenc zeneszámod címe", "A teljes neved és a lakcímed", "Egy matekfeladat a tankönyvből", "A jelszavad", "Egy osztálytársadról készült fotó", "A saját fogalmazásod, hogy javítsa ki", "Az iskolád neve és az osztályod", "A telefonszámod", "Hogy milyen betegséged van", "Egy vicc, amit hallottál", "A barátod üzenete, amit neked írt", "Egy kérdés a kedvenc sportodról"]} oszlopok={["✅ Beírhatod", "⚠️ Csak óvatosan", "⛔ Soha"]} />
 
 ### ✏️ Itt dolgozz
 
-*Amit elkészítesz: A kitöltött diasort.*
+<Valasz id="m2-5:nehez" kerdes="Melyik kártyánál gondolkodtál a legtöbbet, és miért?" sorok={3} />
 
-<Valasz id="m2-5:munka" kerdes="Ide írd a megoldásod:" sorok={6} />
+<Valasz id="m2-5:elozmeny" kerdes="Hol találod a Geminiben az előzményeket, és hogyan törölsz egy beszélgetést?" sorok={2} />
 
 <MINyilatkozat id="m2-5" />
 
 ## M2.6 📚 Ráadás – Közös prompt-könyvtár {#m2-6}
+
+Egy jó prompt annál többet ér, minél többen használják. Ebben a feladatban kipróbálod mások kártyáit, és visszajelzést adsz rájuk.
 
 *4. hét*
 
@@ -145,14 +166,15 @@ Nem kötelező: ha gyorsan végeztél, vagy mélyebbre mennél a témában, ezt 
 
 ### Lépésről lépésre
 
-1. Nyisd meg az osztály közös prompt-könyvtárát (a sablon lent letölthető; a csoport egy közösen szerkeszthető példányt használ).
-2. Másold be a saját prompt-kártyád tartalmát a megfelelő kategóriába (Tanulás / Szervezés / Hobbi / Egyéb).
-3. Próbáld ki két osztálytársad promptját, és írj mellé kommentet: működött-e nálad is, min javítanál?
+1. Kérj el két osztálytársadtól (vagy barátodtól) egy-egy prompt-kártyát. Ha egyedül dolgozol, a tananyag 🎯 PROMPT példáit is használhatod.
+2. Próbáld ki mindkét promptot a Geminiben.
+3. Írd le lent: működött-e nálad is, és min javítanál?
+4. Döntsd el, a saját kártyád melyik kategóriába illene egy közös gyűjteményben (Tanulás / Szervezés / Hobbi / Egyéb).
 
 ### ✏️ Itt dolgozz
 
-*Amit elkészítesz: Írd le, melyik két promptot próbáltad ki.*
+<Tablazat id="m2-6:proba" cim="A kipróbált promptok" oszlopok={["Kié, miről szól?", "Működött nálam is?", "Min javítanék?"]} sorok={2} />
 
-<Valasz id="m2-6:munka" kerdes="Ide írd a megoldásod:" sorok={6} />
+<Valasz id="m2-6:kategoria" kerdes="A saját kártyád kategóriája, és miért oda tennéd:" sorok={2} />
 
 <MINyilatkozat id="m2-6" />

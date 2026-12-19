@@ -4,18 +4,22 @@ title: "M3 – Hazugságvadászat"
 sidebar_label: "📖 Tananyag"
 sidebar_position: 1
 slug: /m3
+description: Miért talál ki dolgokat az MI, hogyan kapd el a hibáit, és hogyan kérdezz, hogy kevesebbet tévedjen.
+keywords: [hallucináció, tényellenőrzés, források, Gemini, megbízhatóság]
 ---
+{/* KÉZZEL ÍRT – a convert.py nem írja felül */}
 
-# Hazugságvadászat
+# 🕵️ Hazugságvadászat
 
-![Modul-illusztráció: M3 – Hazugságvadászat](/img/modulok/m3.svg)
+![Modul-illusztráció: Hazugságvadászat](/img/modulok/m3.svg)
 
-A chatbot mindig magabiztosan válaszol, akkor is, ha nincs igaza. Kitalál évszámot, nevet, sőt nem létező könyvet és weboldalt is. Ezt hívjuk hallucinációnak.
-Ebben a modulban hazugságvadász leszel: megtanulod az ellenőrzés 3 lépését, lebuktatsz egy hibás MI-szöveget, és plakátot készítesz, ami az egész iskolának segít.
+Noémi kiselőadást készített töriórára egy 19. századi magyar feltalálóról. A Gemini segített neki: pár másodperc alatt írt egy szép, rendezett összefoglalót, évszámokkal, egy találó idézettel és a végén három könyvvel, „ha többet szeretnél olvasni”. Noémi beletette az egészet a diákba. Az előadás után a tanára megkérdezte, melyik könyvből van az idézet. Noémi rákeresett a könyvekre a könyvtári katalógusban és a neten is. Egyet sem talált. Nem léteztek. Az idézetet sem mondta soha senki, és két évszám is hibás volt.
 
-A chatbotok gyorsan, szépen és magabiztosan válaszolnak. Pont ezért veszélyes, amikor tévednek: a hibás válasz is ugyanolyan meggyőzően hangzik, mint a helyes.
+A chatbot nem akarta becsapni Noémit. Egyszerűen nem tudta, hogy téved, és ugyanolyan magabiztosan írta le a kitalált könyvcímet, mint a valódi tényeket. Ebben a modulban megtanulod, miért történik ez, hogyan kapod el az ilyen hibákat, és hogyan kérdezz, hogy ritkábban forduljanak elő.
 
 ## Miért talál ki dolgokat az MI?
+
+Az M1-ben láttad, hogy a gép példákból tanul. A nagy nyelvi modellek, mint a Gemini, hatalmas mennyiségű szövegből tanulták meg, hogy egy adott szöveg után milyen szó következik a legvalószínűbben. Amikor kérdezel, a modell **nem egy adatbázisban keresi meg a választ**, hanem szót szóra fűzve „folytatja” a beszélgetést úgy, hogy az a lehető legjobban hangozzon.
 
 ```mermaid
 flowchart LR
@@ -29,16 +33,20 @@ flowchart LR
   class H r
 ```
 
-A nagy nyelvi modellek (mint a Gemini) hatalmas mennyiségű szövegből tanulták meg, milyen szó milyen szó után következik valószínűleg. Amikor válaszolnak, nem egy adatbázisban keresnek, hanem szövegfolytatást gyártanak.
+Ha egy témáról a tanulás során sok és egybehangzó szöveget látott, jó eséllyel igazat mond: Petőfi születési évét ezerszer olvasta, azt nem fogja elrontani. Ha viszont a téma ritka, vagy pontos szám, név, dátum, cím kell, akkor is valami valószerűt fog mondani. A „jól hangzó” és az „igaz” ilyenkor elválik egymástól. Ezt hívjuk **hallucinációnak**: az MI magabiztosan állít valamit, ami nem igaz.
 
-Ha egy kérdésre sok és egybehangzó szöveget láttak a tanulás során, jó eséllyel helyes választ adnak. Ha a téma ritka, vagy pontos szám, név, dátum kell, könnyen „kitalálnak” egy valószerű, de hamis választ. Ezt hívjuk hallucinációnak.
+A legfontosabb, amit érdemes megjegyezni: **a hallucináció nem hazugság**. A modellnek nincs szándéka, és nem is „tudja”, mikor téved. Pont ezért nem fogja magától jelezni. Az ellenőrzés a te dolgod.
 
-- Kitalált évszámok és számok
-- Nem létező könyvek, cikkek, weboldalak és idézetek
-- Összekevert személyek és események
-- Elavult információk (a modell tudása egy adott időpontig tart)
+:::warning[Ezekre figyelj különösen]
+- **Évszámok, számok, statisztikák.** Egy kerek, pontos szám nagyon meggyőző, akkor is, ha kitalált.
+- **Könyvek, cikkek, linkek, idézetek.** A modell tudja, hogyan néz ki egy könyvcím vagy egy URL, ezért könnyen gyárt olyat, ami nem létezik.
+- **Összekevert emberek és események.** Két hasonló nevű személy vagy két közeli esemény könnyen összemosódik.
+- **Elavult tudás.** A modell egy bizonyos időpontig tanult. Ami azóta történt, arról lehet, hogy nem tud, vagy régi adatot mond.
+:::
 
 ## Az ellenőrzés 3 lépése
+
+Nem kell mindent ellenőrizni, amit egy chatbot ír. Ha ötletet kérsz egy születésnapi bulihoz, nincs mit ellenőrizni. Ha viszont tényt, számot vagy forrást használsz fel egy beadandóban, egy kiselőadásban vagy egy döntésben, akkor érdemes végigmenni három kérdésen.
 
 ```mermaid
 flowchart TB
@@ -56,45 +64,71 @@ flowchart TB
   class E z
 ```
 
-1. Ki mondja? Van-e megnevezett forrás? Létezik-e? Megbízható-e (szakértő, hivatalos szerv, ismert szerkesztőség)?
-2. Hol van még? Megtalálod-e az állítást legalább két független, megbízható helyen? A független azt jelenti, hogy nem egymásról másolnak.
-3. Mi hiányzik? Mit hagyott ki a válasz? Van-e ellenvélemény? Nem túl szép, hogy igaz legyen?
+**1. Ki mondja?** Van-e az állítás mögött megnevezett forrás? Ha van, létezik-e egyáltalán? Nyisd meg, keresd meg. Ha létezik, megbízható-e: szakértő, hivatalos szerv, ismert szerkesztőség, vagy egy névtelen blog? Noémi itt bukott volna meg: a könyvek nem léteztek.
+
+**2. Hol van még?** Megtalálod-e ugyanezt az állítást legalább **két független**, megbízható helyen? A független azt jelenti, hogy nem egymásról másolnak, és nem ugyanattól az MI-től származnak. Ha két weboldal szóról szóra ugyanazt írja, az valójában egy forrás.
+
+**3. Mi hiányzik?** Mit hagyott ki a válasz? Mikori az adat? Van-e más vélemény? Nem túl szép-e, hogy igaz legyen? Egy válasz akkor is félrevezető lehet, ha minden mondata igaz, csak a lényeg maradt ki belőle.
 
 :::info[🧪 Próbáld ki!]
-Kérdezd meg a Geminit a településed alapításának évéről, majd ellenőrizd a település hivatalos honlapján. Egyezik?
+Kérdezd meg a Geminit a településed (vagy egy közeli kisváros) alapításának évéről és első írásos említéséről. Utána nézd meg ugyanezt a település hivatalos honlapján vagy a Wikipédián, és kattints a lábjegyzetben lévő forrásra is. Egyezik?
 :::
 
-<Valasz id="m3:probald1" kerdes="Mit tapasztaltál?" />
+<Valasz id="m3:probald1" kerdes="Mit mondott a Gemini, és mit találtál a forrásokban? Egyezett?" sorok={4} />
 
 ## Hogyan kérdezz, hogy kevesebbet tévedjen?
 
-- Kérd meg, hogy jelezze, ha nem biztos valamiben.
-- Adj neki forrást, és kérd, hogy csak abból dolgozzon (erre való a Gemini Notebook).
-- Kérj forrásokat, de mindig nyisd meg őket magad.
-- Fontos döntésnél (egészség, pénz, jog) soha ne az MI legyen az egyetlen forrás.
+A hallucinációt nem lehet teljesen kikapcsolni, de jó kérdezéssel sokat csökkenthetsz rajta. Az M2-ben tanult prompt-recept ötödik kérdése („Mire figyelj?”) itt különösen hasznos.
+
+**Engedd meg neki, hogy ne tudja.** A modell alapból mindenre válaszolni akar. Ha kifejezetten kéred, hogy jelezze a bizonytalanságot, sokkal gyakrabban fogja.
+
+:::tip[Bizonytalanságot jelző prompt]
+> 🎯 **PROMPT:**
+> „Mesélj a településem, [település neve], legrégebbi iskolájának történetéről. Ha valamiben nem vagy biztos, írd oda, hogy nem vagy biztos. Ne találj ki évszámot, nevet vagy forrást. A végén sorold fel külön, melyik állításodat érdemes ellenőriznem.”
+:::
+
+**Adj neki forrást.** Ha bemásolsz egy megbízható szöveget (tankönyvi részletet, hivatalos oldalt), és azt kéred, hogy csak abból dolgozzon, a hibák nagy része eltűnik. Erre való a **Gemini Notebook** is: oda feltöltheted a saját forrásaidat, és a válaszokban megmutatja, melyik mondat honnan jön.
+
+**Kérj forrást, de nyisd is meg.** A linkkérés önmagában nem véd: láttad Noéminél, hogy a forrás is lehet kitalált. A link csak akkor ér valamit, ha rákattintasz, és megnézed, tényleg az áll-e ott.
+
+**Fontos döntésnél soha ne az MI legyen az egyetlen forrás.** Egészség, pénz, jog, biztonság: ezekben a kérdésekben az MI legfeljebb kiindulópont lehet. A választ mindig ellenőrizd szakembernél vagy hivatalos helyen.
 
 ## Megbízható források a gyakorlatban
 
-- Tankönyv, lexikon, enciklopédia
-- Hivatalos oldalak: minisztérium, KSH, múzeum, egyetem, könyvtár
-- Ismert, szerkesztett hírportálok (több helyről is!)
-- Wikipédia: jó kiindulás, de mindig nézd meg a lábjegyzetben a forrást
+Hol érdemes ellenőrizni? Nincs tökéletes forrás, de vannak, amelyekben sokkal jobban bízhatsz:
+
+| Forrás | Mire jó? | Mire figyelj? |
+|---|---|---|
+| Tankönyv, lexikon, enciklopédia | Alapvető tények, évszámok, fogalmak | Lehet, hogy nem a legfrissebb |
+| Hivatalos oldalak (minisztérium, KSH, múzeum, egyetem, könyvtár) | Pontos adatok, statisztikák | Nézd meg, mikori az adat |
+| Ismert, szerkesztett hírportálok | Friss események | Mindig legalább két portálon nézd meg |
+| Wikipédia | Jó kiindulás, gyors áttekintés | Kattints a lábjegyzetben lévő forrásra |
+| Közösségi média, fórumok | Vélemények, tapasztalatok | Tényként ne használd forrás nélkül |
+
+:::tip[Egy hasznos szokás]
+Ha egy MI-válaszból valamit felhasználsz, írd mellé, hol ellenőrizted. Egy beadandóban ez egyúttal a forrásmegjelölés is, és a tanárod is látja, hogy nem csak bemásoltad.
+:::
 
 ## Fogalomtár
 
 | Fogalom | Jelentés |
 |---|---|
-| **Hallucináció** | Az MI magabiztos, de hamis állítása. |
-| **Független forrás** | Olyan forrás, amely nem egy másikról másol, és nem ugyanattól az MI-től származik. |
-| **Tényellenőrzés** | Egy állítás igazságának ellenőrzése megbízható forrásokban. |
+| **Hallucináció** | Az MI magabiztos, de hamis állítása. Nem szándékos, a szövegfolytatás mellékterméke. |
 | **Nagy nyelvi modell** | Hatalmas szövegmennyiségen tanított MI, amely szöveget ért és alkot (pl. Gemini). |
+| **Tényellenőrzés** | Egy állítás igazságának ellenőrzése megbízható forrásokban. |
+| **Független forrás** | Olyan forrás, amely nem egy másikról másol, és nem ugyanattól az MI-től származik. |
+| **Forrásalapú válasz** | Amikor az MI csak a neki megadott szövegből dolgozik (pl. Gemini Notebook). |
 
 ## Ellenőrizd magad
 
+Válaszolj a saját szavaiddal. Ha elakadsz, görgess vissza a megfelelő részhez.
+
 <Valasz id="m3:ell1" kerdes="Miért hallucinál az MI, ha nem szándékosan hazudik?" />
 
-<Valasz id="m3:ell2" kerdes="Sorold fel az ellenőrzés 3 lépését!" />
+<Valasz id="m3:ell2" kerdes="Sorold fel az ellenőrzés 3 lépését, és mindegyikhez írj egy kérdést, amit feltennél!" />
 
 <Valasz id="m3:ell3" kerdes="Mondj két módszert, amivel csökkentheted a hallucinációt!" />
+
+<Valasz id="m3:ell4" kerdes="Mi volt Noémi hibája, és melyik lépésnél kaphatta volna el?" />
 
 **Mehetsz tovább:** [🧪 a modul feladataira →](/m3/feladatok)

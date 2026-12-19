@@ -5,6 +5,7 @@ sidebar_label: "🧪 Feladatok"
 sidebar_position: 2
 slug: /m3/feladatok
 ---
+{/* KÉZZEL ÍRT – a convert.py nem írja felül */}
 
 # 🧪 Feladatok – Hazugságvadászat
 
@@ -16,14 +17,16 @@ Fentről lefelé dolgozz. A ⭐ **ráadás** feladatok nem kötelezők, annak sz
 
 ## M3.2 🧪 Kipróbálás – Kapd el a hibát! {#m3-2}
 
+Lent egy rövid szöveget találsz a bűvös kockáról. Egy chatbot írta, és elsőre teljesen hihetőnek tűnik. Csakhogy legalább négy hiba bújik meg benne. Te vagy a nyomozó: találd meg őket, és bizonyítsd be forrással!
+
 *5. hét*
 
 **🎯 Cél:** hallucinációk megtalálása egy MI által írt szövegben, az ellenőrzés 3 lépésével.
 
 ### Lépésről lépésre
 
-1. Olvasd el a feladatlapon a bűvös kockáról szóló, MI által írt szöveget.
-2. Húzd alá azokat az állításokat, amelyekben gyanakszol (évszám, név, szám, forrás).
+1. Olvasd el lent a bűvös kockáról szóló, MI által írt szöveget.
+2. Írd ki a táblázatba azokat az állításokat, amelyekben gyanakszol (évszám, név, szám, forrás).
 3. Ellenőrizd a gyanús állításokat legalább két megbízható forrásban (keresővel, lexikonnal).
 4. Töltsd ki a táblázatot: állítás · igaz/hamis · mi a helyes · hol ellenőrizted.
 
@@ -36,7 +39,7 @@ A Nemzeti Kocka Múzeum adatai szerint Magyarországon minden harmadik háztart�
 :::
 
 :::tip[💡 Tipp]
-a szövegben legalább 4 hiba van. Elakadtál? Kérj segítséget a Hazugságvadász-segédtől (lent találod az indító promptját): ő nem árulja el a hibát, de jó kérdéseket tesz fel.
+A szövegben legalább 4 hiba van. Elakadtál? Kérj segítséget a Hazugságvadász-segédtől (lent találod az indító promptját): ő nem árulja el a hibát, de jó kérdéseket tesz fel.
 :::
 
 :::tip[👥 Ha órán vagy]
@@ -58,13 +61,13 @@ Mindig magyarul, tegezve, röviden válaszolj.
 
 ### ✏️ Itt dolgozz
 
-*Amit elkészítesz: A kitöltött táblázatot.*
-
 <Tablazat id="m3-2:tabla1" cim="Hazugságvadász-táblázat" oszlopok={["Gyanús állítás", "Igaz / hamis", "Mi a helyes?", "Hol ellenőrizted? (2 forrás)"]} sorok={7} elotoltes={[]} />
 
 <MINyilatkozat id="m3-2" />
 
 ## M3.3 🔗 Ráadás – Léteznek a források? {#m3-3}
+
+Ha forrást kérsz egy chatbottól, általában kapsz is: címet, szerzőt, linket. A kérdés az, hogy ezek tényleg léteznek-e. Ebben a feladatban minden linkre rákattintasz.
 
 *5. hét*
 
@@ -87,13 +90,15 @@ Ugyanígy csináld, és a végén kérd meg a Geminit, hogy ellenőrizze a sajá
 
 ### ✏️ Itt dolgozz
 
-*Amit elkészítesz: A táblázatot és 3 mondatot: mennyire bízhatsz az MI forrásaiban?.*
-
 <Tablazat id="m3-3:tabla1" cim="Forrásellenőrzés" oszlopok={["MI állítása", "Megadott forrás", "Létezik? (igen/nem)", "Azt mondja? (igen/részben/nem)"]} sorok={5} elotoltes={[]} />
+
+<Valasz id="m3-3:kovetkeztetes" kerdes="3 mondatban: mennyire bízhatsz az MI által megadott forrásokban? Mi volt a különbség a Google-találatokhoz képest?" sorok={4} />
 
 <MINyilatkozat id="m3-3" />
 
 ## M3.4 🛠️ Alkotás – Hazugságvadász-plakát {#m3-4}
+
+Ez a modul fő feladata. Amit megtanultál, azt most másoknak is megtanítod: egy plakáttal, ami egy pillantás alatt elmagyarázza, hogyan kapd el az MI hibáit. Előbb itt az oldalon megtervezed a tartalmát, aztán elkészíted a plakátot.
 
 *6. hét · 10 pont*
 
@@ -107,14 +112,19 @@ Ugyanígy csináld, és a végén kérd meg a Geminit, hogy ellenőrizze a sajá
 2. Legyen rajta az ellenőrzés 3 lépése (Ki mondja? Hol van még? Mi hiányzik?), mindegyikhez egy saját, rövid példa.
 3. Legyen rajta egy figyelemfelkeltő cím és egy valódi példa egy MI-hallucinációra (a sajátod az M3.2-ből vagy az M3.3-ból).
 4. Ha MI-vel generálsz képet vagy szöveget a plakáthoz, jelöld: „MI-vel készült”.
-5. Az MI-nyilatkozatot írd a plakát mellé vagy alá.
-A legjobb plakátok kikerülnek az iskola folyosójára és a géptermekbe.
+5. Töltsd ki lent a plakát tervét, majd készítsd el a plakátot, és másold be a linkjét.
+
+A legjobb plakátok kikerülhetnek az iskola folyosójára és a géptermekbe.
 
 ### ✏️ Itt dolgozz
 
-*Amit elkészítesz: A plakátot (PDF vagy link) és az MI-nyilatkozatot.*
+<Valasz id="m3-4:cim" kerdes="📣 A plakát figyelemfelkeltő címe:" sorok={1} />
 
-<Valasz id="m3-4:munka" kerdes="Ide írd a megoldásod:" sorok={6} />
+<Tablazat id="m3-4:lepesek" cim="Az ellenőrzés 3 lépése a plakáton" oszlopok={["Lépés", "Rövid magyarázat", "Saját példa"]} elotoltes={[["1. Ki mondja?"], ["2. Hol van még?"], ["3. Mi hiányzik?"]]} sorok={3} />
+
+<Valasz id="m3-4:hallucinacio" kerdes="🤥 A valódi hallucináció-példa (mit állított az MI, és mi az igazság?):" sorok={3} />
+
+<Valasz id="m3-4:link" kerdes="🔗 A kész plakát linkje (Canva vagy Google Diák megosztási link):" sorok={1} />
 
 <MINyilatkozat id="m3-4" />
 
@@ -139,14 +149,10 @@ Nem kötelező: ha gyorsan végeztél, vagy mélyebbre mennél a témában, ezt 
 
 ### ✏️ Itt dolgozz
 
-*Amit elkészítesz: A táblázatot és a következtetésedet 2-3 mondatban.*
-
 <Tablazat id="m3-5:tabla1" cim="Kísérleti jegyzőkönyv" oszlopok={["Kérdezési mód", "Hány állítás?", "Hány hibás?", "Megjegyzés"]} sorok={3} elotoltes={[["a) sima kérdés"], ["b) „ne találj ki adatot”"], ["c) saját forrással"]]} />
 
-<Valasz id="m3-5:v1" kerdes="Sima kérdés." />
+<Valasz id="m3-5:tema" kerdes="A választott téma:" sorok={1} />
 
-<Valasz id="m3-5:v2" kerdes="Ugyanaz, kiegészítve: „Ha valamiben nem vagy biztos, írd oda, hogy nem vagy biztos. Ne találj ki adatot.”" />
-
-<Valasz id="m3-5:v3" kerdes="Ugyanaz, de bemásolsz mellé egy megbízható forrást, és azt kéred: „Csak ebből a szövegből válaszolj.”" />
+<Valasz id="m3-5:kovetkeztetes" kerdes="A következtetésed 2-3 mondatban: melyik kérdezési mód hibázott a legkevesebbet, és szerinted miért?" sorok={4} />
 
 <MINyilatkozat id="m3-5" />
