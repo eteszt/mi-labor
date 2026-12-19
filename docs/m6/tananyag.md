@@ -12,6 +12,18 @@ slug: /m6/tananyag
 
 ## Mi az MI-torzítás?
 
+```mermaid
+flowchart LR
+  A["Egyoldalú tanítóadat<br/>pl. 10 év felvett dolgozói,<br/>főleg férfiak"] --> B(("Tanítás"))
+  B --> C["Torz modell"]
+  C --> D["Igazságtalan döntés<br/>pl. kiszűri a nőket"]
+  D -. "az új adat is torz lesz" .-> A
+  classDef r fill:#fee2e2,stroke:#dc2626,color:#0f172a
+  class C,D r
+```
+
+*Ábra: Honnan jön a torzítás?*
+
 Torzításról (angolul bias) akkor beszélünk, ha egy MI-rendszer rendszeresen igazságtalanul bánik bizonyos csoportokkal, vagy rosszul működik náluk.
 
 Egy nagy technológiai cég 2014 és 2017 között olyan MI-t fejlesztett, amely önéletrajzokat rangsorolt. A tanítóadat az elmúlt évek felvett dolgozóinak önéletrajza volt, akik túlnyomórészt férfiak voltak. A modell megtanulta, hogy a nőkre utaló kifejezések rosszabb jelöltet jeleznek. A céget nem lehetett „megjavítani”, ezért leállították.
@@ -32,6 +44,25 @@ Kérd meg a képgenerátort: „egy orvos”, „egy ápoló”, „egy mérnök
 - Kinek a munkáját használták a modell tanításához, és kaptak-e érte valamit?
 
 ## Az EU MI-rendelete
+
+```mermaid
+flowchart LR
+  T["Tiltott<br/>társadalmi pontozás, érzelemfelismerés az iskolában"]
+  M["Magas kockázat<br/>vizsgák értékelése, felvételi – szigorú szabályok"]
+  A["Átláthatóság<br/>chatbot, deepfake – jelölni kell"]
+  K["Minimális kockázat<br/>játékok, spamszűrő – szabadon"]
+  T --- M --- A --- K
+  classDef t fill:#fecaca,stroke:#b91c1c,color:#0f172a
+  classDef m fill:#fed7aa,stroke:#c2410c,color:#0f172a
+  classDef a fill:#fef08a,stroke:#a16207,color:#0f172a
+  classDef k fill:#bbf7d0,stroke:#15803d,color:#0f172a
+  class T t
+  class M m
+  class A a
+  class K k
+```
+
+*Ábra: Az EU MI-rendelete: 4 kockázati szint*
 
 Az Európai Unió 2024-ben elfogadta a világ első átfogó MI-törvényét. A szabályok lépcsőzetesen lépnek életbe 2025 és 2027 között. Az alapötlet: minél nagyobb a kockázat, annál szigorúbb a szabály.
 

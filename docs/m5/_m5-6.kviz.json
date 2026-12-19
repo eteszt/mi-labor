@@ -5,11 +5,11 @@
   {
    "kerdes": "Miben különbözik a Gemini Notebook (NotebookLM) egy sima chatbottól?",
    "valaszok": [
-    "Az általam megadott forrásokból dolgozik, és megmutatja, honnan vette a választ",
     "Sosem téved",
-    "Csak angolul működik"
+    "Csak angolul működik",
+    "Az általam megadott forrásokból dolgozik, és megmutatja, honnan vette a választ"
    ],
-   "helyes": 0,
+   "helyes": 2,
    "visszajelzes": "A forrásalapú működés miatt ritkábban hallucinál, de ellenőrizni ekkor is kell."
   },
   {
@@ -25,31 +25,31 @@
   {
    "kerdes": "Melyik eset csalás?",
    "valaszok": [
-    "Az MI-vel íratott fogalmazást saját munkaként adom be",
     "Az MI kikérdez a dolgozat előtt",
+    "Az MI-vel íratott fogalmazást saját munkaként adom be",
     "Az MI-vel ellenőriztetem a helyesírást, és ezt jelzem"
    ],
-   "helyes": 0,
+   "helyes": 1,
    "visszajelzes": "A kérdés mindig: ki gondolkodott, és jelezted-e az MI-használatot?"
   },
   {
    "kerdes": "Mit jelent a szókratészi kérdezés az MI-vel?",
    "valaszok": [
-    "Az MI kérdésekkel vezet rá a válaszra, de nem mondja meg",
     "Az MI ókori görög filozófusként beszél",
-    "Én kérdezek, az MI pedig azonnal válaszol"
+    "Én kérdezek, az MI pedig azonnal válaszol",
+    "Az MI kérdésekkel vezet rá a válaszra, de nem mondja meg"
    ],
-   "helyes": 0,
+   "helyes": 2,
    "visszajelzes": "A kérdések miatt neked kell gondolkodnod, ezért jobban megérted és megjegyzed."
   },
   {
    "kerdes": "Az MI által készített tanulókártyán hibás évszám van. Mi a teendő?",
    "valaszok": [
-    "Összevetem a forrással, és kijavítom",
     "Megtanulom úgy, ahogy van",
+    "Összevetem a forrással, és kijavítom",
     "Kitörlöm az egész notebookot"
    ],
-   "helyes": 0,
+   "helyes": 1,
    "visszajelzes": "Az MI-vel készült tanulóanyagot is ellenőrizni kell, mielőtt tanulsz belőle."
   }
  ]

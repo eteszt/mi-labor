@@ -5,11 +5,11 @@
   {
    "kerdes": "Mi az MI-hallucináció?",
    "valaszok": [
-    "Amikor az MI magabiztosan állít valamit, ami nem igaz",
     "Amikor az MI szándékosan hazudik, hogy becsapjon",
+    "Amikor az MI magabiztosan állít valamit, ami nem igaz",
     "Amikor az MI lefagy és nem válaszol"
    ],
-   "helyes": 0,
+   "helyes": 1,
    "visszajelzes": "Az MI nem szándékosan hazudik: valószínű szövegeket alkot, és ezek néha nem igazak."
   },
   {
@@ -25,11 +25,11 @@
   {
    "kerdes": "Mit jelent az ellenőrzés 2. lépése, a „Hol van még?”?",
    "valaszok": [
-    "Megtalálom-e az állítást legalább két független, megbízható forrásban",
     "Megkérdezem ugyanazt még egyszer ugyanattól a chatbottól",
+    "Megtalálom-e az állítást legalább két független, megbízható forrásban",
     "Megnézem, hány ember lájkolta"
    ],
-   "helyes": 0,
+   "helyes": 1,
    "visszajelzes": "A független források azt jelentik, hogy nem egymásról másolnak, és nem ugyanattól az MI-től származnak."
   },
   {
@@ -45,11 +45,11 @@
   {
    "kerdes": "Melyik kérdezési mód csökkenti LEGINKÁBB a hallucinációt?",
    "valaszok": [
-    "Megbízható forrás bemásolása, és az a kérés, hogy csak abból válaszoljon",
     "Udvariasabb kérdés",
-    "Ha csupa nagybetűvel írom a kérdést"
+    "Ha csupa nagybetűvel írom a kérdést",
+    "Megbízható forrás bemásolása, és az a kérés, hogy csak abból válaszoljon"
    ],
-   "helyes": 0,
+   "helyes": 2,
    "visszajelzes": "Ha az MI egy megadott forrásból dolgozik (mint a Gemini Notebook), sokkal ritkábban talál ki adatot."
   }
  ]

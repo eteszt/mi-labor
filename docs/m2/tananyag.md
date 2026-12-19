@@ -17,6 +17,23 @@ A prompt az az utasítás vagy kérdés, amit egy MI-nek adsz. Lehet egyetlen sz
 
 ## Az 5 kérdéses prompt-recept
 
+```mermaid
+mindmap
+  root((Jó prompt))
+    Ki legyél?
+      szerep
+    Mit csinálj?
+      a feladat egy mondatban
+    Mit kell tudnod?
+      háttér, részletek
+    Milyen formában?
+      hossz, szerkezet, hangnem
+    Mire figyelj?
+      tiltások, példa
+```
+
+*Ábra: Az 5 kérdéses prompt-recept*
+
 - Ki legyél? Adj szerepet: „Legyél egy türelmes matektanár”, „Legyél egy vicces műsorvezető”.
 - Mit csinálj? A feladat egy világos mondatban.
 - Mit kell tudnod? Háttér: kinek szól, mi a helyzet, milyen adatok kellenek hozzá.
@@ -29,12 +46,41 @@ Kérd meg a Geminit: „Magyarázd el a fotoszintézist.” Utána írd meg ugya
 
 ## Beszélgess vele!
 
+```mermaid
+flowchart LR
+  P["Prompt"] --> V["Válasz"]
+  V --> E{"Jó így?"}
+  E -- "igen" --> K["Kész, ellenőrizd!"]
+  E -- "nem" --> J["Kérj javítást:<br/>rövidebben, viccesebben,<br/>adj 3 változatot"]
+  J --> V
+  classDef q fill:#fef3c7,stroke:#d97706,color:#0f172a
+  class E q
+```
+
+*Ábra: Beszélgess vele: a javítási kör*
+
 Az első válasz ritkán tökéletes. A chatbot emlékszik a beszélgetés korábbi részeire, ezért kérhetsz javítást: „rövidebben”, „viccesebben”, „adj 3 változatot”, „kérdezz vissza, ha valami nem világos”.
 
 Hasznos trükk: kérd meg, hogy előbb kérdezzen tőled. Például: „Mielőtt megírod, tegyél fel 3 kérdést, hogy jobban értsd, mire van szükségem.”
 
 
 ## Mit NE írj be?
+
+```mermaid
+flowchart TB
+  Q{"Kiírnád az iskola<br/>faliújságjára?"}
+  Q -- "igen" --> Z["Beírhatod<br/>pl. egy matekfeladat"]
+  Q -- "nem biztos" --> S["Csak óvatosan<br/>vedd ki a neveket, részleteket"]
+  Q -- "nem" --> R["Soha<br/>jelszó, lakcím, más fotója"]
+  classDef z fill:#dcfce7,stroke:#16a34a,color:#0f172a
+  classDef s fill:#fef3c7,stroke:#d97706,color:#0f172a
+  classDef r fill:#fee2e2,stroke:#dc2626,color:#0f172a
+  class Z z
+  class S s
+  class R r
+```
+
+*Ábra: Mit írhatsz be egy chatbotba?*
 
 Amit beírsz, az a szolgáltatónál tárolódhat. Az iskolai Gemini-fiók nem használja az adataidat a modell tanítására, de ettől még ne írj be olyat, amit nem tennél ki az iskola faliújságjára.
 

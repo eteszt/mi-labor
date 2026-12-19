@@ -8,6 +8,8 @@ slug: /m6
 
 # ⚖️ M6 – Torzítás, etika, adatvédelem
 
+![Modul-illusztráció: M6 – Torzítás, etika, adatvédelem](/img/modulok/m6.svg)
+
 **Hét:** 11, 12
 
 Az MI ma már segít eldönteni, ki kap állásinterjút, hitelt, vagy milyen videót látsz. De ha rossz példákból tanult, igazságtalan döntéseket hoz, és ezt senki nem veszi észre, mert „a gép döntött”.
@@ -27,3 +29,17 @@ Fentről lefelé haladj. A ⭐ jelű B feladatok a heti 2 órás csoportoknak sz
 |  | [M6.7 📓 Napló – M6](/m6/m6-7) | Anyag |  |
 
 📖 [A modul tananyaga](/m6/tananyag)
+
+## A modul egy ábrában
+
+```mermaid
+flowchart LR
+  A["Egyoldalú tanítóadat<br/>pl. 10 év felvett dolgozói,<br/>főleg férfiak"] --> B(("Tanítás"))
+  B --> C["Torz modell"]
+  C --> D["Igazságtalan döntés<br/>pl. kiszűri a nőket"]
+  D -. "az új adat is torz lesz" .-> A
+  classDef r fill:#fee2e2,stroke:#dc2626,color:#0f172a
+  class C,D r
+```
+
+*Ábra: Honnan jön a torzítás?*

@@ -12,6 +12,25 @@ slug: /m8/tananyag
 
 ## 1. Válasszatok jó problémát
 
+```mermaid
+flowchart LR
+  subgraph H16["16. hét"]
+    A["Csapat"] --> B["Valódi probléma"] --> C["Projektterv"]
+  end
+  subgraph H17["17. hét"]
+    D["Munka MI-vel"] --> E["Ellenőrzés,<br/>csapat MI-napló"]
+  end
+  subgraph H18["18. hét"]
+    F["Beadás"] --> G["3 perces bemutató"]
+  end
+  C --> D
+  E --> F
+  classDef w fill:#dbeafe,stroke:#2563eb,color:#0f172a
+  class A,B,C,D,E,F,G w
+```
+
+*Ábra: A záróprojekt útja*
+
 - Valódi: tényleg van, akinek ez gond (diákok, tanárok, szülők, a környék).
 - Megoldható 3 hét alatt, néhány órában és egy kis otthoni munkával.
 - Kézzelfogható termék lesz a végén: plakát, kampány, kvízcsomag, program, útmutató, videóforgatókönyv.

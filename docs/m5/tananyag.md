@@ -12,6 +12,24 @@ slug: /m5/tananyag
 
 ## Hogyan tanul az agy?
 
+```mermaid
+flowchart TB
+  subgraph A["Aktív"]
+    direction LR
+    A1["Az MI kikérdez,<br/>te válaszolsz"] --> A2["Hibázol, javítasz"] --> A3["Sok marad meg"]
+  end
+  subgraph P["Passzív"]
+    direction LR
+    P1["Elolvasod a kész<br/>összefoglalót"] --> P2["Kevés marad meg"]
+  end
+  classDef p fill:#f1f5f9,stroke:#64748b,color:#0f172a
+  classDef a fill:#dcfce7,stroke:#16a34a,color:#0f172a
+  class P1,P2 p
+  class A1,A2,A3 a
+```
+
+*Ábra: Mi marad meg?*
+
 A tanulás attól működik, hogy az agyad dolgozik: felidéz, összekapcsol, elmagyaráz. Egy kész összefoglaló elolvasása kellemes, de kevés marad meg belőle. Ha viszont téged kérdeznek ki, vagy neked kell elmagyarázni valamit, az emlék sokkal erősebb lesz.
 
 - Aktív felidézés: válaszolj kérdésekre fejből, mielőtt megnéznéd a megoldást.
@@ -32,6 +50,22 @@ Tölts fel egy oldalnyi jegyzetet, és kérd: „Kérdezz ki belőle 5 kérdéss
 :::
 
 ## Segítség vagy csalás?
+
+```mermaid
+flowchart LR
+  Q{"Ki gondolkodott?"}
+  Q -- "én, az MI kérdezett,<br/>magyarázott, gyakoroltatott" --> S["Segítség"]
+  Q -- "az MI írta meg,<br/>én a sajátomként adom be" --> C["Csalás"]
+  S --> N["MI-nyilatkozat a végére"]
+  classDef z fill:#dcfce7,stroke:#16a34a,color:#0f172a
+  classDef r fill:#fee2e2,stroke:#dc2626,color:#0f172a
+  classDef q fill:#fef3c7,stroke:#d97706,color:#0f172a
+  class S,N z
+  class C r
+  class Q q
+```
+
+*Ábra: Segítség vagy csalás?*
 
 Az MI használata nem csalás. Az a csalás, ha valaki más gondolkodását (az MI-ét) a sajátjaként adod be, vagy ha olyankor használod, amikor a tanár kifejezetten nélküle kérte.
 

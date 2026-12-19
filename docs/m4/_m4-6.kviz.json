@@ -5,51 +5,51 @@
   {
    "kerdes": "Melyik prompt adja várhatóan a legpontosabb képet?",
    "valaszok": [
-    "„Egy régi vár a hegytetőn naplementekor, akvarell stílusban, madártávlatból, titokzatos hangulatban”",
     "„Vár”",
+    "„Egy régi vár a hegytetőn naplementekor, akvarell stílusban, madártávlatból, titokzatos hangulatban”",
     "„Szép kép egy várról”"
    ],
-   "helyes": 0,
+   "helyes": 1,
    "visszajelzes": "A jó képprompt megadja a tárgyat, a stílust, a kompozíciót, a fényt és a hangulatot."
   },
   {
    "kerdes": "Mit jelent a deepfake?",
    "valaszok": [
-    "Valódi ember arcát vagy hangját utánzó, MI-vel készült hamis tartalom",
     "Egy nagyon mély (deep) adatbázis",
+    "Valódi ember arcát vagy hangját utánzó, MI-vel készült hamis tartalom",
     "Bármilyen szerkesztett fotó"
    ],
-   "helyes": 0,
+   "helyes": 1,
    "visszajelzes": "A deepfake valódi személyt utánoz, gyakran megtévesztési szándékkal."
   },
   {
    "kerdes": "Az ismerősöd hangján hívnak, hogy sürgősen küldj pénzt. Mit teszel először?",
    "valaszok": [
-    "Leteszem, és felhívom az ismerősömet a saját, ismert számán",
     "Gyorsan küldök pénzt, mert sürgős",
+    "Leteszem, és felhívom az ismerősömet a saját, ismert számán",
     "Megkérdezem a hívótól, hogy tényleg ő-e"
    ],
-   "helyes": 0,
+   "helyes": 1,
    "visszajelzes": "A hang ma már utánozható. Mindig egy másik, ismert csatornán ellenőrizd."
   },
   {
    "kerdes": "MI-vel generált képet használsz a plakátodon. Mi a helyes?",
    "valaszok": [
-    "Odaírom, hogy a kép MI-vel készült",
     "Nem kell jelölni, hiszen én írtam a promptot",
+    "Odaírom, hogy a kép MI-vel készült",
     "Odaírom, hogy én rajzoltam"
    ],
-   "helyes": 0,
+   "helyes": 1,
    "visszajelzes": "Az MI-vel készült tartalmat jelöljük. Az EU MI-rendelete a deepfake-ek jelölését kötelezővé is teszi."
   },
   {
    "kerdes": "Melyik a generált arcképek gyakori árulkodó jele?",
    "valaszok": [
-    "Értelmetlen, elmosódott háttér vagy aszimmetrikus fülbevaló",
     "Éles, jól megvilágított arc",
+    "Értelmetlen, elmosódott háttér vagy aszimmetrikus fülbevaló",
     "Mosolygó arckifejezés"
    ],
-   "helyes": 0,
+   "helyes": 1,
    "visszajelzes": "A háttér, a fülek, a haj széle és a kezek gyakran elárulják. De egyre jobbak a modellek, ezért a forrás ellenőrzése a legbiztosabb."
   }
  ]

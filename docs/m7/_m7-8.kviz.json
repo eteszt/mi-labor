@@ -5,31 +5,31 @@
   {
    "kerdes": "Mi az „aranyszabály” az MI által írt kódnál?",
    "valaszok": [
-    "Ne használj olyan kódot, amit nem értesz, és mindig teszteld",
     "Az MI kódja mindig hibátlan",
-    "Ha lefut, akkor jó"
+    "Ha lefut, akkor jó",
+    "Ne használj olyan kódot, amit nem értesz, és mindig teszteld"
    ],
-   "helyes": 0,
+   "helyes": 2,
    "visszajelzes": "A lefutó kód is lehet hibás, ezért kell megérteni és tesztelni."
   },
   {
    "kerdes": "Mi a szélső eset (edge case)?",
    "valaszok": [
-    "Szokatlan vagy határon lévő bemenet, amire a program könnyen rosszul reagál (pl. 0, üres, 1900)",
     "A program utolsó sora",
+    "Szokatlan vagy határon lévő bemenet, amire a program könnyen rosszul reagál (pl. 0, üres, 1900)",
     "Egy nagyon hosszú program"
    ],
-   "helyes": 0,
+   "helyes": 1,
    "visszajelzes": "A szélső esetek tesztelése találja meg a legtöbb rejtett hibát."
   },
   {
    "kerdes": "Az M7.6 szökőév-függvénye melyik évre adott rossz választ?",
    "valaszok": [
-    "1900",
     "2024",
-    "2023"
+    "2023",
+    "1900"
    ],
-   "helyes": 0,
+   "helyes": 2,
    "visszajelzes": "A 100-zal osztható évek nem szökőévek, kivéve ha 400-zal is oszthatók. Az 1900 és a 2100 tehát nem szökőév, a 2000 igen."
   },
   {
@@ -45,11 +45,11 @@
   {
    "kerdes": "Melyik a legjobb kérés, ha hibát keresel a kódodban, és tanulni is szeretnél?",
    "valaszok": [
-    "„Ne javítsd ki, csak mondd meg, melyik sorban keressem, és miért.”",
     "„Javítsd ki, és küldd vissza.”",
-    "„Írd újra az egészet.”"
+    "„Írd újra az egészet.”",
+    "„Ne javítsd ki, csak mondd meg, melyik sorban keressem, és miért.”"
    ],
-   "helyes": 0,
+   "helyes": 2,
    "visszajelzes": "Ha te javítod ki, megérted a hibát, és legközelebb magad is észreveszed."
   }
  ]

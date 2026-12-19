@@ -5,12 +5,12 @@
   {
    "kerdes": "Mi a tanítóadat?",
    "valaszok": [
-    "A példák, amelyekből a gép tanul",
     "A program kódja, amit egy ember írt",
+    "A példák, amelyekből a gép tanul",
     "A gép tippje egy új képre",
     "A számítógép memóriája"
    ],
-   "helyes": 0,
+   "helyes": 1,
    "visszajelzes": "A tanítóadat a példák összessége, pl. a 30-30 kép, amit a Teachable Machine-nek mutattál."
   },
   {
@@ -46,12 +46,12 @@
   {
    "kerdes": "Melyik javítaná LEGINKÁBB egy rosszul működő képfelismerő modellt?",
    "valaszok": [
-    "Több és változatosabb tanítókép (más háttér, fény, kéz)",
     "Ugyanannak a képnek a többszöri feltöltése",
     "Gyorsabb számítógép",
+    "Több és változatosabb tanítókép (más háttér, fény, kéz)",
     "Kevesebb osztály, de ugyanannyi kép"
    ],
-   "helyes": 0,
+   "helyes": 2,
    "visszajelzes": "A modell minősége elsősorban a tanítóadat mennyiségén és változatosságán múlik."
   }
  ]

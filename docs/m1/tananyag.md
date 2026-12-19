@@ -12,6 +12,24 @@ slug: /m1/tananyag
 
 ## Két út az „okos” géphez
 
+```mermaid
+flowchart LR
+  subgraph G["Gépi tanulás"]
+    direction LR
+    G1["Sok példa<br/>+ a jó válaszok"] --> G2(("Tanulás")) --> G3["Modell<br/>(megtalált minta)"]
+  end
+  subgraph S["Szabályalapú program"]
+    direction LR
+    S1["Ember leírja<br/>a szabályokat"] --> S2["Program"] --> S3["Válasz"]
+  end
+  classDef s fill:#f1f5f9,stroke:#64748b,color:#0f172a
+  classDef g fill:#dbeafe,stroke:#2563eb,color:#0f172a
+  class S1,S2,S3 s
+  class G1,G2,G3 g
+```
+
+*Ábra: Két út az „okos” géphez*
+
 A hagyományos, szabályalapú programban az ember minden lépést leír: ha a hőmérséklet 25 fok fölött van, kapcsold be a ventilátort. Ez jól működik, ha a szabályok egyértelműek.
 
 De próbáld meg szabályokkal leírni, hogyan néz ki egy macska! Hegyes fül? A hiúznak is van. Bajusz? A kutyának is van. Négy láb? Az asztalnak is. A szabályok sosem érnek véget, mindig van kivétel.
@@ -24,6 +42,20 @@ A gépi tanulás ezért másképp működik: nem szabályokat adunk a gépnek, h
 :::
 
 ## A gépi tanulás három szava
+
+```mermaid
+flowchart LR
+  A["1. Tanítóadat<br/>500 kép: macska / kutya"] --> B(("Tanítás"))
+  B --> C["2. Modell<br/>a megtalált minta"]
+  N["Új, sosem látott kép"] --> C
+  C --> D["3. Jóslás<br/>92% macska"]
+  classDef d fill:#dcfce7,stroke:#16a34a,color:#0f172a
+  classDef m fill:#dbeafe,stroke:#2563eb,color:#0f172a
+  class A,N d
+  class C,D m
+```
+
+*Ábra: A gépi tanulás három szava*
 
 - Tanítóadat: a példák, amelyekből a gép tanul. Minden példához tartozik egy címke (pl. „macska”).
 - Modell: amit a gép a példákból megtanult. Nem a képeket tárolja, hanem mintázatokat (formák, színek, élek).

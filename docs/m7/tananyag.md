@@ -30,6 +30,22 @@ Kérd meg a Geminit: „Kezdő vagyok. Írj egy 5 soros Python-programot, ami be
 
 ## Miért kell tesztelni?
 
+```mermaid
+flowchart LR
+  P["Kódprompt<br/>bemenet, kimenet, nyelv"] --> K["Az MI kódot ír"]
+  K --> E{"Érted<br/>minden sorát?"}
+  E -- "nem" --> M["Kérj magyarázatot"] --> E
+  E -- "igen" --> T{"Teszt<br/>szélső esetekkel:<br/>0, negatív, üres"}
+  T -- "hibás" --> J["Javítás"] --> T
+  T -- "jó" --> B["Beadhatod"]
+  classDef q fill:#fef3c7,stroke:#d97706,color:#0f172a
+  classDef z fill:#dcfce7,stroke:#16a34a,color:#0f172a
+  class E,T q
+  class B z
+```
+
+*Ábra: Az aranyszabály: érts, tesztelj, javíts*
+
 Az MI által írt kód gyakran lefut, és a legtöbb esetben jó eredményt ad. A hibák a ritka, „szélső” eseteknél bújnak meg: nulla, negatív szám, üres bemenet, elgépelés, különleges évszám.
 
 A tesztelés lényege, hogy a program futtatása ELŐTT leírod, mit vársz, aztán összehasonlítod a kapott eredménnyel. Ha előbb futtatod, könnyen elhiszed, hogy amit látsz, az jó.

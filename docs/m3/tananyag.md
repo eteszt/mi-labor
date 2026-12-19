@@ -12,6 +12,20 @@ slug: /m3/tananyag
 
 ## Miért talál ki dolgokat az MI?
 
+```mermaid
+flowchart LR
+  K["Kérdés"] --> M["A modell a<br/>legvalószínűbb<br/>következő szót választja"]
+  M --> J["Jól hangzó,<br/>magabiztos mondat"]
+  J --> I["Igaz"]
+  J --> H["Kitalált<br/>(hallucináció)"]
+  classDef z fill:#dcfce7,stroke:#16a34a,color:#0f172a
+  classDef r fill:#fee2e2,stroke:#dc2626,color:#0f172a
+  class I z
+  class H r
+```
+
+*Ábra: Miért talál ki dolgokat az MI?*
+
 A nagy nyelvi modellek (mint a Gemini) hatalmas mennyiségű szövegből tanulták meg, milyen szó milyen szó után következik valószínűleg. Amikor válaszolnak, nem egy adatbázisban keresnek, hanem szövegfolytatást gyártanak.
 
 Ha egy kérdésre sok és egybehangzó szöveget láttak a tanulás során, jó eséllyel helyes választ adnak. Ha a téma ritka, vagy pontos szám, név, dátum kell, könnyen „kitalálnak” egy valószerű, de hamis választ. Ezt hívjuk hallucinációnak.
@@ -23,9 +37,27 @@ Ha egy kérdésre sok és egybehangzó szöveget láttak a tanulás során, jó 
 
 ## Az ellenőrzés 3 lépése
 
-- 1. Ki mondja? Van-e megnevezett forrás? Létezik-e? Megbízható-e (szakértő, hivatalos szerv, ismert szerkesztőség)?
-- 2. Hol van még? Megtalálod-e az állítást legalább két független, megbízható helyen? A független azt jelenti, hogy nem egymásról másolnak.
-- 3. Mi hiányzik? Mit hagyott ki a válasz? Van-e ellenvélemény? Nem túl szép, hogy igaz legyen?
+```mermaid
+flowchart TB
+  A["Az MI állít valamit"] --> B{"1. Ki mondja?<br/>Van létező forrás?"}
+  B -- "nincs" --> X["Gyanús!<br/>ne fogadd el"]
+  B -- "van" --> C{"2. Hol van még?<br/>2 független helyen?"}
+  C -- "nem találom" --> X
+  C -- "megvan" --> D{"3. Mi hiányzik?<br/>dátum, ellenvélemény"}
+  D --> E["Elfogadhatod,<br/>a forrást is megadva"]
+  classDef q fill:#fef3c7,stroke:#d97706,color:#0f172a
+  classDef r fill:#fee2e2,stroke:#dc2626,color:#0f172a
+  classDef z fill:#dcfce7,stroke:#16a34a,color:#0f172a
+  class B,C,D q
+  class X r
+  class E z
+```
+
+*Ábra: Az ellenőrzés 3 lépése*
+
+1. Ki mondja? Van-e megnevezett forrás? Létezik-e? Megbízható-e (szakértő, hivatalos szerv, ismert szerkesztőség)?
+2. Hol van még? Megtalálod-e az állítást legalább két független, megbízható helyen? A független azt jelenti, hogy nem egymásról másolnak.
+3. Mi hiányzik? Mit hagyott ki a válasz? Van-e ellenvélemény? Nem túl szép, hogy igaz legyen?
 
 :::tip[🧪 Próbáld ki!]
 Kérdezd meg a Geminit a településed alapításának évéről, majd ellenőrizd a település hivatalos honlapján. Egyezik?

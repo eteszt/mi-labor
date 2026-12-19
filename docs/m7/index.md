@@ -8,6 +8,8 @@ slug: /m7
 
 # 💻 M7 – MI és programozás
 
+![Modul-illusztráció: M7 – MI és programozás](/img/modulok/m7.svg)
+
 **Hét:** 13, 14, 15
 
 Az MI ma már másodpercek alatt ír működő programot. A programozók nagy része használja is. De a generált kód is lehet hibás, és ha nem érted, mit csinál, nem veszed észre.
@@ -29,3 +31,21 @@ Fentről lefelé haladj. A ⭐ jelű B feladatok a heti 2 órás csoportoknak sz
 |  | [M7.9 📓 Napló – M7](/m7/m7-9) | Anyag |  |
 
 📖 [A modul tananyaga](/m7/tananyag)
+
+## A modul egy ábrában
+
+```mermaid
+flowchart LR
+  P["Kódprompt<br/>bemenet, kimenet, nyelv"] --> K["Az MI kódot ír"]
+  K --> E{"Érted<br/>minden sorát?"}
+  E -- "nem" --> M["Kérj magyarázatot"] --> E
+  E -- "igen" --> T{"Teszt<br/>szélső esetekkel:<br/>0, negatív, üres"}
+  T -- "hibás" --> J["Javítás"] --> T
+  T -- "jó" --> B["Beadhatod"]
+  classDef q fill:#fef3c7,stroke:#d97706,color:#0f172a
+  classDef z fill:#dcfce7,stroke:#16a34a,color:#0f172a
+  class E,T q
+  class B z
+```
+
+*Ábra: Az aranyszabály: érts, tesztelj, javíts*

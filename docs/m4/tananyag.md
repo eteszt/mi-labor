@@ -12,6 +12,21 @@ slug: /m4/tananyag
 
 ## Hogyan működik a képgenerálás?
 
+```mermaid
+flowchart LR
+  Z["Véletlen zaj"] --> L1["1. lépés<br/>elmosódott foltok"]
+  L1 --> L2["2. lépés<br/>formák"]
+  L2 --> L3["...sok lépés..."]
+  L3 --> K["Kész kép"]
+  P["Prompt:<br/>tárgy, stílus, kompozíció,<br/>fény, hangulat"] -. "minden lépést irányít" .-> L2
+  classDef p fill:#fef3c7,stroke:#d97706,color:#0f172a
+  classDef k fill:#dbeafe,stroke:#2563eb,color:#0f172a
+  class P p
+  class K k
+```
+
+*Ábra: Hogyan készül egy MI-kép?*
+
 A képgeneráló modellek több százmillió kép és a hozzájuk tartozó leírás alapján tanultak. Megtanulták, hogy a szavak („macska”, „naplemente”, „akvarell”) milyen képi mintázatokkal járnak együtt.
 
 A legtöbb mai modell véletlenszerű zajból indul, és sok lépésben, a prompt alapján „kitisztítja” a képet, amíg valami felismerhető nem lesz belőle. Ezért ad ugyanaz a prompt minden alkalommal kicsit más képet.
@@ -50,6 +65,20 @@ Az EU MI-rendelete előírja, hogy a deepfake-et jelölni kell. A csalók persze
 - Lejárató, hamis képek és videók valakiről (ez zaklatás, és bűncselekmény is lehet).
 
 ## Mit tegyél, ha veled történik?
+
+```mermaid
+flowchart LR
+  A["Gyanús hang, videó vagy kép<br/>pl. a „barátod” pénzt kér"] --> B["Állj meg!<br/>ne utalj, ne küldj semmit"]
+  B --> C["Ellenőrizd egy másik,<br/>ismert csatornán<br/>(hívd fel a saját számán)"]
+  C --> D["Szólj egy felnőttnek"]
+  D --> E["Jelentsd a platformon,<br/>ments képernyőképet"]
+  classDef r fill:#fee2e2,stroke:#dc2626,color:#0f172a
+  classDef z fill:#dcfce7,stroke:#16a34a,color:#0f172a
+  class A r
+  class E z
+```
+
+*Ábra: Mit tegyél, ha deepfake-kel próbálnak becsapni?*
 
 - Állj meg: a sürgetés a csalás jele.
 - Ellenőrizd másik csatornán: hívd vissza az ismerőst a saját, ismert számán. Beszéljetek meg a családban egy „családi jelszót”.

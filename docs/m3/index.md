@@ -8,6 +8,8 @@ slug: /m3
 
 # 🕵️ M3 – Hazugságvadászat
 
+![Modul-illusztráció: M3 – Hazugságvadászat](/img/modulok/m3.svg)
+
 **Hét:** 5, 6
 
 A chatbot mindig magabiztosan válaszol, akkor is, ha nincs igaza. Kitalál évszámot, nevet, sőt nem létező könyvet és weboldalt is. Ezt hívjuk hallucinációnak.
@@ -28,3 +30,23 @@ Fentről lefelé haladj. A ⭐ jelű B feladatok a heti 2 órás csoportoknak sz
 |  | [M3.8 📓 Napló – M3](/m3/m3-8) | Anyag |  |
 
 📖 [A modul tananyaga](/m3/tananyag)
+
+## A modul egy ábrában
+
+```mermaid
+flowchart TB
+  A["Az MI állít valamit"] --> B{"1. Ki mondja?<br/>Van létező forrás?"}
+  B -- "nincs" --> X["Gyanús!<br/>ne fogadd el"]
+  B -- "van" --> C{"2. Hol van még?<br/>2 független helyen?"}
+  C -- "nem találom" --> X
+  C -- "megvan" --> D{"3. Mi hiányzik?<br/>dátum, ellenvélemény"}
+  D --> E["Elfogadhatod,<br/>a forrást is megadva"]
+  classDef q fill:#fef3c7,stroke:#d97706,color:#0f172a
+  classDef r fill:#fee2e2,stroke:#dc2626,color:#0f172a
+  classDef z fill:#dcfce7,stroke:#16a34a,color:#0f172a
+  class B,C,D q
+  class X r
+  class E z
+```
+
+*Ábra: Az ellenőrzés 3 lépése*

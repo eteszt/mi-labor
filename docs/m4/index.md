@@ -8,6 +8,8 @@ slug: /m4
 
 # 🎨 M4 – Képgenerálás és deepfake
 
+![Modul-illusztráció: M4 – Képgenerálás és deepfake](/img/modulok/m4.svg)
+
 **Hét:** 7, 8
 
 Ma egyetlen mondatból pár másodperc alatt fotónak látszó kép készül. Ez fantasztikus eszköz az alkotáshoz, és veszélyes eszköz a megtévesztéshez.
@@ -27,3 +29,20 @@ Fentről lefelé haladj. A ⭐ jelű B feladatok a heti 2 órás csoportoknak sz
 |  | [M4.7 📓 Napló – M4](/m4/m4-7) | Anyag |  |
 
 📖 [A modul tananyaga](/m4/tananyag)
+
+## A modul egy ábrában
+
+```mermaid
+flowchart LR
+  Z["Véletlen zaj"] --> L1["1. lépés<br/>elmosódott foltok"]
+  L1 --> L2["2. lépés<br/>formák"]
+  L2 --> L3["...sok lépés..."]
+  L3 --> K["Kész kép"]
+  P["Prompt:<br/>tárgy, stílus, kompozíció,<br/>fény, hangulat"] -. "minden lépést irányít" .-> L2
+  classDef p fill:#fef3c7,stroke:#d97706,color:#0f172a
+  classDef k fill:#dbeafe,stroke:#2563eb,color:#0f172a
+  class P p
+  class K k
+```
+
+*Ábra: Hogyan készül egy MI-kép?*

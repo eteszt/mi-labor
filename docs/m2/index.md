@@ -8,6 +8,8 @@ slug: /m2
 
 # ✍️ M2 – Promptműhely
 
+![Modul-illusztráció: M2 – Promptműhely](/img/modulok/m2.svg)
+
 **Hét:** 3, 4
 
 Ugyanazt kérdezte két diák a Geminitől, mégis teljesen más választ kaptak. Ebben a modulban kiderül, miért, és megtanulsz egy 5 kérdéses „prompt-receptet”, amivel sokkal jobb válaszokat kapsz.
@@ -28,3 +30,22 @@ Fentről lefelé haladj. A ⭐ jelű B feladatok a heti 2 órás csoportoknak sz
 |  | [M2.8 📓 Napló – M2](/m2/m2-8) | Anyag |  |
 
 📖 [A modul tananyaga](/m2/tananyag)
+
+## A modul egy ábrában
+
+```mermaid
+mindmap
+  root((Jó prompt))
+    Ki legyél?
+      szerep
+    Mit csinálj?
+      a feladat egy mondatban
+    Mit kell tudnod?
+      háttér, részletek
+    Milyen formában?
+      hossz, szerkezet, hangnem
+    Mire figyelj?
+      tiltások, példa
+```
+
+*Ábra: Az 5 kérdéses prompt-recept*
