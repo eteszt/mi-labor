@@ -8,7 +8,7 @@ Docusaurus 3, GitHub Pages-re a `.github/workflows/deploy.yml` teszi ki minden `
 ## Honnan jön a tartalom?
 
 A `docs/`, a `sidebars.js` és a `static/letoltes/` **generált**: ne kézzel szerkeszd őket.
-A tartalom forrása a projekt `forras/*.yaml` fájljai (ezek tanári részeket is tartalmaznak, ezért nincsenek ebben a nyilvános repóban).
+A tartalom forrása és a tanári anyag a privát `eteszt/mi-labor-tanari` repóban van (`forras/*.yaml`); a frissítés lépései annak README-jében.
 
 Frissítés:
 
