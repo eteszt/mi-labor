@@ -12,7 +12,7 @@ slug: /m4/feladatok
 Minden feladatot itt az oldalon csinálhatsz meg: a válaszaidat a mezőkbe írhatod, és a böngésző megjegyzi őket ezen a gépen.
 
 :::tip[📤 Így küldöd be a munkádat]
-Ha végeztél a modullal, a [Kilépőjegy és napló](/m4/kilepojegy#bekuldes-resz) oldal alján egy gombnyomással **PDF-et készíthetsz a modul összes válaszából**, és azt küldöd el a tanárodnak. Fontos: a válaszaid csak ezen a gépen és ebben a böngészőben vannak meg, ezért a modult ugyanitt fejezd be, vagy időnként mentsd el a PDF-et.
+Ha végeztél a modullal, a [Kilépőjegy és napló](/m4/kilepojegy#bekuldes-resz) oldal alján egy gombnyomással **PDF-et készíthetsz a modul összes válaszából**, és azt küldöd el a tanárodnak. Fontos: a válaszaid csak ebben a böngészőprofilban vannak meg. Közös iskolai gépen az óra végén mentsd el a munkádat (PDF-be, vagy a [Válaszaim](/valaszaim) oldalon fájlba), és töröld a válaszaidat, hogy a következő diák ne lássa őket.
 :::
 
 :::info[Hogyan haladj?]
@@ -27,7 +27,11 @@ Ez a modul fő feladata. Új borítót tervezel egy kötelező olvasmányhoz, é
 
 **🎯 Cél:** képgenerálás tudatos, többkörös prompttal, és a kész mű helyes jelölése.
 
-**🔗 Eszköz:** [Gemini](https://gemini.google.com/) az iskolai fiókoddal (a képgenerálás minden korosztálynak elérhető), a borítóhoz Google Diák
+**🔗 Eszköz:** [Gemini](https://gemini.google.com/) az iskolai fiókoddal, a borítóhoz Google Diák
+
+:::note[Ha a fiókodon nem működik a képgenerálás]
+A képgenerálás elérhetősége az iskolai beállításoktól és az életkortól is függhet. Ha a Gemini nem készít neked képet, dolgozz párban egy olyan osztálytársaddal, akinél működik, vagy kérd meg a tanárodat, hogy a te promptjaiddal generáljon a kivetítőn. A feladat lényege, a promptok megírása és finomítása, így is ugyanúgy a tiéd.
+:::
 
 ### Lépésről lépésre
 
@@ -95,6 +99,7 @@ Gondolod, hogy ránézésre megmondod, melyik arc valódi? Most kiderül. Figyel
 2. Minden tévedésnél nézd meg alaposan a generált képet: mi árulhatta volna el?
 3. Töltsd ki lent az „árulkodó jelek” táblázatot a saját megfigyeléseiddel.
 4. Gondold végig: ha egy kép nem árul el semmit, honnan tudhatod mégis, hogy hamis? (Tipp: ellenőrzés 3 lépése az M3-ból.)
+5. **Nyomozz a kép eredete után.** Keress egy képet, ami mostanában sokat terjedt (hír, mém, „hihetetlen” fotó). A Chrome-ban kattints rá jobb gombbal, és válaszd a „Kép keresése a Google-lal” lehetőséget (Google Lens). Hol jelent meg először? Ki tette közzé? Írja-e valaki megbízható forrás, hogy hamis vagy MI-vel készült? Ha a képet a Geminibe töltöd fel, és megkérdezed, hogy Google MI-vel készült-e, a rejtett SynthID-vízjel alapján meg tudja mondani (más cégek MI-képeit így nem ismeri fel).
 
 :::tip[👥 Ha órán vagy]
 Hasonlítsátok össze az eredményeket. Kinek sikerült a legjobban, és mire figyelt?
@@ -105,6 +110,8 @@ Hasonlítsátok össze az eredményeket. Kinek sikerült a legjobban, és mire f
 <Valasz id="m4-4:eredmeny" kerdes="Az eredményem (hány kört találtam el 10-ből?):" sorok={1} />
 
 <Tablazat id="m4-4:tabla1" cim="Árulkodó jelek – mit vettem észre?" oszlopok={["Hol nézd?", "Mit láttam a generált képen?"]} sorok={6} elotoltes={[["Háttér (elmosódott, értelmetlen tárgyak)"], ["Fülek, fülbevaló, szemüveg"], ["Haj széle, fogak"], ["Kéz, ujjak"], ["Felirat, szöveg a képen"], ["Fény és árnyék"]]} />
+
+<Tablazat id="m4-4:eredet" cim="Nyomozás egy kép eredete után" oszlopok={["Kérdés", "Amit találtam"]} elotoltes={[["Miről szól a kép, hol láttad?"], ["Hol jelent meg először, ki tette közzé?"], ["Mit mondanak róla megbízható források?"], ["A végső döntésem: valódi, hamis vagy nem eldönthető? Miért?"]]} sorok={4} />
 
 <Valasz id="m4-4:honnan" kerdes="Ha egy kép semmit nem árul el, honnan tudhatod mégis, hogy hamis?" sorok={3} />
 

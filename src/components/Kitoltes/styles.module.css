@@ -28,3 +28,5 @@
 .nevMezo { width: 100%; max-width: 420px; padding: .45rem .6rem; border: 1px solid var(--ifm-color-emphasis-400); border-radius: 8px; font: inherit; background: var(--ifm-background-color); color: inherit; }
 .fogomb { background: var(--ifm-color-primary) !important; color: #fff !important; border-color: var(--ifm-color-primary) !important; font-weight: 600; }
 .apro { font-size: .85rem; color: var(--ifm-color-emphasis-700); margin-top: .6rem; margin-bottom: 0; }
+.fajlGomb { font-size: .9rem; padding: .35rem .7rem; border-radius: 8px; border: 1px solid var(--ifm-color-emphasis-300); background: var(--ifm-background-color); cursor: pointer; }
+.fajlGomb input { display: none; }

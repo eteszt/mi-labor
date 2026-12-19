@@ -12,7 +12,7 @@ slug: /m1/feladatok
 Minden feladatot itt az oldalon csinálhatsz meg: a válaszaidat a mezőkbe írhatod, és a böngésző megjegyzi őket ezen a gépen.
 
 :::tip[📤 Így küldöd be a munkádat]
-Ha végeztél a modullal, a [Kilépőjegy és napló](/m1/kilepojegy#bekuldes-resz) oldal alján egy gombnyomással **PDF-et készíthetsz a modul összes válaszából**, és azt küldöd el a tanárodnak. Fontos: a válaszaid csak ezen a gépen és ebben a böngészőben vannak meg, ezért a modult ugyanitt fejezd be, vagy időnként mentsd el a PDF-et.
+Ha végeztél a modullal, a [Kilépőjegy és napló](/m1/kilepojegy#bekuldes-resz) oldal alján egy gombnyomással **PDF-et készíthetsz a modul összes válaszából**, és azt küldöd el a tanárodnak. Fontos: a válaszaid csak ebben a böngészőprofilban vannak meg. Közös iskolai gépen az óra végén mentsd el a munkádat (PDF-be, vagy a [Válaszaim](/valaszaim) oldalon fájlba), és töröld a válaszaidat, hogy a következő diák ne lássa őket.
 :::
 
 :::info[Hogyan haladj?]
@@ -101,8 +101,8 @@ Ez a modul fő feladata. A Teachable Machine-nel néhány perc alatt betanítasz
 1. Nyisd meg a Teachable Machine-t (link fent) → Get Started → Image Project → Standard image model. Nem kell bejelentkezni.
 2. Hozz létre 3 osztályt: Kő, Papír, Olló. (Ha van időd, egy 4.-et is: Semmi.)
 3. Mindegyikhez készíts legalább 30 képet webkamerával („Hold to record”). Nincs webkamera? Tölts fel képeket a telefonodról.
-4. Kattints a „Train Model” gombra, majd a jobb oldalon teszteld: mutass 10-szer egy-egy kézjelet, és jegyezd fel, hányszor talált.
-5. Javíts: változtass egy dolgon (több kép, más háttér, más fény, más kéz), tanítsd újra, és tesztelj megint 10-szer.
+4. Kattints a „Train Model” gombra, majd a jobb oldalon teszteld: mutass **minden kézjelet 10-szer** (10 kő, 10 papír, 10 olló), és kézjelenként jegyezd fel, hányszor talált.
+5. Javíts: változtass egy dolgon (több kép, más háttér, más fény, más kéz), tanítsd újra, és tesztelj megint kézjelenként 10-szer.
 
 :::tip[👥 Ha órán vagy]
 A végén cseréljetek gépet, és teszteld a padtársad modelljét a saját kezeddel. Mi történik?
@@ -112,7 +112,7 @@ A végén cseréljetek gépet, és teszteld a padtársad modelljét a saját kez
 
 Készíts képernyőképet a betanított modellről teszt közben, és mentsd el magadnak. A tesztek eredményét ide írd be:
 
-<Tablazat id="m1-4:tabla1" cim="Tesztek: hányszor találta el 10-ből?" oszlopok={["", "Kő", "Papír", "Olló"]} elotoltes={[["1. teszt"], ["2. teszt (javítás után)"], ["Padtárs keze"]]} sorok={3} />
+<Tablazat id="m1-4:tabla1" cim="Tesztek: kézjelenként 10 próbából hányszor találta el?" oszlopok={["", "Kő", "Papír", "Olló"]} elotoltes={[["1. teszt"], ["2. teszt (javítás után)"], ["Padtárs keze"]]} sorok={3} />
 
 <Valasz id="m1-4:v1" kerdes="Min változtattál a javításnál?" sorok={2} />
 

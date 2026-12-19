@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
+import Link from '@docusaurus/Link';
 import { useTarolt, cimkezes, szerkezet, ELOTAG } from './tarolo';
-import { gyujt, modulNev, pdfAblak, szovegge } from './export';
+import { gyujt, modulNev, pdfAblak, szovegge, mentesFajlba, visszatoltes, torles } from './export';
 import styles from './styles.module.css';
 
 /** Szöveges válaszmező. Az oldal megjegyzi, amit beírsz. */
@@ -114,6 +115,7 @@ export function Bekuldes({ modul }) {
       <div className={styles.gombsor}>
         <button type="button" onClick={nyomtat} className={styles.fogomb}>📄 PDF készítése</button>
         <button type="button" onClick={masol}>{masolva ? '✓ Kimásolva' : '📋 Másolás szövegként'}</button>
+        <button type="button" className={styles.veszely} onClick={() => { if (window.confirm(`Biztosan törlöd a(z) ${modulNev(modul)} modul válaszait ezen a gépen? Előbb mentsd el őket PDF-be!`)) { torles(modul); window.location.reload(); } }}>🗑️ A modul válaszainak törlése ezen a gépen</button>
       </div>
       <details>
         <summary onClick={frissit}>Mi kerül a PDF-be? (előnézet)</summary>
@@ -125,7 +127,7 @@ export function Bekuldes({ modul }) {
           </div>
         ))}
       </details>
-      <p className={styles.apro}>A PDF-hez a megnyíló ablakban válaszd a „Mentés PDF-ként” célt. Ha nem nyílik meg, engedélyezd a felugró ablakokat ennél az oldalnál.</p>
+      <p className={styles.apro}>A PDF-hez a megnyíló ablakban válaszd a „Mentés PDF-ként” célt. Ha nem nyílik meg, engedélyezd a felugró ablakokat ennél az oldalnál. <strong>Közös iskolai gépen</strong> a PDF elmentése után töröld innen a modul válaszait, hogy a következő diák ne lássa őket. Ha másik gépen folytatnád, a <Link to="/valaszaim">Válaszaim</Link> oldalon fájlba is mentheted a munkádat.</p>
     </div>
   );
 }
@@ -136,6 +138,7 @@ const MODULOK = ['0', 'm1', 'm2', 'm3', 'm4', 'm5', 'm6', 'm7', 'm8'];
 export function Valaszaim() {
   const [lista, setLista] = useState(null);
   const [nev, setNev] = useTarolt('_nev', '');
+  const [uzenet, setUzenet] = useState('');
   const betolt = () => setLista(MODULOK.map((m) => ({ m, elemek: gyujt(m) })));
   useEffect(betolt, []);
   if (!lista) return null;
@@ -147,9 +150,20 @@ export function Valaszaim() {
     a.download = 'mi-labor-valaszaim.txt'; a.click();
   };
   const torol = () => {
-    if (!window.confirm('Biztosan törlöd az összes válaszodat ezen a gépen?')) return;
-    Object.keys(localStorage).filter((k) => k.startsWith(ELOTAG)).forEach((k) => localStorage.removeItem(k));
+    if (!window.confirm('Biztosan törlöd az összes válaszodat ezen a gépen? Ha még nem mentetted el őket fájlba vagy PDF-be, elvesznek.')) return;
+    torles();
     betolt();
+  };
+  const betoltFajlbol = (e) => {
+    const fajl = e.target.files && e.target.files[0];
+    if (!fajl) return;
+    const olvaso = new FileReader();
+    olvaso.onload = () => {
+      try { const n = visszatoltes(String(olvaso.result)); setUzenet(`✓ ${n} válasz visszatöltve. Frissítsd az oldalt, és a mezőkben is látni fogod őket.`); betolt(); }
+      catch (err) { setUzenet('⚠️ Ezt a fájlt nem sikerült betölteni. Egy korábban innen mentett .json fájlt válassz.'); }
+    };
+    olvaso.readAsText(fajl);
+    e.target.value = '';
   };
   return (
     <div>
@@ -160,8 +174,18 @@ export function Valaszaim() {
       <div className={styles.gombsor}>
         <button type="button" onClick={() => pdfAblak('MI-labor – minden válaszom', nev, mind)}>📄 PDF az összes válaszból</button>
         <button type="button" onClick={() => navigator.clipboard.writeText(szoveg)}>📋 Másolás</button>
-        <button type="button" onClick={letolt}>💾 Letöltés szövegként</button>
-        <button type="button" onClick={torol} className={styles.veszely}>🗑️ Minden törlése</button>
+        <button type="button" onClick={letolt}>📝 Letöltés szövegként</button>
+      </div>
+      <div className={styles.bekuldes}>
+        <p className={styles.bekuldesCim}>💾 Mentés és folytatás másik gépen</p>
+        <p>A <strong>Mentés fájlba</strong> gomb egy kis <code>.json</code> fájlba menti az összes válaszodat. Tedd el a Google Drive-odra vagy pendrive-ra. Másik gépen a <strong>Visszatöltés fájlból</strong> gombbal ott folytathatod, ahol abbahagytad.</p>
+        <div className={styles.gombsor}>
+          <button type="button" className={styles.fogomb} onClick={mentesFajlba}>💾 Mentés fájlba</button>
+          <label className={styles.fajlGomb}>📂 Visszatöltés fájlból<input type="file" accept=".json,application/json" onChange={betoltFajlbol} /></label>
+          <button type="button" onClick={torol} className={styles.veszely}>🗑️ Minden válaszom törlése ezen a gépen</button>
+        </div>
+        {uzenet && <p className={styles.mentve}>{uzenet}</p>}
+        <p className={styles.apro}>Közös iskolai gépen az óra végén mentsd el a munkádat (fájlba vagy PDF-be), aztán töröld innen a válaszaidat, hogy a következő diák ne lássa őket.</p>
       </div>
       {mind.length === 0 && <p>Még nincs kitöltött válaszod ezen a gépen.</p>}
       {lista.filter((x) => x.elemek.length).map((x) => (

@@ -137,3 +137,41 @@ ${torzs}
   w.focus();
   setTimeout(() => w.print(), 400);
 }
+
+
+/** Minden válasz (és a feliratok) egy JSON-fájlba, hogy másik gépen visszatölthető legyen. */
+export function mentesFajlba() {
+  const adat = {};
+  Object.keys(window.localStorage).filter((k) => k.startsWith(ELOTAG)).forEach((k) => { adat[k] = window.localStorage.getItem(k); });
+  const tartalom = JSON.stringify({ tipus: 'mi-labor-mentes', verzio: 1, datum: new Date().toISOString(), adat }, null, 1);
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([tartalom], { type: 'application/json' }));
+  const nap = new Date().toISOString().slice(0, 10);
+  a.download = `mi-labor-mentes-${nap}.json`;
+  a.click();
+}
+
+/** Visszatöltés egy korábban mentett JSON-fájlból. Visszaadja a betöltött elemek számát. */
+export function visszatoltes(szoveg) {
+  const f = JSON.parse(szoveg);
+  if (!f || f.tipus !== 'mi-labor-mentes' || typeof f.adat !== 'object') throw new Error('Ez nem MI-labor mentésfájl.');
+  let n = 0;
+  Object.entries(f.adat).forEach(([k, v]) => {
+    if (!k.startsWith(ELOTAG) || typeof v !== 'string') return;
+    try { JSON.parse(v); } catch (e) { return; }
+    if (k === ELOTAG + '_cimkek' || k === ELOTAG + '_szerk') {
+      const regi = JSON.parse(window.localStorage.getItem(k) || '{}');
+      window.localStorage.setItem(k, JSON.stringify({ ...regi, ...JSON.parse(v) }));
+    } else {
+      window.localStorage.setItem(k, v);
+      n += 1;
+    }
+  });
+  return n;
+}
+
+/** Egy modul (vagy minden) válaszának törlése ezen a gépen. */
+export function torles(modul) {
+  const minta = modul ? new RegExp(`^${ELOTAG}${modul}[:-]`) : new RegExp(`^${ELOTAG}`);
+  Object.keys(window.localStorage).filter((k) => minta.test(k)).forEach((k) => window.localStorage.removeItem(k));
+}
