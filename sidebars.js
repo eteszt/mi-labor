@@ -11,6 +11,11 @@ module.exports = {
       "label": "🚀 Itt kezdj!"
     },
     {
+      "type": "doc",
+      "id": "bevezeto",
+      "label": "🧭 Bevezető: mesterséges vagy másfajta?"
+    },
+    {
       "type": "category",
       "label": "🧠 M1 – Hogyan tanul a gép?",
       "collapsed": true,

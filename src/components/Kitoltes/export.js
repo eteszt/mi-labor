@@ -1,7 +1,7 @@
 import { ELOTAG } from './tarolo';
 
 const CIMEK = {
-  0: 'Itt kezdj!',
+  0: 'Itt kezdj! és Bevezető',
   m1: 'M1 – Hogyan tanul a gép?',
   m2: 'M2 – Promptműhely',
   m3: 'M3 – Hazugságvadászat',
@@ -21,7 +21,7 @@ const olvas = (k, alap) => {
 /** Melyik részhez tartozik a kulcs, és milyen sorrendben jöjjön. */
 function hely(kulcs) {
   const [elso, mezo] = kulcs.split(':');
-  if (elso === '0') return { feladat: 'Itt kezdj!', rend: 0 };
+  if (elso === '0') return mezo.startsWith('bev') ? { feladat: 'Bevezető', rend: 5 } : { feladat: 'Itt kezdj!', rend: 0 };
   const f = elso.match(/^m(\d)-(\d+)$/);
   if (f) return { feladat: `M${f[1]}.${f[2]} feladat`, rend: 100 + Number(f[2]) };
   if (mezo === 'kviz') return { feladat: 'Kilépőjegy', rend: 900 };
