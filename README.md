@@ -39,3 +39,14 @@ A tanári útmutatók és a megoldókulcsok a privát `eteszt/mi-labor-tanari` r
 npm ci
 npm run build   # helyi ellenőrzés
 ```
+
+## Linktár frissítése
+
+A `/linktar` oldal és a modulok tananyagának végén lévő „🔗 Friss linkek ehhez a modulhoz” doboz egyetlen adatfájlból épül: `src/data/linktar.json`.
+
+- **Új link:** a megfelelő kategória `linkek` listájába, `hozzaadva` dátummal (90 napig 🆕 jelölést kap). Mezők: `cim`, `url`, `leiras`, `hozzaferes` (`fiok-nelkul` | `iskolai-fiok` | `fiokkal-kerdeses` | `olvasnivalo`), `nyelv` (`hu` | `en`), `modulok` (`bevezeto`, `m1` … `m10`), `ellenorizve`.
+- **Friss hír:** a `hirek` listába (`datum`, `cim`, `szoveg`, `url`, `modulok`). Mindig az eredeti, hivatalos forrásra linkelj.
+- **Minden frissítéskor** írd át a fájl tetején a `frissitve` dátumot.
+- Csak ingyenes, 18 év alatt is használható (fiók nélküli vagy iskolai Google-fiókos) eszköz kerülhet be. Ha egy eszköz fiókot kérhet, `fiokkal-kerdeses` jelölést kap, és a leírásban legyen alternatíva.
+
+**Automatikus linkellenőrzés:** a `.github/workflows/linkcheck.yml` minden hónap 1-jén (és minden olyan PR-nál, amely a linkeket érinti) végignézi a linktár és a tananyagok összes külső linkjét. Ha a havi futás nem működő linket talál, hibajegyet (issue) nyit. Kézzel: `npm run linkcheck`, vagy az Actions fülön a „Linkek ellenőrzése” → „Run workflow”.
