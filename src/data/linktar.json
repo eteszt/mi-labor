@@ -33,10 +33,10 @@
       ]
     },
     {
-      "datum": "2026-08-01",
+      "datum": "2026-08-04",
       "cim": "Gemini a Google Tanteremben minden korosztálynak",
       "szoveg": "Ha az iskola engedélyezi, a Classroomban a feladathoz kapcsolódó gyakorlókvízt, szókártyát és összefoglalót kérhetsz a Geminitől, a tanár pedig saját forrásokkal összeállított Gemini Notebookot oszthat meg.",
-      "url": "https://support.google.com/edu/classroom/answer/16534159",
+      "url": "https://workspaceupdates.googleblog.com/2026/08/gemini-in-google-classroom-is-expanding-to-users-of-all-ages-with-contextualized-Gemini-starter-prompts-for-students.html",
       "modulok": [
         "m5"
       ]
@@ -92,7 +92,7 @@
         },
         {
           "cim": "Gemini Notebook (korábban NotebookLM)",
-          "url": "https://notebooklm.google.com/",
+          "url": "https://notebook.google.com/",
           "leiras": "Csak a te forrásaidból dolgozik: tölts fel jegyzetet, cikket, PDF-et, és kérdezz belőle, kérj kvízt vagy hangos áttekintést.",
           "hozzaferes": "iskolai-fiok",
           "nyelv": "hu",
@@ -104,10 +104,10 @@
         },
         {
           "cim": "MI-tartalom ellenőrzése a Geminiben",
-          "url": "https://support.google.com/gemini/answer/16722517",
-          "leiras": "Hogyan kérdezheted meg a Geminitől egy képről, videóról vagy hangról, hogy Google MI-vel készült-e (SynthID-vízjel).",
+          "url": "https://blog.google/innovation-and-ai/products/ai-image-verification-gemini-app/",
+          "leiras": "A Google leírása arról, hogyan kérdezheted meg a Geminitől egy feltöltött képről, hogy Google MI-vel készült-e (SynthID-vízjel).",
           "hozzaferes": "olvasnivalo",
-          "nyelv": "hu",
+          "nyelv": "en",
           "modulok": [
             "m4",
             "m9"
@@ -116,11 +116,11 @@
           "hozzaadva": "2026-12-20"
         },
         {
-          "cim": "Gemini a Google Tanteremben",
-          "url": "https://support.google.com/edu/classroom/answer/16534159",
-          "leiras": "A tanár által megosztott Gemini Notebook használata a Classroomban: kérdezhetsz a tanár által kiválasztott forrásokból.",
+          "cim": "Gemini a Google Tanteremben, minden korosztálynak",
+          "url": "https://workspaceupdates.googleblog.com/2026/08/gemini-in-google-classroom-is-expanding-to-users-of-all-ages-with-contextualized-Gemini-starter-prompts-for-students.html",
+          "leiras": "Ha az iskola bekapcsolja: a feladathoz kapcsolódó gyakorlókvíz, szókártya és összefoglaló a Classroomban, valamint a tanár által megosztott Gemini Notebook.",
           "hozzaferes": "olvasnivalo",
-          "nyelv": "hu",
+          "nyelv": "en",
           "modulok": [
             "m5"
           ],
@@ -209,10 +209,10 @@
           "hozzaadva": "2026-12-20"
         },
         {
-          "cim": "Gandalf (Lakera)",
-          "url": "https://gandalf.lakera.ai/",
-          "leiras": "Prompt injection játék: szedd ki a jelszót egy MI-ből, amely egyre jobban védekezik. A beírt szövegeket a cég kutatásra használhatja, ezért csak kitalált dolgokat írj be.",
-          "hozzaferes": "fiok-nelkul",
+          "cim": "Lakera játékok (Gandalf, Agent Breaker)",
+          "url": "https://play.lakera.ai/",
+          "leiras": "Prompt injection játékok: szedd ki a titkot egy MI-ből, vagy térítsd el egy MI-ügynököt. Ha regisztrációt kér, ne regisztrálj: a tanár kivetítve is játszhatja az osztállyal. Csak kitalált dolgokat írj be, a cég kutatásra használhatja a szövegeket.",
+          "hozzaferes": "fiokkal-kerdeses",
           "nyelv": "en",
           "modulok": [
             "m8"
@@ -298,7 +298,7 @@
         },
         {
           "cim": "Content Credentials Verify",
-          "url": "https://contentcredentials.org/verify",
+          "url": "https://verify.contentauthenticity.org/",
           "leiras": "Húzz rá egy képet, és ha van rajta „tartalomhitelesítő” (C2PA) adat, kiderül, milyen eszközzel készült és ki szerkesztette.",
           "hozzaferes": "fiok-nelkul",
           "nyelv": "en",
@@ -309,9 +309,9 @@
           "hozzaadva": "2026-12-20"
         },
         {
-          "cim": "Google Lens",
-          "url": "https://lens.google/",
-          "leiras": "Fordított képkeresés: hol jelent meg már a kép, és mikor? Gyakran így derül ki, hogy egy „friss” kép régi vagy kitalált.",
+          "cim": "Google Képek (Lens-keresés)",
+          "url": "https://images.google.com/",
+          "leiras": "Fordított képkeresés: kattints a kamera ikonra, töltsd fel a képet, és kiderül, hol jelent meg már, és mikor. Gyakran így derül ki, hogy egy „friss” kép régi vagy kitalált.",
           "hozzaferes": "fiok-nelkul",
           "nyelv": "hu",
           "modulok": [
@@ -348,7 +348,7 @@
         },
         {
           "cim": "Lakmusz",
-          "url": "https://www.lakmusz.hu/",
+          "url": "https://lakmusz.hu/",
           "leiras": "Magyar tényellenőrző oldal, sok cikkel MI-vel készült hamis képekről és videókról.",
           "hozzaferes": "olvasnivalo",
           "nyelv": "hu",
@@ -545,7 +545,7 @@
         },
         {
           "cim": "NMHH Internet Hotline",
-          "url": "https://internethotline.hu/",
+          "url": "https://nmhh.hu/internethotline/",
           "leiras": "Itt jelentheted be (akár névtelenül), ha rólad vagy másról hamis, megalázó vagy intim kép, videó terjed, beleértve a deepfake-et is.",
           "hozzaferes": "olvasnivalo",
           "nyelv": "hu",
