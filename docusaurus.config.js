@@ -45,6 +45,7 @@ const config = {
       items: [
         { to: '/itt-kezdj', label: 'Itt kezdj!', position: 'left' },
         { to: '/ertekeles', label: 'Értékelés', position: 'left' },
+        { to: '/linktar', label: 'Linktár', position: 'left' },
       ],
     },
     footer: {

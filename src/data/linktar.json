@@ -1,0 +1,691 @@
+{
+  "_leiras": "Az MI-labor linktára. Frissítéskor: írd át a 'frissitve' dátumot, az új linknél add meg a 'hozzaadva' dátumot (90 napig 🆕 jelölést kap), a megnézett linknél írd át az 'ellenorizve' dátumot. Hozzáférés: fiok-nelkul | iskolai-fiok | fiokkal-kerdeses | olvasnivalo. Nyelv: hu | en. Modulok: bevezeto, m1 … m10.",
+  "frissitve": "2026-12-20",
+  "hirek": [
+    {
+      "datum": "2026-12-02",
+      "cim": "Új tilalmak az EU MI-rendeletében",
+      "szoveg": "Az Európai Unióban tilos olyan MI-rendszert kínálni, amely azonosítható emberről a beleegyezése nélkül készít valósághű meztelen vagy szexuális képet, videót vagy hangot (az úgynevezett „vetkőztető” alkalmazások). Ha ilyennel találkozol, jelentsd be.",
+      "url": "https://digital-strategy.ec.europa.eu/hu/policies/regulatory-framework-ai",
+      "modulok": [
+        "m4",
+        "m6"
+      ]
+    },
+    {
+      "datum": "2026-10-08",
+      "cim": "Bárki ellenőrizheti a Google MI-vízjelét",
+      "szoveg": "A SynthID Detector mindenki számára megnyílt: képről, videóról és hangról megmutatja, hogy Google-eszközzel (és már néhány más cég eszközével) készült-e. A Gemini-ben is megkérdezheted egy feltöltött képről.",
+      "url": "https://synthid.com/",
+      "modulok": [
+        "m4",
+        "m9"
+      ]
+    },
+    {
+      "datum": "2026-08-02",
+      "cim": "Kötelező jelölni a deepfake-et",
+      "szoveg": "Az EU MI-rendeletének átláthatósági szabályai élesek: a chatbotnak meg kell mondania, hogy gép, a generált tartalmat géppel olvasható módon jelölni kell, a deepfake-et pedig fel kell tüntetni.",
+      "url": "https://digital-strategy.ec.europa.eu/hu/policies/regulatory-framework-ai",
+      "modulok": [
+        "m4",
+        "m6"
+      ]
+    },
+    {
+      "datum": "2026-08-04",
+      "cim": "Gemini a Google Tanteremben minden korosztálynak",
+      "szoveg": "Ha az iskola engedélyezi, a Classroomban a feladathoz kapcsolódó gyakorlókvízt, szókártyát és összefoglalót kérhetsz a Geminitől, a tanár pedig saját forrásokkal összeállított Gemini Notebookot oszthat meg.",
+      "url": "https://workspaceupdates.googleblog.com/2026/08/gemini-in-google-classroom-is-expanding-to-users-of-all-ages-with-contextualized-Gemini-starter-prompts-for-students.html",
+      "modulok": [
+        "m5"
+      ]
+    },
+    {
+      "datum": "2026-07-16",
+      "cim": "A NotebookLM új neve: Gemini Notebook",
+      "szoveg": "Ugyanaz a forrásalapú jegyzetfüzet, új néven. A régi linkek és megosztott jegyzetfüzetek továbbra is működnek.",
+      "url": "https://workspaceupdates.googleblog.com/2026/07/notebooklm-now-gemini-notebook.html",
+      "modulok": [
+        "m5"
+      ]
+    },
+    {
+      "datum": "2026-06-18",
+      "cim": "Megjelent az európai MI-műveltségi keretrendszer",
+      "szoveg": "Az Európai Bizottság és az OECD közös keretrendszere négy területen, 19 kompetenciában írja le, mit érdemes tudnia egy diáknak az MI-ről: használat, alkotás, irányítás és alakítás.",
+      "url": "https://education.ec.europa.eu/es/whats-new/news/new-ai-literacy-framework-helps-schools-prepare-learners-for-the-age-of-artificial-intelligence",
+      "modulok": [
+        "bevezeto"
+      ]
+    },
+    {
+      "datum": "2026-04-16",
+      "cim": "Az MI áramigénye: 17%-kal nőtt egy év alatt",
+      "szoveg": "A Nemzetközi Energiaügynökség szerint az adatközpontok áramfogyasztása 2025-ben 17%-kal nőtt, és 2030-ra megduplázódhat.",
+      "url": "https://iea.org/news/data-centre-electricity-use-surged-in-2025-even-with-tightening-bottlenecks-driving-a-scramble-for-solutions",
+      "modulok": [
+        "m9"
+      ]
+    }
+  ],
+  "kategoriak": [
+    {
+      "id": "iskolai",
+      "cim": "🏫 Az iskolai fiókoddal",
+      "leiras": "Ezeket a kurzusban is használjuk. Az iskolai Google-fiókkal minden korosztálynak elérhetők, és a beszélgetéseidből nem tanul a modell.",
+      "linkek": [
+        {
+          "cim": "Gemini",
+          "url": "https://gemini.google.com/",
+          "leiras": "Chatbot írásra, magyarázatra, képértelmezésre. Tanuláshoz kapcsold be a „Guided Learning” (lépésenkénti tanulás) módot: kérdésekkel vezet rá a megoldásra, nem csak megmondja.",
+          "hozzaferes": "iskolai-fiok",
+          "nyelv": "hu",
+          "modulok": [
+            "m2",
+            "m3",
+            "m5",
+            "m8",
+            "m9"
+          ],
+          "ellenorizve": "2026-12-20"
+        },
+        {
+          "cim": "Gemini Notebook (korábban NotebookLM)",
+          "url": "https://notebook.google.com/",
+          "leiras": "Csak a te forrásaidból dolgozik: tölts fel jegyzetet, cikket, PDF-et, és kérdezz belőle, kérj kvízt vagy hangos áttekintést.",
+          "hozzaferes": "iskolai-fiok",
+          "nyelv": "hu",
+          "modulok": [
+            "m5",
+            "m10"
+          ],
+          "ellenorizve": "2026-12-20"
+        },
+        {
+          "cim": "MI-tartalom ellenőrzése a Geminiben",
+          "url": "https://blog.google/innovation-and-ai/products/ai-image-verification-gemini-app/",
+          "leiras": "A Google leírása arról, hogyan kérdezheted meg a Geminitől egy feltöltött képről, hogy Google MI-vel készült-e (SynthID-vízjel).",
+          "hozzaferes": "olvasnivalo",
+          "nyelv": "en",
+          "modulok": [
+            "m4",
+            "m9"
+          ],
+          "ellenorizve": "2026-12-20",
+          "hozzaadva": "2026-12-20"
+        },
+        {
+          "cim": "Gemini a Google Tanteremben, minden korosztálynak",
+          "url": "https://workspaceupdates.googleblog.com/2026/08/gemini-in-google-classroom-is-expanding-to-users-of-all-ages-with-contextualized-Gemini-starter-prompts-for-students.html",
+          "leiras": "Ha az iskola bekapcsolja: a feladathoz kapcsolódó gyakorlókvíz, szókártya és összefoglaló a Classroomban, valamint a tanár által megosztott Gemini Notebook.",
+          "hozzaferes": "olvasnivalo",
+          "nyelv": "en",
+          "modulok": [
+            "m5"
+          ],
+          "ellenorizve": "2026-12-20",
+          "hozzaadva": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "kiprobalom",
+      "cim": "🎮 Próbáld ki! Játékok és demók fiók nélkül",
+      "leiras": "Bejelentkezés nélkül, a böngészőben működnek. Személyes adatot itt se írj be sehova.",
+      "linkek": [
+        {
+          "cim": "Quick, Draw!",
+          "url": "https://quickdraw.withgoogle.com/",
+          "leiras": "Rajzolj, és egy neurális háló 20 másodperc alatt kitalálja, mit. Utána megnézheted, milyen rajzokból tanult.",
+          "hozzaferes": "fiok-nelkul",
+          "nyelv": "hu",
+          "modulok": [
+            "m1"
+          ],
+          "ellenorizve": "2026-12-20"
+        },
+        {
+          "cim": "Teachable Machine",
+          "url": "https://teachablemachine.withgoogle.com/",
+          "leiras": "Taníts be pár perc alatt saját kép-, hang- vagy testtartás-felismerőt a webkamerával. A képek a gépeden maradnak.",
+          "hozzaferes": "fiok-nelkul",
+          "nyelv": "en",
+          "modulok": [
+            "m1",
+            "m6"
+          ],
+          "ellenorizve": "2026-12-20"
+        },
+        {
+          "cim": "AI Quests (Google Research)",
+          "url": "https://research.google/ai-quests/",
+          "leiras": "Történetalapú játék, amelyben valódi kutatási problémákat oldasz meg gépi tanulással, kódolás nélkül.",
+          "hozzaferes": "fiok-nelkul",
+          "nyelv": "en",
+          "modulok": [
+            "m1"
+          ],
+          "ellenorizve": "2026-12-20",
+          "hozzaadva": "2026-12-20"
+        },
+        {
+          "cim": "TensorFlow Playground",
+          "url": "https://playground.tensorflow.org/",
+          "leiras": "Egy kis neurális háló a böngésződben: rétegeket adsz hozzá, és élőben nézed, hogyan tanulja meg szétválogatni a pontokat.",
+          "hozzaferes": "fiok-nelkul",
+          "nyelv": "en",
+          "modulok": [
+            "m1"
+          ],
+          "ellenorizve": "2026-12-20",
+          "hozzaadva": "2026-12-20"
+        },
+        {
+          "cim": "Transformer Explainer",
+          "url": "https://poloclub.github.io/transformer-explainer/",
+          "leiras": "Írj be egy mondatkezdetet, és lépésről lépésre megnézheted, hogyan választja ki egy nyelvi modell (GPT-2) a következő szót.",
+          "hozzaferes": "fiok-nelkul",
+          "nyelv": "en",
+          "modulok": [
+            "m1",
+            "m2",
+            "m3"
+          ],
+          "ellenorizve": "2026-12-20",
+          "hozzaadva": "2026-12-20"
+        },
+        {
+          "cim": "Tokenizer (OpenAI)",
+          "url": "https://platform.openai.com/tokenizer",
+          "leiras": "Megmutatja, milyen darabokra (tokenekre) vágja a nyelvi modell a szöveget. Próbáld ki magyar és angol mondattal is: melyik lesz több token?",
+          "hozzaferes": "fiok-nelkul",
+          "nyelv": "en",
+          "modulok": [
+            "m1",
+            "m2"
+          ],
+          "ellenorizve": "2026-12-20",
+          "hozzaadva": "2026-12-20"
+        },
+        {
+          "cim": "Lakera játékok (Gandalf, Agent Breaker)",
+          "url": "https://play.lakera.ai/",
+          "leiras": "Prompt injection játékok: szedd ki a titkot egy MI-ből, vagy térítsd el egy MI-ügynököt. Ha regisztrációt kér, ne regisztrálj: a tanár kivetítve is játszhatja az osztállyal. Csak kitalált dolgokat írj be, a cég kutatásra használhatja a szövegeket.",
+          "hozzaferes": "fiokkal-kerdeses",
+          "nyelv": "en",
+          "modulok": [
+            "m8"
+          ],
+          "ellenorizve": "2026-12-20",
+          "hozzaadva": "2026-12-20"
+        },
+        {
+          "cim": "Which Face Is Real?",
+          "url": "https://www.whichfaceisreal.com/",
+          "leiras": "Két arc közül az egyik generált. Te melyiket ismered fel?",
+          "hozzaferes": "fiok-nelkul",
+          "nyelv": "en",
+          "modulok": [
+            "m4"
+          ],
+          "ellenorizve": "2026-12-20"
+        },
+        {
+          "cim": "Survival of the Best Fit",
+          "url": "https://www.survivalofthebestfit.com/",
+          "leiras": "Rövid játék: te veszel fel embereket egy cégbe, aztán egy algoritmusra bízod. Megtapasztalod, hogyan lesz a régi döntésekből torzított gép.",
+          "hozzaferes": "fiok-nelkul",
+          "nyelv": "en",
+          "modulok": [
+            "m6"
+          ],
+          "ellenorizve": "2026-12-20",
+          "hozzaadva": "2026-12-20"
+        },
+        {
+          "cim": "Moral Machine (MIT)",
+          "url": "https://www.moralmachine.net/",
+          "leiras": "Önvezető autós dilemmák: kit védjen meg a gép? A végén összevetheted a döntéseidet másokéval.",
+          "hozzaferes": "fiok-nelkul",
+          "nyelv": "hu",
+          "modulok": [
+            "m6"
+          ],
+          "ellenorizve": "2026-12-20"
+        },
+        {
+          "cim": "Machine Learning for Kids",
+          "url": "https://machinelearningforkids.co.uk/",
+          "leiras": "Saját gépi tanulási modell Scratch-projektbe. A „Try it now” gombbal fiók nélkül is kipróbálhatod.",
+          "hozzaferes": "fiok-nelkul",
+          "nyelv": "en",
+          "modulok": [
+            "m7"
+          ],
+          "ellenorizve": "2026-12-20"
+        },
+        {
+          "cim": "Programiz online Python",
+          "url": "https://www.programiz.com/python-programming/online-compiler/",
+          "leiras": "Futtasd az MI által írt Python-kódot a böngészőben, telepítés nélkül, és teszteld, tényleg azt csinálja-e.",
+          "hozzaferes": "fiok-nelkul",
+          "nyelv": "en",
+          "modulok": [
+            "m7"
+          ],
+          "ellenorizve": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "ellenorzes",
+      "cim": "🔍 Igaz vagy hamis? Ellenőrző eszközök",
+      "leiras": "Képek, videók és állítások visszakeresése és ellenőrzése. Egyik eszköz sem tévedhetetlen: mindig több forrást nézz meg.",
+      "linkek": [
+        {
+          "cim": "SynthID Detector",
+          "url": "https://synthid.com/",
+          "leiras": "Megmutatja, van-e egy képen, videón vagy hangon Google-féle (és néhány partnercég által használt) MI-vízjel. Ha nincs vízjel, attól még lehet generált! Ha bejelentkezést kér, az iskolai fiókoddal próbáld, vagy kérdezd meg a Geminit.",
+          "hozzaferes": "fiokkal-kerdeses",
+          "nyelv": "en",
+          "modulok": [
+            "m4",
+            "m9"
+          ],
+          "ellenorizve": "2026-12-20",
+          "hozzaadva": "2026-12-20"
+        },
+        {
+          "cim": "Content Credentials Verify",
+          "url": "https://verify.contentauthenticity.org/",
+          "leiras": "Húzz rá egy képet, és ha van rajta „tartalomhitelesítő” (C2PA) adat, kiderül, milyen eszközzel készült és ki szerkesztette.",
+          "hozzaferes": "fiok-nelkul",
+          "nyelv": "en",
+          "modulok": [
+            "m4"
+          ],
+          "ellenorizve": "2026-12-20",
+          "hozzaadva": "2026-12-20"
+        },
+        {
+          "cim": "Google Képek (Lens-keresés)",
+          "url": "https://images.google.com/",
+          "leiras": "Fordított képkeresés: kattints a kamera ikonra, töltsd fel a képet, és kiderül, hol jelent meg már, és mikor. Gyakran így derül ki, hogy egy „friss” kép régi vagy kitalált.",
+          "hozzaferes": "fiok-nelkul",
+          "nyelv": "hu",
+          "modulok": [
+            "m3",
+            "m4"
+          ],
+          "ellenorizve": "2026-12-20",
+          "hozzaadva": "2026-12-20"
+        },
+        {
+          "cim": "TinEye",
+          "url": "https://tineye.com/",
+          "leiras": "Fordított képkereső, amely a kép legkorábbi előfordulását is megmutatja.",
+          "hozzaferes": "fiok-nelkul",
+          "nyelv": "en",
+          "modulok": [
+            "m3",
+            "m4"
+          ],
+          "ellenorizve": "2026-12-20",
+          "hozzaadva": "2026-12-20"
+        },
+        {
+          "cim": "Google Fact Check Explorer",
+          "url": "https://toolbox.google.com/factcheck/explorer",
+          "leiras": "Keress rá egy állításra vagy képre: ha tényellenőrzők már megvizsgálták, itt megtalálod.",
+          "hozzaferes": "fiok-nelkul",
+          "nyelv": "hu",
+          "modulok": [
+            "m3"
+          ],
+          "ellenorizve": "2026-12-20",
+          "hozzaadva": "2026-12-20"
+        },
+        {
+          "cim": "Lakmusz",
+          "url": "https://lakmusz.hu/",
+          "leiras": "Magyar tényellenőrző oldal, sok cikkel MI-vel készült hamis képekről és videókról.",
+          "hozzaferes": "olvasnivalo",
+          "nyelv": "hu",
+          "modulok": [
+            "m3",
+            "m4"
+          ],
+          "ellenorizve": "2026-12-20",
+          "hozzaadva": "2026-12-20"
+        },
+        {
+          "cim": "AI Incident Database",
+          "url": "https://incidentdatabase.ai/",
+          "leiras": "Valódi esetek gyűjteménye, amikor egy MI-rendszer hibázott vagy kárt okozott. Jó kiindulópont vitához és záróprojekthez.",
+          "hozzaferes": "olvasnivalo",
+          "nyelv": "en",
+          "modulok": [
+            "m3",
+            "m6",
+            "m10"
+          ],
+          "ellenorizve": "2026-12-20",
+          "hozzaadva": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "megertes",
+      "cim": "🎬 Nézd meg, olvasd el! Hogyan működik?",
+      "leiras": "Rövid, jól érthető magyarázatok. Az angol videókhoz a YouTube-on bekapcsolhatod a magyar feliratot.",
+      "linkek": [
+        {
+          "cim": "Nagy nyelvi modellek röviden (3Blue1Brown)",
+          "url": "https://www.3blue1brown.com/lessons/mini-llm",
+          "leiras": "Nyolc perc alatt, gyönyörű animációkkal arról, hogyan jósolja meg egy chatbot a következő szót.",
+          "hozzaferes": "olvasnivalo",
+          "nyelv": "en",
+          "modulok": [
+            "m1",
+            "m2"
+          ],
+          "ellenorizve": "2026-12-20",
+          "hozzaadva": "2026-12-20"
+        },
+        {
+          "cim": "Neurális hálók sorozat (3Blue1Brown)",
+          "url": "https://www.3blue1brown.com/topics/neural-networks",
+          "leiras": "Akit mélyebben érdekel: a neurális hálóktól a transzformerekig, matematikával, de érthetően.",
+          "hozzaferes": "olvasnivalo",
+          "nyelv": "en",
+          "modulok": [
+            "m1"
+          ],
+          "ellenorizve": "2026-12-20",
+          "hozzaadva": "2026-12-20"
+        },
+        {
+          "cim": "Google AI-műveltség",
+          "url": "https://ai.google/literacy",
+          "leiras": "A Google összegyűjtött MI-műveltségi anyagai, videói és játékai egy helyen.",
+          "hozzaferes": "olvasnivalo",
+          "nyelv": "en",
+          "modulok": [
+            "bevezeto"
+          ],
+          "ellenorizve": "2026-12-20",
+          "hozzaadva": "2026-12-20"
+        },
+        {
+          "cim": "OWASP Top 10 nagy nyelvi modellekhez",
+          "url": "https://genai.owasp.org/llm-top-10/",
+          "leiras": "Haladóknak: a biztonsági szakemberek listája az MI-alkalmazások leggyakoribb sebezhetőségeiről, a prompt injectionnel az élen.",
+          "hozzaferes": "olvasnivalo",
+          "nyelv": "en",
+          "modulok": [
+            "m8"
+          ],
+          "ellenorizve": "2026-12-20",
+          "hozzaadva": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "adatok",
+      "cim": "📊 Számok és trendek: hol tart most az MI?",
+      "leiras": "Friss, megbízható adatok, ha érvelni, vitázni vagy prezentálni szeretnél.",
+      "linkek": [
+        {
+          "cim": "Stanford AI Index 2026",
+          "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report",
+          "leiras": "A legismertebb éves jelentés az MI fejlődéséről: teljesítmény, költségek, befektetések, szabályozás, közvélemény.",
+          "hozzaferes": "olvasnivalo",
+          "nyelv": "en",
+          "modulok": [
+            "m6",
+            "m9",
+            "m10"
+          ],
+          "ellenorizve": "2026-12-20",
+          "hozzaadva": "2026-12-20"
+        },
+        {
+          "cim": "AI Index 2026: 12 legfontosabb megállapítás",
+          "url": "https://hai.stanford.edu/news/inside-the-ai-index-12-takeaways-from-the-2026-report",
+          "leiras": "A jelentés rövid, grafikonos összefoglalója. Ezzel érdemes kezdeni.",
+          "hozzaferes": "olvasnivalo",
+          "nyelv": "en",
+          "modulok": [
+            "m6",
+            "m9",
+            "m10"
+          ],
+          "ellenorizve": "2026-12-20",
+          "hozzaadva": "2026-12-20"
+        },
+        {
+          "cim": "Our World in Data: mesterséges intelligencia",
+          "url": "https://ourworldindata.org/artificial-intelligence",
+          "leiras": "Interaktív, letölthető grafikonok az MI fejlődéséről. Bármelyiket beillesztheted a bemutatódba a forrás megjelölésével.",
+          "hozzaferes": "olvasnivalo",
+          "nyelv": "en",
+          "modulok": [
+            "m9",
+            "m10"
+          ],
+          "ellenorizve": "2026-12-20",
+          "hozzaadva": "2026-12-20"
+        },
+        {
+          "cim": "IEA: Energia és MI, kulcskérdések",
+          "url": "https://www.iea.org/reports/key-questions-on-energy-and-ai",
+          "leiras": "A Nemzetközi Energiaügynökség 2026-os jelentése az adatközpontok és az MI áram- és vízigényéről.",
+          "hozzaferes": "olvasnivalo",
+          "nyelv": "en",
+          "modulok": [
+            "m9"
+          ],
+          "ellenorizve": "2026-12-20",
+          "hozzaadva": "2026-12-20"
+        },
+        {
+          "cim": "AI Energy Score (Hugging Face)",
+          "url": "https://huggingface.co/spaces/AIEnergyScore/Leaderboard",
+          "leiras": "Összehasonlítja, hogy a különböző nyílt MI-modellek mennyi energiát használnak ugyanarra a feladatra.",
+          "hozzaferes": "fiok-nelkul",
+          "nyelv": "en",
+          "modulok": [
+            "m9"
+          ],
+          "ellenorizve": "2026-12-20",
+          "hozzaadva": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "szabalyok",
+      "cim": "⚖️ Szabályok, jogok és segítség",
+      "leiras": "Mit szabad, mit nem, és hová fordulhatsz, ha baj van.",
+      "linkek": [
+        {
+          "cim": "Az EU MI-rendelete (Európai Bizottság)",
+          "url": "https://digital-strategy.ec.europa.eu/hu/policies/regulatory-framework-ai",
+          "leiras": "Hivatalos, magyar nyelvű áttekintés: kockázati szintek, tilalmak, átláthatósági szabályok és határidők.",
+          "hozzaferes": "olvasnivalo",
+          "nyelv": "hu",
+          "modulok": [
+            "m6"
+          ],
+          "ellenorizve": "2026-12-20"
+        },
+        {
+          "cim": "Az MI-rendelet teljes szövege (EUR-Lex)",
+          "url": "https://eur-lex.europa.eu/legal-content/HU/TXT/?uri=CELEX:32024R1689",
+          "leiras": "Az (EU) 2024/1689 rendelet magyarul. Az 5. cikk sorolja fel a tiltott gyakorlatokat, az 50. cikk a jelölési kötelezettséget.",
+          "hozzaferes": "olvasnivalo",
+          "nyelv": "hu",
+          "modulok": [
+            "m6"
+          ],
+          "ellenorizve": "2026-12-20",
+          "hozzaadva": "2026-12-20"
+        },
+        {
+          "cim": "AI Act Explorer",
+          "url": "https://artificialintelligenceact.eu/",
+          "leiras": "Nem hivatalos, de jól kereshető angol nyelvű oldal a rendelethez, összefoglalókkal és ellenőrző eszközzel.",
+          "hozzaferes": "olvasnivalo",
+          "nyelv": "en",
+          "modulok": [
+            "m6"
+          ],
+          "ellenorizve": "2026-12-20",
+          "hozzaadva": "2026-12-20"
+        },
+        {
+          "cim": "NMHH Internet Hotline",
+          "url": "https://nmhh.hu/internethotline/",
+          "leiras": "Itt jelentheted be (akár névtelenül), ha rólad vagy másról hamis, megalázó vagy intim kép, videó terjed, beleértve a deepfake-et is.",
+          "hozzaferes": "olvasnivalo",
+          "nyelv": "hu",
+          "modulok": [
+            "m4",
+            "m6"
+          ],
+          "ellenorizve": "2026-12-20",
+          "hozzaadva": "2026-12-20"
+        },
+        {
+          "cim": "Kék Vonal (116 111)",
+          "url": "https://kek-vonal.hu/",
+          "leiras": "Ingyenes, névtelen segítség gyerekeknek és fiataloknak telefonon és chaten, ha online zaklatás vagy bármi más nyomaszt.",
+          "hozzaferes": "olvasnivalo",
+          "nyelv": "hu",
+          "modulok": [
+            "m4",
+            "m6"
+          ],
+          "ellenorizve": "2026-12-20",
+          "hozzaadva": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "tanaroknak",
+      "cim": "🧑‍🏫 Tanároknak és kollégáknak",
+      "leiras": "Keretrendszerek, óratervek és háttéranyagok, ha MI-t tanítasz, vagy a saját órádon használnád.",
+      "linkek": [
+        {
+          "cim": "EU–OECD MI-műveltségi keretrendszer (2026)",
+          "url": "https://education.ec.europa.eu/es/whats-new/news/new-ai-literacy-framework-helps-schools-prepare-learners-for-the-age-of-artificial-intelligence",
+          "leiras": "Négy dimenzió, 19 kompetencia: közös európai hivatkozási alap az MI-műveltség tanításához.",
+          "hozzaferes": "olvasnivalo",
+          "nyelv": "en",
+          "modulok": [
+            "bevezeto"
+          ],
+          "ellenorizve": "2026-12-20",
+          "hozzaadva": "2026-12-20"
+        },
+        {
+          "cim": "UNESCO MI-kompetenciakeret diákoknak",
+          "url": "https://unesdoc.unesco.org/ark:/48223/pf0000391105",
+          "leiras": "A UNESCO 12 kompetenciából álló kerete: emberközpontú szemlélet, etika, MI-technikák, MI-rendszerek tervezése.",
+          "hozzaferes": "olvasnivalo",
+          "nyelv": "en",
+          "modulok": [
+            "bevezeto"
+          ],
+          "ellenorizve": "2026-12-20",
+          "hozzaadva": "2026-12-20"
+        },
+        {
+          "cim": "Experience AI (Raspberry Pi Foundation és Google DeepMind)",
+          "url": "https://experience-ai.org/",
+          "leiras": "Ingyenes, kidolgozott óratervek, diasorok és feladatlapok az MI-ről 11–14 éveseknek, több nyelven. Jól adaptálható.",
+          "hozzaferes": "olvasnivalo",
+          "nyelv": "en",
+          "modulok": [
+            "m1",
+            "m6"
+          ],
+          "ellenorizve": "2026-12-20",
+          "hozzaadva": "2026-12-20"
+        },
+        {
+          "cim": "Gemini oktatóknak (Google)",
+          "url": "https://grow.google/ai-for-educators/",
+          "leiras": "Ingyenes, kb. kétórás önálló tanfolyam arról, hogyan használhatja a tanár a Geminit tervezésre, differenciálásra.",
+          "hozzaferes": "olvasnivalo",
+          "nyelv": "en",
+          "modulok": [
+            "m5"
+          ],
+          "ellenorizve": "2026-12-20",
+          "hozzaadva": "2026-12-20"
+        },
+        {
+          "cim": "Gemini hozzáférés kezelése a Classroomban (rendszergazdáknak)",
+          "url": "https://knowledge.workspace.google.com/admin/getting-started/editions/manage-access-to-gemini-in-classroom",
+          "leiras": "Hogyan kapcsolható be vagy ki a Gemini a Google Tanteremben korosztályonként és szervezeti egységenként.",
+          "hozzaferes": "olvasnivalo",
+          "nyelv": "en",
+          "modulok": [
+            "m5"
+          ],
+          "ellenorizve": "2026-12-20",
+          "hozzaadva": "2026-12-20"
+        },
+        {
+          "cim": "Generatív MI a Google Workspace-ben: adatvédelmi központ",
+          "url": "https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub",
+          "leiras": "Mi történik a diákok adataival a Geminiben és a Gemini Notebookban. Szülői kérdésekhez hasznos.",
+          "hozzaferes": "olvasnivalo",
+          "nyelv": "en",
+          "modulok": [
+            "m6"
+          ],
+          "ellenorizve": "2026-12-20",
+          "hozzaadva": "2026-12-20"
+        },
+        {
+          "cim": "NKI: Az MI kiskorúakra gyakorolt hatásai",
+          "url": "https://nki.gov.hu/wp-content/uploads/2025/11/MI-kiskoruakra-gyakorolt-hatasai.pdf",
+          "leiras": "A Nemzeti Kibervédelmi Intézet magyar nyelvű elemzése az MI kockázatairól gyerekeknél és fiataloknál.",
+          "hozzaferes": "olvasnivalo",
+          "nyelv": "hu",
+          "modulok": [
+            "m6"
+          ],
+          "ellenorizve": "2026-12-20",
+          "hozzaadva": "2026-12-20"
+        },
+        {
+          "cim": "NKI: Szórakozástól a jogsértésig (deepfake-elemzés, 2026)",
+          "url": "https://nki.gov.hu/wp-content/uploads/2026/05/Szorakozastol-a-jogsertesig.pdf",
+          "leiras": "Magyar elemzés a deepfake legális és illegális felhasználásáról, valós esetekkel és a védekezés módjaival. Érzékeny eseteket is tárgyal, diákoknak csak tanári kísérettel.",
+          "hozzaferes": "olvasnivalo",
+          "nyelv": "hu",
+          "modulok": [
+            "m4"
+          ],
+          "ellenorizve": "2026-12-20",
+          "hozzaadva": "2026-12-20"
+        },
+        {
+          "cim": "AI4K12: az MI öt nagy gondolata",
+          "url": "https://ai4k12.org/",
+          "leiras": "Az MI-oktatás egyik legtöbbet idézett kerete (észlelés, reprezentáció, tanulás, természetes interakció, társadalmi hatás), évfolyamonkénti elvárásokkal.",
+          "hozzaferes": "olvasnivalo",
+          "nyelv": "en",
+          "modulok": [
+            "bevezeto"
+          ],
+          "ellenorizve": "2026-12-20",
+          "hozzaadva": "2026-12-20"
+        }
+      ]
+    }
+  ]
+}

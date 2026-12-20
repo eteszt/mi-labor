@@ -1,0 +1,33 @@
+name: Linkek ellenőrzése
+on:
+  schedule:
+    - cron: '0 6 1 * *'   # minden hónap 1-jén reggel
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'src/data/linktar.json'
+      - 'docs/**'
+      - 'scripts/linkcheck.mjs'
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  linkek:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - id: ellenorzes
+        run: npm run linkcheck
+      - name: Hibajegy nyitása, ha a havi ellenőrzés hibát talált
+        if: failure() && github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --repo "${{ github.repository }}" \
+            --title "Linktár: nem működő linkek ($(date +%Y-%m))" \
+            --body "A havi linkellenőrzés nem működő linkeket talált. Részletek: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

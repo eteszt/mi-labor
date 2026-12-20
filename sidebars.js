@@ -197,6 +197,11 @@ module.exports = {
     },
     {
       "type": "doc",
+      "id": "linktar",
+      "label": "🔗 Linktár"
+    },
+    {
+      "type": "doc",
       "id": "valaszaim",
       "label": "📓 Válaszaim (MI-napló)"
     },
