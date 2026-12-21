@@ -14,6 +14,11 @@ const config = {
   trailingSlash: false,
 
   onBrokenLinks: 'throw',
+  scripts: [{
+    src: 'https://static.cloudflareinsights.com/beacon.min.js',
+    type: 'module',
+    'data-cf-beacon': JSON.stringify({ token: '3b2bcd769e0340d48bac2af7378b6110' }),
+  }],
 
   i18n: { defaultLocale: 'hu', locales: ['hu'] },
 
